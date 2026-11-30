@@ -223,7 +223,7 @@ Si quieres jugar con la interfaz en alta definición, puedes descargar el **Tact
 
 1. Descarga y extrae el archivo RAR del HD UI Pack.
 2. Copia la carpeta `ULUS10565` del paquete dentro de `PSP/TEXTURES/` de PPSSPP. La ruta final debe ser `PSP/TEXTURES/ULUS10565/`.
-3. Descarga el archivo [`textures.ini` adaptado para la traducción española desde GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/download/ESP/textures.ini) (en la sección **Assets** de la publicación).
+3. Descarga el archivo [`textures.ini` adaptado para la traducción española desde GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/blob/main/HD%20Texture%20Pack%20Fix/textures.ini) (en la sección **Assets** de la publicación).
 4. Coloca ese `textures.ini` directamente dentro de `PSP/TEXTURES/ULUS10565/`, junto a las carpetas de imágenes del pack. Si ya existe otro archivo con ese nombre, reemplázalo.
 5. En PPSSPP, activa **Ajustes → Herramientas → Herramientas de desarrollador → Reemplazar texturas** (en algunas versiones también aparece en **Ajustes → Gráficos**).
 6. Comprueba que **Guardar texturas nuevas** esté desactivado y configura **Screen Scaling Filter** en **Linear**.
