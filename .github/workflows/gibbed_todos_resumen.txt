@@ -1,5 +1,4 @@
 ESCANEO COMPLETO DE GIBBED_EXTRACTED
-Raíz: E:\Tactics ogre\Gibbed_Extracted
 Archivos escaneados: 63022
 Bytes leídos: 1072926804
 Cadenas registradas: 16068594
