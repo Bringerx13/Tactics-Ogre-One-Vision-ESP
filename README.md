@@ -50,6 +50,23 @@ En la sección *Assets* de la publicación, descarga el archivo `.7z` correspond
 
 > **Importante:** el parche xdelta solo funciona con la ISO USA de One Vision v1.11d preparada de la misma forma que la ISO utilizada para crear el parche. No lo apliques sobre una ISO limpia, una versión distinta de One Vision. Si el programa informa que el archivo original no coincide, detente y comprueba la fuente.
 
+
+### Advertencia: datos de instalación antiguos en PPSSPP
+
+Si algunas escenas muestran la apariencia de la versión **Vanilla** en lugar de los cambios de **One Vision** —por ejemplo, colores de vestimenta o aspectos de personajes que no corresponden al mod—, PPSSPP podría estar reutilizando datos instalados anteriormente desde otra versión del juego.
+
+Esto puede ocurrir cuando se ejecuta **Data Install** desde Vanilla y después se juega con One Vision. Los datos instalados se guardan en la Memory Stick de PPSSPP, aparte de la ISO. Durante las pruebas de esta traducción, retirar esos datos antiguos hizo que los cambios visuales de One Vision volvieran a mostrarse correctamente.
+
+**Cómo solucionarlo (edición USA, ULUS10565):**
+
+1. Cierra *Tactics Ogre* y PPSSPP por completo.
+2. Abre la carpeta **Memory Stick** de PPSSPP. Puedes localizarla desde los ajustes de PPSSPP, en **Sistema**, mediante la opción de carpeta de Memory Stick (el nombre exacto puede variar según la versión).
+3. Entra en `PSP/SAVEDATA/`.
+4. Haz una copia de seguridad y elimina únicamente la carpeta `ULUS10565SQEXTACO`, que contiene los datos de instalación del juego para la edición USA.
+5. Abre de nuevo la ISO de One Vision y comprueba la escena. Para esta prueba, inicia el juego normalmente y evita cargar un *savestate* creado con otra versión.
+
+> **Importante:** no elimines las carpetas de partidas guardadas, como las que empiezan por `ULUS10565DATA`. Esas contienen tus partidas. Si no encuentras `ULUS10565SQEXTACO`, no borres otras carpetas para intentar sustituirla.
+
 ## Identificación de archivos (SHA-1)
 
 Estos hashes permiten comprobar que estás utilizando los mismos archivos que se usaron para preparar y distribuir el parche **v0.9**:
