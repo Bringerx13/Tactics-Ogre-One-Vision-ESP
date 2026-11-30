@@ -636,4 +636,3 @@ Progreso 63,000/63,022 | bytes leídos: 1,072,907,481 | cadenas: 16,068,517 | to
 Progreso 63,022/63,022 | bytes leídos: 1,072,926,804 | cadenas: 16,068,594 | tokens: 5,796,656 | no presentes en CSV: 15,865,943
 === ESCANEO TERMINADO ===
 Cadenas: 16,068,594 | tokens cortos: 5,796,656 | bytes: 1,072,926,804 | tiempo: 2575.6s
-Resultados: E:\Tactics ogre\Gibbed_Extracted_TextScan\gibbed_todos_todas_las_cadenas.tsv | E:\Tactics ogre\Gibbed_Extracted_TextScan\gibbed_todos_tokens_codigo.tsv | E:\Tactics ogre\Gibbed_Extracted_TextScan\gibbed_todos_no_en_csv.tsv | E:\Tactics ogre\Gibbed_Extracted_TextScan\gibbed_todos_resumen.txt | E:\Tactics ogre\Gibbed_Extracted_TextScan\gibbed_todos_progreso.log
