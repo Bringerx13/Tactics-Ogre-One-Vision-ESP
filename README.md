@@ -50,6 +50,17 @@ En la sección *Assets* de la publicación, descarga el archivo `.xdelta` corres
 
 > **Importante:** el parche xdelta solo funciona con la ISO USA de One Vision v1.11d preparada de la misma forma que la ISO utilizada para crear el parche. No lo apliques sobre una ISO limpia, una versión distinta de One Vision. Si el programa informa que el archivo original no coincide, detente y comprueba la fuente.
 
+## Identificación de archivos (SHA-1)
+
+Estos hashes permiten comprobar que estás utilizando los mismos archivos que se usaron para preparar y distribuir el parche **v0.9**:
+
+| Archivo | SHA-1 |
+|---|---|
+| ISO USA en inglés con **One Vision v1.11d** (archivo de origen) | `3129F1A4F1EBA1B421F616871D7DB2792CCD80F5` |
+| Parche español **Tactics.Ogre.One.Vision.ESP.v0.9.xdelta** | `72551293D5FC9A813F37373C6C0CC25DCE82F677` |
+
+El primer hash corresponde a la ISO USA de One Vision v1.11d preparada aplicando únicamente la carpeta principal `PSP_GAME`, sin los paquetes adicionales **DataInstall Fix USA/EUR**. El segundo corresponde al archivo xdelta publicado en el release v0.9. Si los hashes no coinciden, comprueba que has descargado los archivos correctos antes de aplicar el parche.
+
 ## 1. Instalar One Vision en PC (crear una ISO)
 
 Este es el método recomendado para preparar la ISO que necesita nuestro parche español. Las imágenes son capturas de la [guía oficial de instalación de One Vision](https://ogre-db.github.io/one-vision/installation.html); algunas muestran una versión anterior del mod, pero ilustran el mismo procedimiento general.
