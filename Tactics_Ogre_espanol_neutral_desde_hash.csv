@@ -67,7 +67,7 @@ battle/battle_data_release/battle_notification_messages.xlc,XLC,10,0,,,{span 02 
 battle/battle_data_release/battle_notification_messages.xlc,XLC,11,0,,,{span 03 8041 0a 08 028130303031}Learned {FF 83 0101fff1f0}.,60,{FF 83 0101fff1f0} | {span 03 8041 0a 08 028130303031},Has aprendido {FF 83 0101fff1f0}.
 battle/battle_data_release/battle_notification_messages.xlc,XLC,12,0,,,{span 04 bc01 27 08}Incapacitated units cannot be revived!,58,{span 04 bc01 27 08},¡No se puede revivir a las unidades incapacitadas!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,13,0,,,{span 04 9a01 24 08}Incapacitated units can be revived!,55,{span 04 9a01 24 08},¡Se puede revivir a las unidades incapacitadas!
-battle/battle_data_release/battle_notification_messages.xlc,XLC,14,0,,,{span 03 8c41 0c 08 028d30303031}{FF 83 0101fff1f0} recruited!,62,{FF 83 0101fff1f0} | {span 03 8c41 0c 08 028d30303031},¡{FF 83 0101fff1f0} se ha unido a tus filas!
+battle/battle_data_release/battle_notification_messages.xlc,XLC,14,0,,,{span 03 8c41 0c 08 028d30303031}{FF 83 0101fff1f0} recruited!,62,{FF 83 0101fff1f0} | {span 03 8c41 0c 08 028d30303031},{FF 83 0101fff1f0}¡Se ha Unido!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,15,0,,,{span 02 e801 13 08}The weather turns!,38,{span 02 e801 13 08},¡El clima cambia!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,16,0,,,{span 02 c001 0f 08}Trap disarmed!,34,{span 02 c001 0f 08},¡Trampa desactivada!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,17,0,,,{span 02 c001 0f 08}Trap disarmed!,34,{span 02 c001 0f 08},¡Trampa desactivada!
@@ -14486,7 +14486,7 @@ event/scene/chapter_4/C4_ST_138/scene_4_288.emes,EMES,0,,1011,6,"{np}The {w}tone
 event/scene/chapter_4/C4_ST_138/scene_4_288.emes,EMES,1,,1012,15,"{np}A {w}winged {w}from {w}Xenobia...
 You {w}can {w}only {w}be {w}Canopus.",74,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Un alado de Xenobia...
 No puedes ser otro que Canopus."
-event/scene/chapter_4/C4_ST_138/scene_4_288.emes,EMES,2,,1013,6,"{np}I'm {w}surprised {w}to {w}see {w}a {w}Bolmoccan {w}slave {w}at {w}the {w}head {w}of {w}a {w}Dark {w}Knight {w}army.{pp}Your {w}bearing {w}marks {w}you {w}as {w}a {w}member {w}of {w}the {w}Nildahme {w}royal {w}house, {w}or {w}what's {w}left {w}of {w}it.{pp}Lodis {w}brought {w}ruin {w}on {w}your {w}kingdom, {w}yet {w}here {w}you {w}are, {w}serving {w}them {w}on {w}bended {w}knee.",384,{np} | {pp} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Me sorprende ver a un esclavo bolmocano al mando de un ejército de Caballeros Oscuros{np}.{pp}Tu porte delata que perteneces a la casa real de Nildahme, o a lo que queda de ella.{pp}Lodis destruyó tu reino y, aun así, aquí estás, sirviéndolos de rodillas."
+event/scene/chapter_4/C4_ST_138/scene_4_288.emes,EMES,2,,1013,6,"{np}I'm {w}surprised {w}to {w}see {w}a {w}Bolmoccan {w}slave {w}at {w}the {w}head {w}of {w}a {w}Dark {w}Knight {w}army.{pp}Your {w}bearing {w}marks {w}you {w}as {w}a {w}member {w}of {w}the {w}Nildahme {w}royal {w}house, {w}or {w}what's {w}left {w}of {w}it.{pp}Lodis {w}brought {w}ruin {w}on {w}your {w}kingdom, {w}yet {w}here {w}you {w}are, {w}serving {w}them {w}on {w}bended {w}knee.",384,{np} | {pp} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Me sorprende ver a un esclavo bolmocano al mando de un ejército de Caballeros Oscuros.{pp}Tu porte delata que perteneces a la casa real de Nildahme, o a lo que queda de ella.{pp}Lodis destruyó tu reino y, aun así, aquí estás, sirviéndolos de rodillas."
 event/scene/chapter_4/C4_ST_138/scene_4_288.emes,EMES,3,,1014,15,{np}What {w}of {w}it?,21,{np} | {w} | {w},{np}¿Y qué importa?
 event/scene/chapter_4/C4_ST_138/scene_4_288.emes,EMES,4,,1015,6,"{np}Do {w}you {w}bear {w}no {w}loyalty {w}for {w}your {w}fatherland?{pp}How {w}can {w}you {w}fight {w}beside {w}those {w}who {w}destroyed {w}your {w}home? {w}How {w}can {w}you {w}aid {w}them {w}as {w}they {w}visit {w}their {w}sins {w}upon {w}another?{pp}If {w}you {w}had {w}any {w}honor {w}at {w}all, {w}you'd {w}put {w}a {w}dagger {w}to {w}their {w}throats, {w}or {w}failing {w}that, {w}your {w}own.",400,{np} | {pp} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¿No sientes lealtad alguna por tu patria?{pp}¿Cómo puedes luchar junto a quienes destruyeron tu hogar? ¿Cómo puedes ayudarlos mientras descargan sus pecados sobre otros?{pp}Si tuvieras algo de honor, les clavarías una daga en la garganta o, si no, te la clavarías tú mismo."
 event/scene/chapter_4/C4_ST_138/scene_4_288.emes,EMES,5,,1016,15,"{np}A {w}fine {w}speech, {w}Canopus. {w}The {w}same {w}one {w}you {w}delivered {w}to {w}Gilbald {w}when {w}Peshaval {w}fell?{pp}How {w}amusing! {w}I {w}think {w}I'm {w}growing {w}to {w}like {w}you, {w}bird {w}man.",213,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Bonito discurso, Canopus. ¿El mismo que le diste a Gilbald cuando cayó Peshaval?{pp}¡Qué divertido! Creo que empiezas a caerme bien, hombre pájaro."
@@ -14546,7 +14546,7 @@ event/scene/chapter_4/C4_ST_142/scene_4_303.emes,EMES,8,,1053,54,"{np}This {w}is
 The {w}words {w}to {w}break {w}the {w}seal!",65,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¡Es esto!
 ¡Las palabras para romper el sello!"
 event/scene/chapter_4/C4_ST_142/scene_4_303.emes,EMES,9,,1054,55,{np}Be {w}quick {w}about {w}it!,31,{np} | {w} | {w} | {w},{np}¡Date prisa!
-event/scene/chapter_4/C4_ST_142/scene_4_303.emes,EMES,10,,1055,54,"{np}Berloda {w}en {w}barinda, {w}phaexanra {w}len {w}Philaha.{pp}Seal {w}born {w}of {w}age-old {w}strife, {w}you've {w}served {w}your {w}duty {w}well. {w}In {w}the {w}name {w}of {w}the {w}Great {w}Father {w}Philaha, {w}I {w}release {w}you!",239,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Berloda en barinda{np}, phaexanra len Philaha.{pp}Sello nacido de una disputa ancestral, has cumplido bien tu deber. ¡En nombre del Gran Padre Philaha, te libero!"
+event/scene/chapter_4/C4_ST_142/scene_4_303.emes,EMES,10,,1055,54,"{np}Berloda {w}en {w}barinda, {w}phaexanra {w}len {w}Philaha.{pp}Seal {w}born {w}of {w}age-old {w}strife, {w}you've {w}served {w}your {w}duty {w}well. {w}In {w}the {w}name {w}of {w}the {w}Great {w}Father {w}Philaha, {w}I {w}release {w}you!",239,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Berloda en barinda, phaexanra len Philaha.{pp}Sello nacido de una disputa ancestral, has cumplido bien tu deber. ¡En nombre del Gran Padre Philaha, te libero!"
 event/scene/chapter_4/C4_ST_142/scene_4_303.emes,EMES,11,,1056,54,{np}It's {w}done!,17,{np} | {w},{np}¡Está hecho!
 event/scene/chapter_4/C4_ST_142/scene_4_303.emes,EMES,12,,1057,55,{np}Hold {w}them {w}off!,24,{np} | {w} | {w},{np}¡Deténganlos!
 event/scene/chapter_4/C4_ST_142/scene_4_303.emes,EMES,13,,1058,255,{np}Damn!,9,{np},{np}¡Maldita sea!
@@ -20229,41 +20229,41 @@ menu/menu_data/2.xlc,XLC,63,4,,,"Are you sure you want to name this challenge pa
 menu/menu_data/2.xlc,XLC,64,4,,,"Are you sure you want to use the battle cry
 ""{FD 03}""?",54,{FD 03},"¿Seguro que quieres usar el grito de guerra
 «{FD 03}»?"
-menu/menu_data/25.xlc,XLC,0,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,1,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,2,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,3,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,4,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,5,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,6,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,7,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,8,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,9,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,10,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,11,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,12,4,,,ABCDEFGHIJKLMNO,15,,
-menu/menu_data/25.xlc,XLC,13,4,,,PQRSTUVWXYZ,15,,
-menu/menu_data/25.xlc,XLC,14,4,,,abcdefghijklmno,15,,
-menu/menu_data/25.xlc,XLC,15,4,,,pqrstuvwxyz,15,,
-menu/menu_data/25.xlc,XLC,16,4,,,0123456789,15,,
-menu/menu_data/25.xlc,XLC,17,4,,,—/:;()$&@“”.‚?!,15,,
-menu/menu_data/25.xlc,XLC,18,4,,,～\…_–―#%^*~°|¿¡,15,,
-menu/menu_data/25.xlc,XLC,19,4,,,£€¢§‘’„¨`´+-=±÷,15,,
-menu/menu_data/25.xlc,XLC,20,4,,,[]{{}}<>«»≤≥≠←↑→↓,17,,
-menu/menu_data/25.xlc,XLC,21,4,,,¹²³⁴⁵º{c0121}ª™©®,21,,
-menu/menu_data/25.xlc,XLC,22,4,,,○×△□☆♥♪♂♀Σ⊂⊃∀дω,15,,
-menu/menu_data/25.xlc,XLC,23,4,,,ÀÁÂÄÆÇÈÉÊËÌÍÎÏÑ,15,,
-menu/menu_data/25.xlc,XLC,24,4,,,ÒÓÔÕÖŒÙÚÛÜß,15,,
-menu/menu_data/25.xlc,XLC,25,4,,,àáâäæçèéêëìíîïñ,15,,
-menu/menu_data/25.xlc,XLC,26,4,,,òóôõöœùúûü,15,,
-menu/menu_data/25.xlc,XLC,27,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,28,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,29,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,30,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,31,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,32,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,33,4,,,-,1,,
-menu/menu_data/25.xlc,XLC,34,4,,,-,1,,
+menu/menu_data/25.xlc,XLC,0,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,1,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,2,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,3,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,4,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,5,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,6,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,7,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,8,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,9,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,10,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,11,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,12,4,,,ABCDEFGHIJKLMNO,15,,ABCDEFGHIJKLMNO
+menu/menu_data/25.xlc,XLC,13,4,,,PQRSTUVWXYZ,15,,PQRSTUVWXYZ
+menu/menu_data/25.xlc,XLC,14,4,,,abcdefghijklmno,15,,abcdefghijklmno
+menu/menu_data/25.xlc,XLC,15,4,,,pqrstuvwxyz,15,,pqrstuvwxyz
+menu/menu_data/25.xlc,XLC,16,4,,,0123456789,15,,0123456789
+menu/menu_data/25.xlc,XLC,17,4,,,—/:;()$&@“”.‚?!,15,,—/:;()$&@“”.‚?!
+menu/menu_data/25.xlc,XLC,18,4,,,～\…_–―#%^*~°|¿¡,15,,～\…_–―#%^*~°|¿¡
+menu/menu_data/25.xlc,XLC,19,4,,,£€¢§‘’„¨`´+-=±÷,15,,£€¢§‘’„¨`´+-=±÷
+menu/menu_data/25.xlc,XLC,20,4,,,[]{{}}<>«»≤≥≠←↑→↓,17,,[]{{}}<>«»≤≥≠←↑→↓
+menu/menu_data/25.xlc,XLC,21,4,,,¹²³⁴⁵º{c0121}ª™©®,21,,¹²³⁴⁵º{c0121}ª™©®
+menu/menu_data/25.xlc,XLC,22,4,,,○×△□☆♥♪♂♀Σ⊂⊃∀дω,15,,○×△□☆♥♪♂♀Σ⊂⊃∀дω
+menu/menu_data/25.xlc,XLC,23,4,,,ÀÁÂÄÆÇÈÉÊËÌÍÎÏÑ,15,,ÀÁÂÄÆÇÈÉÊËÌÍÎÏÑ
+menu/menu_data/25.xlc,XLC,24,4,,,ÒÓÔÕÖŒÙÚÛÜß,15,,ÒÓÔÕÖŒÙÚÛÜß
+menu/menu_data/25.xlc,XLC,25,4,,,àáâäæçèéêëìíîïñ,15,,àáâäæçèéêëìíîïñ
+menu/menu_data/25.xlc,XLC,26,4,,,òóôõöœùúûü,15,,òóôõöœùúûü
+menu/menu_data/25.xlc,XLC,27,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,28,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,29,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,30,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,31,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,32,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,33,4,,,-,1,,-
+menu/menu_data/25.xlc,XLC,34,4,,,-,1,,-
 menu/menu_data/3.xlc,XLC,1,4,,,"{np}Hello, {w}young {w}master.",30,{np} | {w} | {w},"{np}Hola, joven maestro."
 menu/menu_data/3.xlc,XLC,2,4,,,"{np}Why, {w}hello.
 What {w}can {w}I {w}do {w}for {w}you?",56,{np} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Vaya, hola.
@@ -21325,8 +21325,8 @@ menu/menu_data/8.xlc,XLC,91,0,,,{span 02 aa01 0c 08}INGREDIENTS,31,{span 02 aa01
 menu/menu_data/8.xlc,XLC,92,0,,,{span 02 e801 13 08}   Current/Maximum,38,{span 02 e801 13 08},Actual/Máximo
 menu/menu_data/8.xlc,XLC,93,0,,,{span 02 4601 05 08}ITEM,24,{span 02 4601 05 08},OBJETO
 menu/menu_data/8.xlc,XLC,94,0,,,{span 02 7601 07 08}AMOUNT,26,{span 02 7601 07 08},CANTIDAD
-menu/menu_data/8.xlc,XLC,95,0,,,{span 02 4c01 05 08}Day,24,{span 02 4c01 05 08},Día 
-menu/menu_data/8.xlc,XLC,96,0,,,{span 02 4001 05 08} of,24,{span 02 4001 05 08}, de 
+menu/menu_data/8.xlc,XLC,95,0,,,{span 02 4c01 05 08}Day,24,{span 02 4c01 05 08},Día
+menu/menu_data/8.xlc,XLC,96,0,,,{span 02 4001 05 08} of,24,{span 02 4001 05 08}, de
 menu/menu_data/8.xlc,XLC,97,0,,,{span 02 7a01 09 08}Godscale,28,{span 02 7a01 09 08},Deidraco
 menu/menu_data/8.xlc,XLC,98,0,,,{span 02 8601 0b 08}Earthscale,30,{span 02 8601 0b 08},Terradraco
 menu/menu_data/8.xlc,XLC,99,0,,,{span 02 8c01 0b 08}Waterscale,30,{span 02 8c01 0b 08},Hidrodraco
