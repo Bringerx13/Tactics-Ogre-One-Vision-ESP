@@ -537,45 +537,79 @@ def extract_usrdir(iso_path: Path, out_dir: Path, tools_dir: Path) -> Any:
     return game, normal_font
 
 
-def sync_preload_blob(game, builder) -> None:
-    """Actualiza las copias precargadas de los BIN modificados dentro de 0000.BIN."""
+def sync_preload_blob(game, builder, parse_pakd, build_pakd, is_pakd) -> None:
+    """Sincroniza solo las hojas modificadas y conserva las variantes exclusivas de PRELOAD."""
     blob_dir = game.ft.dir(0)
     if not blob_dir.get("files"):
         fail("No se encontró el archivo preload 0/0 en FILETABLE.BIN.")
+
     preload_file = blob_dir["files"][0]
     raw = game.bin(0)
     offset = game.ft.offset(blob_dir, preload_file)
     raw0 = raw[offset:offset + preload_file["size"]]
+
     if len(raw0) < 4:
         fail("El blob preload 0/0 está truncado.")
+
     count = struct.unpack_from("<I", raw0, 0)[0]
     header_end = 4 + 8 * count
     if header_end > len(raw0):
         fail("La tabla del blob preload 0/0 es inválida.")
-    entries = [list(struct.unpack_from("<II", raw0, 4 + 8 * i)) for i in range(count)]
+
+    entries = [
+        list(struct.unpack_from("<II", raw0, 4 + 8 * i))
+        for i in range(count)
+    ]
+
     pos = header_end
     data_parts = []
     for _file_id, size in entries:
         data_parts.append(raw0[pos:pos + size])
         pos += size
+
     if pos > len(raw0):
         fail("Los datos del blob preload 0/0 están truncados.")
 
     changed = False
     for i, (raw_id, _size) in enumerate(entries):
         did, fid = raw_id & 0xFFFF, raw_id >> 16
-        if (did, fid) in builder.leaf_mods:
-            new_bytes = builder.file_bytes(did, fid)
-            data_parts[i] = new_bytes
-            entries[i][1] = len(new_bytes)
-            changed = True
+        mods = builder.leaf_mods.get((did, fid))
+        if not mods:
+            continue
+
+        # Los recursos modificados como archivo completo se sustituyen completos.
+        if () in mods:
+            new_bytes = mods[()]
+        else:
+            # Para los PAKD, partimos de la copia PRELOAD y aplicamos solo
+            # las hojas modificadas. Las demás pueden contener datos propios
+            # de One Vision y deben conservarse sin cambios.
+            new_bytes = data_parts[i]
+            for subpath, replacement in sorted(
+                mods.items(), key=lambda item: (len(item[0]), item[0])
+            ):
+                if not subpath:
+                    continue
+                new_bytes = replace_pakd_leaf(
+                    new_bytes,
+                    subpath,
+                    replacement,
+                    parse_pakd,
+                    build_pakd,
+                    is_pakd,
+                )
+
+        data_parts[i] = new_bytes
+        entries[i][1] = len(new_bytes)
+        changed = True
+
     if changed:
         new_blob = struct.pack("<I", count)
-        new_blob += b"".join(struct.pack("<II", *entry) for entry in entries)
+        new_blob += b"".join(
+            struct.pack("<II", *entry) for entry in entries
+        )
         new_blob += b"".join(data_parts)
         builder.leaf_mods[(0, 0)] = {(): new_blob}
-
-
 
 
 def xlc_source_matches(actual: str, expected: str, norm) -> bool:
@@ -1337,7 +1371,7 @@ def main() -> int:
         print("  Recursos BIN/PAKD con cambios:", changed_files)
 
         print("Sincronizando copias PRELOAD...")
-        sync_preload_blob(game, builder)
+        sync_preload_blob(game, builder, parse_pakd, build_pakd, is_pakd)
         print("Aplicando correcciones especiales del PRELOAD...")
         preload_applied = apply_preload_overrides(
             game, builder, preload_tsv_path, path_map, rows_by_file, decode, norm,
