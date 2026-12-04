@@ -1,0 +1,2053 @@
+commit 2fcac66fa2c202be9082fc4df3455673de36772e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Oct 16 05:42:33 2026 -0500
+
+    Err... how did that happen?
+
+commit 62d9937f4d95e04d4e6363031a3638d21c74d2da
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Oct 16 05:38:37 2026 -0500
+
+    Add missing reference to solution.
+
+commit 8b8efb206129503d3cedc579708e21a429f6c5e8
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Oct 15 23:59:13 2026 -0500
+
+    Add options to text decoder.
+
+commit ef7928f033e612fc807ab4294555f3c11f26c2a0
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Oct 15 13:50:44 2026 -0500
+
+    Define more text encoding unknowns.
+
+commit c37b9dfed5047296a62f1db311b209a4457fc4f2
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Oct 15 12:13:11 2026 -0500
+
+    Overhaul TextFormats. Add text encoder.
+
+commit d7c374ce81c72c66ef23f3ecbd375705aa19a7a4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Oct 15 11:58:29 2026 -0500
+
+    Fix solution for project rename.
+
+commit a39c915ae5638c3b5c9421cefce6bfb792bf3a69
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Oct 15 03:31:39 2026 -0500
+
+    Update Gibbed.Memory.
+
+commit 57f1f4890f9ab320985f20e00660d413dd8a2444
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Oct 15 03:30:38 2026 -0500
+
+    Overhaul sequence file reading and writing.
+
+commit a6ad3df8b8abc47686cc87ba6c675dcc2ca01c03
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 16:51:00 2026 -0500
+
+    Improvements to reading and writing sequence (sas) files.
+    
+    - Rename AnimationFormats to SequenceFormats.
+    - Overhaul reading and writing to use Gibbed.Memory.
+    - Near complete understanding of the format now.
+
+commit e95e36f6fecde8e82ef9504f3eb31b15af369627
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:40:36 2026 -0500
+
+    Look for configs in the updated location.
+
+commit 95d60a87c43d1ebc7ac97175157e4d64a806b924
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:28:32 2026 -0500
+
+    Migration cleanup.
+
+commit a03cc527a541cae86366909bb0dfd101ea446c1d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:18:32 2026 -0500
+
+    Maybe fix AppVeyor builds.
+
+commit d0e555c88a75878775e2d1869a6143214bb7f54d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:15:45 2026 -0500
+
+    Maybe fix AppVeyor builds.
+
+commit caf3d1ba7f8321ec9a6197625ef5b181f62911b4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:14:22 2026 -0500
+
+    Maybe fix AppVeyor builds.
+
+commit fac8f0dce97b6b1b8909dbec930bd23f806204ae
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:09:34 2026 -0500
+
+    Update PSP configs.
+
+commit 2ea802dddaa9f5fc4c37190420bbb85eab31d9ea
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:09:18 2026 -0500
+
+    Update PSP configs.
+
+commit de149a7c5dd89f54125700452e502bee596e0318
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:06:45 2026 -0500
+
+    Update Reborn configs.
+
+commit 1db1336d564440bd49e54fa6e48ce7880cf6edc5
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:07:01 2026 -0500
+
+    Update Reborn configs.
+
+commit 08b642578f71b7fcb9161bf01b95145fa19eb72c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 11 01:02:09 2026 -0500
+
+    Move to using .NET 8.0.
+
+commit 6f0c26117f8591ca684918052c20427ed24763f2
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jul 4 23:48:32 2026 -0500
+
+    Update Reborn configs.
+
+commit 21de2d2449436b095987a5e17c4f8f61b9812ac9
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Mar 14 13:18:46 2026 -0500
+
+    Add screenplay progress sheet format.
+
+commit 7c3a85d37d43a48e7a7073bdde06a0538fd2c676
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 25 10:37:22 2024 -0600
+
+    Further work on Reborn textures.
+
+commit e641ed177eb009c66bf2e12a7b192839d9cbba71
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 25 10:28:12 2024 -0600
+
+    More work on Reborn textures.
+
+commit ab3ebff282bbe506633675ec26d016ea7a526edd
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 24 19:12:52 2024 -0600
+
+    More work on Reborn textures.
+
+commit 07d074d959a6862dfb1046d7d0d124f289c1d77b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 24 19:06:09 2024 -0600
+
+    Add TegraSwizzle external dependency.
+
+commit 78c9a4775e7a58f70713901bf1f0bedc1a7448ae
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Sep 25 18:16:39 2024 -0500
+
+    Update Reborn file table mappings.
+
+commit 016bb0c184bdec1e7cff2b40ffdfb45f6df5d606
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Sep 25 18:01:01 2024 -0500
+
+    Update Reborn file table mappings.
+
+commit 3b59b9f3c4a3c6d7fcfa79aa969923930f8f30fc
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Sep 24 16:41:08 2024 -0500
+
+    Fix .sab file detection.
+
+commit 50eca63909925e660f5d603f239d2908e18899f4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Sep 24 16:40:33 2024 -0500
+
+    Add Reborn support to DumpSceneNames.
+
+commit a6ce17806886675a518bdfd1a96bedb47ce5e502
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Sep 24 16:37:33 2024 -0500
+
+    Update Reborn file table mappings.
+
+commit 2fa78727cc72ea24a2344d1489374fbd8e01908b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Sep 24 16:35:59 2024 -0500
+
+    Update Reborn battle entry unit sheet format.
+
+commit 87b6e66d4af151e8dcc659e32b29aaf53289eb67
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Sep 24 16:34:08 2024 -0500
+
+    Add support for MLZ0 unpacking.
+
+commit 61f7529d9ca8f5a93bee7f4ff1a3572c2f56d687
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 12 18:25:59 2024 -0500
+
+    Add Memory external dependency.
+
+commit 9d427483031f055859fbedd2858c7b138bfdeb8a
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Aug 7 12:53:07 2024 -0500
+
+    Update Reborn battle entry unit sheet format.
+
+commit 65256797d1f33416748660bafebe234209f6dd52
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Aug 7 04:22:39 2024 -0500
+
+    Add more Reborn sheet formats.
+
+commit ff4be4d0dea2d1d7280d5e30e38067c2b098a611
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Aug 3 22:46:29 2024 -0500
+
+    Fix unpacking JP PSP.
+
+commit 2b1273b87cb9b25df6424c9a8fbb5e4b6b55b000
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Feb 7 18:43:58 2024 -0600
+
+    Add more Reborn sheet formats.
+
+commit 85e44331382e033c81bc78517a50a6e1f8e05906
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Feb 7 18:25:28 2024 -0600
+
+    Reformat Reborn battle file table mapping.
+
+commit 4879368ea5a0e5180d15b7cfc045584f389a337e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Feb 7 17:59:00 2024 -0600
+
+    Update Reborn file table mappings.
+
+commit 78d78ac23a7ee9109fecc7bb451bef596e33baa3
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Feb 7 17:56:04 2024 -0600
+
+    Update Reborn file table mappings.
+
+commit 67146b37eb49d38d481dfa60d497c65c279db0a8
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Feb 7 17:52:06 2024 -0600
+
+    Update Reborn file table mappings.
+
+commit 56b5b1d06ded51bfb24c4f39697e7f2ea07dd704
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Feb 5 07:05:03 2024 -0600
+
+    Add Reborn commodity data sheet format.
+
+commit 384cb47cf4e21f1e11890d8fae73c62d3caf332c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Feb 5 06:30:15 2024 -0600
+
+    Update Reborn arms data sheet format.
+
+commit 5a02c02a7412bd5c34ccb95f7cedf32571e5a6eb
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Feb 4 00:31:20 2024 -0600
+
+    Update Reborn arms data sheet format.
+
+commit 70b273a596d639132da8313f98deebfeb9225840
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Feb 4 00:30:05 2024 -0600
+
+    Update Reborn arms data sheet format.
+
+commit 3dcb5c2d74a76aceb10d1fcc3f0bc72bb5c83cf0
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 22:07:19 2024 -0600
+
+    Update Reborn arms data sheet format.
+
+commit a68b5e97a9ceb8a7a7de3989170df428d5b649cb
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 22:06:44 2024 -0600
+
+    Add comment about gaiji.
+
+commit 11151b7e65e22f6237bac704238db6bb250b7c45
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 11:23:37 2024 -0600
+
+    Add skillrankup gaiji.
+
+commit 997d0fe34b562071f00e37136efc6da60f282720
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 11:23:29 2024 -0600
+
+    Use underscore for split gaijis.
+
+commit 3fea0e4b82d4fcf55756a3eac7ecdda80aabb7fe
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 11:23:03 2024 -0600
+
+    Update comment.
+
+commit a5ef81f19fc107a2497b1f963ce95ae3a401c438
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 11:15:37 2024 -0600
+
+    Fix color tag decoding.
+
+commit ca1da05da685de38dcb0b722e8e8278fdac1ebef
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 11:15:22 2024 -0600
+
+    Add gaiji handling for PSP text encoding.
+
+commit 5e1e0ae51ae83689dccbbb61f8239eae3d94a425
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 06:32:52 2024 -0600
+
+    Reduce code duplication in text decoding.
+
+commit 9369995c52089566667102ad43a8cec894976130
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 05:46:16 2024 -0600
+
+    Better handling of gaiji codepoints.
+
+commit f79def1372fe1f7ca2a886b472c9fb8588b6c6c4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Feb 3 03:46:37 2024 -0600
+
+    Rename SpriteAnimationFormats project to AnimationFormats.
+
+commit 8c8e3b565c0f46f87fe7e654e87f7d881eb0e414
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Feb 1 12:15:55 2024 -0600
+
+    Update Reborn arms data sheet format.
+
+commit a24d878b39a4c347396f6471042cd57f68c3c03f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 31 17:41:51 2024 -0600
+
+    Add ExportEventText project.
+
+commit 1bd68c00a2deb0a375db59c1520b2459f8c1ee9f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 31 11:32:57 2024 -0600
+
+    Implement Reborn text decoding.
+    
+    - Move text encoding related code from FileFormats project to new TextFormats project.
+    - Implement Reborn text decoding.
+
+commit 7f8234042077a1c467312cb74de30b643f4b89d0
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 31 17:23:15 2024 -0600
+
+    Fix sheet format string support for Reborn.
+
+commit 562d60337c24a3e9a2f3253970807b001ebcc85b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 31 11:56:44 2024 -0600
+
+    Move InvariantShorthand to Extensions.
+
+commit d5a88e0c582410b995bfa68fceae9dc2f0563ed4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 29 10:57:49 2024 -0600
+
+    Update README.md.
+
+commit a2ec9040087e8526d290e6617c805222eabe8881
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 29 10:44:55 2024 -0600
+
+    Removed unused ARGB code.
+
+commit eedda39873426c8df52cdac9b8cd113f40898b8f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 29 10:10:44 2024 -0600
+
+    Rename Sprite to Image.
+
+commit a7556623ad7be982020c25dd00b7b09d48d438f4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 29 10:09:52 2024 -0600
+
+    Add implicit minimum width to BooleanDescriptor.
+
+commit 801483669fb224046ae26942696e0da3c9dd9176
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 22 10:54:19 2024 -0600
+
+    Add PSP HP restore data sheet format.
+
+commit f71816ccd2f8a21d48364a550f7f0251bd697307
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 22 10:17:26 2024 -0600
+
+    Add Reborn HP restore data sheet format.
+
+commit 5efd3230735af68754d540c2a0bb27fb1f454eac
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 22 09:15:04 2024 -0600
+
+    Update Reborn tarot card data sheet format.
+
+commit 8805536a866ba6b271958577d973bfdf943493bf
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 22 09:12:34 2024 -0600
+
+    Update Reborn buff card data sheet format.
+
+commit 25516f1a574fd410d1be586053bf8deaa3b7439c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 22 09:11:21 2024 -0600
+
+    Update Reborn arms data sheet format.
+
+commit 2d65fb6d7187a28c6885a3d0292c66f8360f37bc
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 22 09:10:27 2024 -0600
+
+    Rename more Reborn sheet formats.
+    
+    Rename more Reborn sheet formats to make their names consistent.
+
+commit aacf4d44e092b81edc743167b94b152c01fd0fa2
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 22 09:06:29 2024 -0600
+
+    Rename Reborn sheet format to param_data.
+    
+    Rename Reborn sheet format from int_tweak_variables to param_data.
+
+commit 491d6a8810da89194507aec7a81c852ec5a4adc6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 22 09:02:00 2024 -0600
+
+    Add Reborn HP damage data sheet format.
+
+commit 909d9026bd89af1018ed5ef706897efeac745cc4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Jan 11 17:06:17 2024 -0600
+
+    Cleanup unintended 'using'.
+
+commit b54a1433057147d66ca6001dbf36410d67f5dba9
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Jan 11 17:05:32 2024 -0600
+
+    Fix handling of enum tables in sheet formats.
+
+commit 08547116b19e98e192cb325cc9bc4a1f700a5f15
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Jan 11 17:04:41 2024 -0600
+
+    Implement boolean sheet format.
+
+commit d1821b6da53f155efef92c5f5a403234ec0c604b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Jan 11 17:03:47 2024 -0600
+
+    Sanity check unknowns in .pac entries.
+
+commit 77c093fa63354987d8e0669d9e83adf997c34eac
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Jan 11 17:02:39 2024 -0600
+
+    Add redirect capability to filetables.
+
+commit 97be63ca23f621c0f89d204f4b3bd28fab9d6a3c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 3 04:55:33 2024 -0600
+
+    Formalize .pac data header structure.
+
+commit 1e3cd04d4c34705ce01a5b0f5fe4a0514164b3c4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 14:02:53 2024 -0600
+
+    Update README.md.
+
+commit 176f0b06febe0b54f064fbf665a4c8f00b1ccebe
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:57:43 2024 -0600
+
+    Update Reborn file table mappings.
+
+commit 8945b357366ee8129bf24bf184b9e8bb9f39a704
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:57:29 2024 -0600
+
+    Update PSP file table mappings.
+
+commit 4b3300933d44558194bf64743bb51d46b0723766
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:55:20 2024 -0600
+
+    Fix scene path.
+
+commit e297de578190185ed5a5a18fcb2ab30875919d74
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:53:10 2024 -0600
+
+    Add ExportScreenplayProgress project.
+
+commit 686b5c3f4ec4c9d5eb88edacce454e93ca9c7fba
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:39:23 2024 -0600
+
+    Add UnpackPAC project.
+
+commit 386629dbe2975e9792ee04bab03955dfc72ec967
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:17:32 2024 -0600
+
+    Add comment for extension .etxt.
+
+commit 8a59689603bef317b28ab25654aff29bf8ac9f8f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:16:59 2024 -0600
+
+    Update DumpSceneNames.
+
+commit 4182a02dccd750cbe7988f6c7e19e71e9756f9e4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:12:07 2024 -0600
+
+    Allow specifying palette in ExportSprite.
+
+commit fd4aea064f2c06bf46896fa2c636dc0e86569d08
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:07:39 2024 -0600
+
+    Use extension .tex instead of .btx.
+
+commit 1ed1458ac95602779a2309a8ce6e68663a0f579d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:06:40 2024 -0600
+
+    Loosen checks on GE commands.
+
+commit 9f01582a1985f59de7eaa9dba2b1a7b1bd095869
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 13:03:26 2024 -0600
+
+    Bump license.
+
+commit 708ecc7476d6e44d20e98112ec778adbe033d6b0
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 12:52:18 2024 -0600
+
+    Move bogocrypt to nested namespace.
+
+commit 42c857c58cfd4b376ab0629c46fcd26e57985ec7
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 12:43:32 2024 -0600
+
+    Use extension .pakd instead of .pack.
+    
+    Use extension .pakd instead of .pack to reduce confusion.
+
+commit c89a1f988eccd08abf527b8fac40bab6808dceb7
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Jan 2 12:35:06 2024 -0600
+
+    Fix language option for ExportEventMessages.
+
+commit e72620bd568efc726cb68b2a7e49726838c84a89
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Dec 17 13:44:11 2023 -0600
+
+    Pull sheet format from manifest if available.
+
+commit 82eb99fff17830657c48d99788acf2bf2535fa09
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Dec 17 13:43:44 2023 -0600
+
+    Fix crash when manifest does not exist.
+
+commit 2dc16ee0df262cdc686405339d547538cd25e154
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Dec 17 13:42:30 2023 -0600
+
+    Fix language option.
+
+commit 2b8c31af30cc1a5307188d6adf5fd492e5bed0bb
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Dec 9 14:21:39 2023 -0600
+
+    Fix RebuildFileTable not updating data size.
+    
+    Fix RebuildFileTable not updating data size in everything mode.
+
+commit ec3c8db6c7abb3b981e5f8d281bf043939d59d6c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Apr 17 17:06:03 2023 -0500
+
+    Add RLE support to ExportTexture.
+
+commit 5f34a3e6fea0c97da1a546a1a81bdcb52653c915
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Dec 28 16:35:42 2022 -0600
+
+    Add ExportTexture project for Reborn.
+
+commit ed299fae5783a7dde5f5b7baff9d62414cc7cddf
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Dec 28 16:31:37 2022 -0600
+
+    Remove extraneous spaces.
+
+commit 661a6b3e41c34f6eaf11409655f2068bb21335ec
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Nov 29 04:24:26 2022 -0600
+
+    Add SpriteAnimationFormats project.
+
+commit 4c3328a1abaf1b089f33c796583bd99dedebcde5
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Nov 26 15:26:11 2022 -0600
+
+    Add missing license file.
+
+commit e5ad1dcee43f3945b1cc31ca35e430b620be52f4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Nov 26 15:20:36 2022 -0600
+
+    Move remake-specific code to its own project.
+    
+    Move remake-specific code in TacticsOgre.FileFormats
+    to LetUsClingTogether.FileFormats.
+
+commit 5d2c8301a22299e492ab516f538f475921516f0b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Nov 26 15:04:15 2022 -0600
+
+    Rename solution.
+
+commit 03901f87aeff00df681e201e952f8b3b86f00671
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Nov 26 15:03:55 2022 -0600
+
+    Sort solution.
+
+commit 93c4b8d493015719ed0b7dc6aef7ee20dc7bab4d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Nov 26 14:00:20 2022 -0600
+
+    Rename projects.
+    
+    Rename projects to make it clear what tools are intended to be used
+    with which game.
+    
+    - Gibbed.TacticsOgre.* : General (any game)
+    - Gibbed.LetUsClingTogether.* : PSP Remake
+    - Gibbed.Reborn.* : Remaster of PSP Remake
+
+commit b46c23778ba67c74d0d79df49416a473f040da07
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Nov 26 06:21:33 2022 -0600
+
+    Update Reborn file table mappings.
+
+commit d8004e2882dc4009d2279a41553538673371ab86
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Nov 26 06:20:49 2022 -0600
+
+    Simplify int tweak variables sheet format.
+
+commit 3530ed0f6da29f763f32ebb0706f089040c5775e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Nov 26 06:19:43 2022 -0600
+
+    Clean up bogocrypt code.
+
+commit 10e61777d01e66369738516bb817614aef3cbc9c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Nov 26 06:17:55 2022 -0600
+
+    Define more task target types.
+
+commit 1596728a0b1a0c36387999c8bcd797e1d2eaeb97
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 25 18:59:43 2022 -0600
+
+    Define more task opcodes.
+
+commit 9a5c9a11d6e7dceb50dfdd39fc8d1b1b739a6c20
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 18 06:56:27 2022 -0600
+
+    Reorganize existing docs to distinguish game.
+
+commit 5e2c3c8f5ea50ee1f6c18e271b7817111878c0b6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 18 06:42:04 2022 -0600
+
+    Fix duplicate external paths in RebuildFileTable.
+    
+    Fix support for duplicate external paths in RebuildFileTable. A file
+    table can contain multiple files that all point to the same external
+    path.
+
+commit a246b0f2555a96c79157a1c0c22e9470346cbfb8
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 18 06:23:47 2022 -0600
+
+    Add extension guessing to DecryptData.
+
+commit e25f413b97d0383c7cf073fc92cda2b431df51e3
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 18 06:13:49 2022 -0600
+
+    Update Reborn equipment sheet format.
+
+commit ed16b2d4abcc25c6247feaf23a09863e7addb250
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 18 06:12:19 2022 -0600
+
+    Update Reborn equipment sheet format.
+
+commit cf5c2fe60d8e1e583ab0e57ca3c2ff7d8d530c19
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 18 03:25:06 2022 -0600
+
+    Add Reborn equipment sheet format.
+
+commit 004c8cc7c9527197db48fcb18e239f0c051ab96a
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 18 03:24:53 2022 -0600
+
+    Add Reborn buff_cards sheet format.
+
+commit 424185b307c42bbc4589fab10ff40dbd408477ec
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 18 03:24:22 2022 -0600
+
+    Add Reborn tarot_cards sheet format.
+
+commit ac5032d63af4c06a9882a3e9d64d79dcb27ae779
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 18 03:21:07 2022 -0600
+
+    Add int base and undefined type to SheetFormats.
+    
+    - Add support for integer base in SheetFormats.
+    - Add support for undefined primitive type in SheetFormats.
+
+commit 5bcb3d65bd42bb31ac35232f8a342e6f5fe8c91e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Nov 17 14:46:29 2022 -0600
+
+    Update Reborn file table mappings.
+
+commit 1c421bb9f0da629858cf372b8d1590967ad4c686
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Nov 17 14:15:44 2022 -0600
+
+    Add int_tweak_variables sheet format.
+
+commit 442b5e354bd9fd546e9654fc89628e24715f91eb
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Nov 17 14:05:02 2022 -0600
+
+    Update Reborn file table mappings.
+
+commit 7bdff1c483a2e9d52da9962e7faa590ac0c76c2d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 14 20:21:16 2022 -0600
+
+    Add Reborn support to ExportSprite.
+
+commit 5a2171d8450c23ffb7d41801f6fae5764eaf389f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 14 08:10:08 2022 -0600
+
+    Update Reborn file table mappings.
+
+commit f6fee2d5056afc2fbf87fd5f3358586553810ade
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 14 07:38:44 2022 -0600
+
+    Adjust warning in RebuildFileTable.
+
+commit c227a3e31901e46d9c989f599f9f406dd0d1282f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 14 07:36:36 2022 -0600
+
+    Add Reborn RebuildFileTable project.
+
+commit 8efb7d5f0bebbfcdba4dbc5d404a58c4a3f0060c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 14 07:30:43 2022 -0600
+
+    Implement serilization for Reborn file table.
+
+commit 469887d93da9a0d57e60268b5e7c4a69b232c872
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 14 07:31:32 2022 -0600
+
+    Fix file table serialization issues.
+    
+    - Batch table offset was improperly being truncated to ushort
+      on serialization.
+    - Data install base offset was not being persisted
+      on deserialization.
+
+commit b294be28a92898d12f98a885785d9f6e64694c08
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 14 00:18:30 2022 -0600
+
+    Rename GEFormats project.
+
+commit 0f5d7ad2e6a515c54e78bb6fef1c2d4922ca4a09
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Nov 14 00:12:52 2022 -0600
+
+    Add Reborn DecryptData/EncryptData projects.
+
+commit 8d80ffb1af91788d7c9a8020cd77aad7c8ef72ec
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 23:55:27 2022 -0600
+
+    Implement Reborn obfuscation.
+
+commit 93910c7c3b178da325c8e0fe5973259989fcb4b5
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 21:58:06 2022 -0600
+
+    Update README.md.
+
+commit db43cba2047e2f9bc69c660c41953a6aab0a3afe
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 21:17:16 2022 -0600
+
+    Add Squish to solution.
+
+commit 913fb5a7bdd1b77f2360b929fcb8025822637d20
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 21:12:26 2022 -0600
+
+    Add ExportSheet and SheetFormats projects.
+
+commit 3a1446a8623ab6cea7eb45f0f7ffb47260ba563f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 19:25:52 2022 -0600
+
+    Update directory build props.
+
+commit 3c8e5bce6456805fe9e9a4a86554fafbb66e6274
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 19:22:18 2022 -0600
+
+    Improve task opcode names.
+
+commit 1bef107e3bdc3307be0117332cd19273b5f7577b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 11:09:32 2022 -0600
+
+    Add support for Reborn .invk files.
+
+commit 38cbd0004ba10524e58ffc08392b6d7c5cccde03
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 11:08:38 2022 -0600
+
+    Only output target and value when present.
+    
+    Only output target and value when present in ExportScreenplayInvocation.
+
+commit 38823606815b5d4af46faa228e9d45cc9b45a72d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 10:43:39 2022 -0600
+
+    Only output target and value when present.
+    
+    Only output target and value when present in ExportScreenplayTask.
+
+commit 0b7243385a901e6b7c74bb2cdb3594ee0bc41a89
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 10:45:16 2022 -0600
+
+    Add RebornAttribute.
+
+commit f687ab8fb0dde219c74c5e4d7a32b560a04f2255
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 10:39:15 2022 -0600
+
+    Add support for Reborn .task files.
+
+commit 0f5fe8e0b10a4592f7b28fa35e70c16cfd2b8ad0
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 09:40:13 2022 -0600
+
+    Add Squish external dependency.
+    
+    Add Squish external dependency (properly this time).
+
+commit 221e9ad86449b73d66132fd7c6058868478d29d6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 09:38:04 2022 -0600
+
+    Add .invk/.pgrs projects.
+
+commit 7d6dccd71aa642faa4da5ab37929981f87c5fbb0
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 08:07:20 2022 -0600
+
+    Update Reborn file table mappings.
+    
+    Remove deprecated obfuscated setting from Reborn file table mappings.
+
+commit 353ded070f18fdf49f6c691e25da8886ca990ce9
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 08:05:21 2022 -0600
+
+    Simplify Reborn obfuscation detection.
+
+commit 4ce5490db13ccaf9b7b1026651c4293c823beb23
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 08:04:18 2022 -0600
+
+    Add file detections for .sab, .pac.
+
+commit b37bdbe60202d07f5575d0b9bcd6e685f0fa5b5d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 07:53:11 2022 -0600
+
+    Fix path in Reborn file table mappings.
+
+commit 05c6e5117fe696d4e09212c428fce04aa425facc
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 07:30:38 2022 -0600
+
+    Update Reborn file table mappings.
+
+commit 11ac14181c16307d7cba5e99849247033e8f3900
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Nov 13 07:30:10 2022 -0600
+
+    Add Squish external dependency.
+
+commit 90a4c70dade7bc526d832a5462968b3ddbebecd6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 23:11:08 2022 -0600
+
+    Update Reborn file table mappings.
+
+commit 9688902173a535e75a6b506b73266ae4cc6c5e61
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 23:10:12 2022 -0600
+
+    Fix file table unpack of empty files.
+
+commit f21b2c0afe2f65ee99773fe976bff9f232f31a39
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 22:35:43 2022 -0600
+
+    Fix Steam link in README.
+
+commit a4454336c0ea341d204e105e015327063ff16087
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 22:34:52 2022 -0600
+
+    Update README.md.
+
+commit e376910d4c1aeff69a0e35618ddd774fe108e9c7
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 22:32:53 2022 -0600
+
+    Rename projects with FILETABLE to FileTable.
+
+commit 17a8aeeaef29a3b5ceab8a6caf5c81859764c5e9
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 22:20:01 2022 -0600
+
+    Fix namespace.
+
+commit bdb5f7ccfa7f38968448dda7fded4094c9766bea
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 21:48:49 2022 -0600
+
+    Add more initial file table mappings for Reborn.
+
+commit 001fcd284affaaada4165b9d76935250126ba12c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 21:48:21 2022 -0600
+
+    Make handling of obfuscation configurable.
+
+commit 1cf0a33edfe8e66b625158be1a5d87d90cc934a3
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 20:56:53 2022 -0600
+
+    Update README.md.
+
+commit 2b5f70c74526c368bf311b4da14d43226769735a
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 20:54:52 2022 -0600
+
+    Add initial file table mappings for Reborn.
+
+commit b4f5cf1bd7869b8ff2d19c62184d471f703bc708
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 20:50:59 2022 -0600
+
+    Add file table unpack support for Reborn.
+
+commit f698f8c1ecb89d03207461ad6d6db77ae3fab452
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 01:36:45 2022 -0600
+
+    Update README.md.
+
+commit ddddb99c9f934aa097cfb69b864f05b5cab42223
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 01:34:55 2022 -0600
+
+    Update README.md.
+
+commit 7fb2ddba3726a24275a30f0e2ed29dd7b3e90899
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 01:31:25 2022 -0600
+
+    Use Reborn names in PSP file table mappings.
+
+commit ff820f9676f3295521369cefb79ca79a3905617b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 00:30:58 2022 -0600
+
+    Add initial support for Reborn file table.
+
+commit f74752ecd5e6cd9540ac5a326ffe7246b8e74657
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Nov 11 00:44:03 2022 -0600
+
+    Move current configs to a subdirectory.
+    
+    Move current configs to a subdirectory in preparation for Reborn.
+
+commit 30654380b70455ed8c65db8e4c00b587ab1d6cc6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Aug 3 06:14:51 2022 -0500
+
+    Add support for packing ZIP files.
+
+commit 222732c0147b47cfb479d2e055ffa57d62973791
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Aug 2 07:48:36 2022 -0500
+
+    Minor code cleanup.
+
+commit 744986c6dcea037946af1b1deb3dfd65d19081ff
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Aug 2 03:02:57 2022 -0500
+
+    Update README.md.
+
+commit e59063a59323b8a88a2be51135afc36e13c6f1c2
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Aug 2 02:58:45 2022 -0500
+
+    Update README.md.
+
+commit 83504b4edc8f292efb1545edad112279ce259918
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Aug 2 02:54:32 2022 -0500
+
+    Update README.md.
+
+commit 951a4a258588e1d56dd93b4c2e4e293bad217ca9
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue Aug 2 02:53:28 2022 -0500
+
+    Update README.md.
+
+commit 99b2fa4cf7b1004fbf31fcc2f989740ec304b379
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 09:35:22 2022 -0500
+
+    Fix extension in ExportSprite.
+
+commit 0340d02dc9eaa9438de844ee8bcfae5bc1073a45
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 09:27:21 2022 -0500
+
+    Reorganize docs.
+
+commit 9c54f7c0ce34632b7ebee4635f0ae50fb94a2548
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 08:54:21 2022 -0500
+
+    Fix multiline handling in ExportEventMessages.
+
+commit ac1711e2e3595c709705265545be2ee8fb286440
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 08:48:01 2022 -0500
+
+    Fix language handling in ExportEventMessages.
+
+commit f67ab55b837d5f76a46228ee310833386fc69c8b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 08:36:24 2022 -0500
+
+    Add EventMessagesFile.
+
+commit 7d6906a6e66c5916a416259b4e84dc6a4b31b644
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 08:33:54 2022 -0500
+
+    Handling for text encoding.
+
+commit 105e8d081672fe0dae67bffa3772da90bedffb81
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 08:27:20 2022 -0500
+
+    Add ExportSound project.
+
+commit dcf3e05cd154d0cedef6ded1128d5f0253e2ba6e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 08:21:53 2022 -0500
+
+    Add export/import projects for .emes files.
+    
+    - Add ExportEventMessages project.
+    - Add ImportEventMessages project.
+
+commit abe71c3bd48630d7026db5879464207c76e9c635
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 07:56:18 2022 -0500
+
+    Parsing of GPU commands.
+
+commit 5cb66ea4ccdd734ff392a638ddbd2bedbaf31dc0
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 07:53:16 2022 -0500
+
+    Bump license.
+
+commit 35c8f77a7262161ef4bcd32e977c6f74ff542a5e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 07:48:23 2022 -0500
+
+    More script parsing work.
+
+commit aaa5b6c00c40d159986ae6659b194caaabdb4c42
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 07:33:21 2022 -0500
+
+    Use shorter extensions in file detection.
+
+commit 472f534a326eb53ceb941bd5e72425a105af2974
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 07:15:20 2022 -0500
+
+    Write sheet format in nested pack manifests.
+    
+    Write sheet format for files in nested pack manifests.
+
+commit e2bc26147c2b51eafb297e3785988afca82beb41
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 07:14:16 2022 -0500
+
+    Handle scenario pack file type when unpacking.
+
+commit 38c80df07d8676621d04290047390aead2dec2cc
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 07:12:53 2022 -0500
+
+    Write language to nested pack manifests.
+
+commit cabf14f643114ffec86732f12d81e742c679c8d8
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 07:10:07 2022 -0500
+
+    Add file/dir id constructor for PackId.
+
+commit 7370265c90e799a0cda60c6012cf778c154a5616
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 06:51:13 2022 -0500
+
+    Update FILETABLE mappings.
+
+commit a99e4f8ad2d6837585eb865564039e7d55c32c76
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Aug 1 04:04:53 2022 -0500
+
+    Update FILETABLE mappings.
+
+commit 58a31a9c28f3fb04a59622f00cf8a9902f362b83
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jul 25 22:39:01 2022 -0500
+
+    Update script_natives.md.
+
+commit 5432bd4e85ed63b518e3c73bc0dd48b2e9c09abc
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jul 25 21:39:41 2022 -0500
+
+    Update script_natives.md.
+
+commit cae2c2b3f75b98e10c8051db56229465d19e66d8
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jul 25 20:40:41 2022 -0500
+
+    Update script_natives.md.
+
+commit 9fd16ca84290766378f29dd89dda917d83d4ba4b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jul 25 20:33:55 2022 -0500
+
+    Update script_natives.md.
+
+commit ef65917dcdb9324bd0ba1de70fa43682fd62040f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Jul 22 23:11:19 2022 -0500
+
+    Update script_natives.md.
+
+commit e0506f4f458cb5e06f399c25d76e0ef0a8b64d7d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Jul 22 20:57:43 2022 -0500
+
+    Update script_natives.md.
+
+commit 2100747564bbfe711b54831e52cc5c235b1fd614
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Jul 21 01:14:54 2022 -0500
+
+    Update script_natives.md.
+
+commit 9093414de9a8bb8db3795f045f2fcf5b7e08345e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jul 20 23:09:46 2022 -0500
+
+    Update script_natives.md.
+
+commit 418e6657119d2a94512b44b9330c627830079027
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jul 20 20:40:54 2022 -0500
+
+    Fix table formatting in script_natives.md.
+
+commit faa7607845a2076a9730f965c9013028b634e503
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jul 20 20:40:14 2022 -0500
+
+    Update script_natives.md.
+
+commit f14b027a05f27c2cc5e07b0e9db02749fbbfd9e4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jul 20 05:08:16 2022 -0500
+
+    Update script_natives.md.
+
+commit f5eecbbf5235338148b67db72da8e02beb286b57
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Jul 17 10:43:32 2022 -0500
+
+    More script parsing work.
+
+commit 144b0a6179e572fb3f9e0f032606e25de3419c12
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Jul 17 03:49:14 2022 -0500
+
+    More script parsing work.
+
+commit fb3918e1cf31b250c15d676c5c530700b8e26e9d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Jul 17 03:34:25 2022 -0500
+
+    Update FILETABLE mappings.
+    
+    Rename .scene extension to .script for chapters, since it is now
+    proven it's a generic script format and not specific to cutscenes.
+
+commit cc73eaacfd5e3d7abac9be359f6847400541e559
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Jul 17 03:18:40 2022 -0500
+
+    Update script_natives.md.
+
+commit 33ef19260935ed93d8fcfdadbe59fa5df08efd23
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jul 16 22:22:29 2022 -0500
+
+    Remove invalid info about return values.
+    
+    Remove invalid info about return values in script natives doc.
+
+commit 8a788d8dbf2a53722b34201d22d040bbc97e2bd1
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jul 16 21:55:26 2022 -0500
+
+    Add argument counts for some script natives.
+
+commit 6ab205a34df3486986b2ef2f6126e56c3ca38f3f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jul 16 21:54:55 2022 -0500
+
+    Rename script_call_targets.md.
+    
+    Rename script_call_targets.md to script_natives.md.
+
+commit b4f1c04f53d1b7ec962573f8cb67b8705cb7a847
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jul 16 19:38:50 2022 -0500
+
+    Add names for known script call targets to doc.
+
+commit 5c916ac7961e0f0fdf45384d23b36ad0be6119f8
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jul 16 19:28:58 2022 -0500
+
+    Add script_call_targets.md.
+
+commit 423c6e45c6dea1927b4c4087a92120c3aef17479
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jul 16 19:26:42 2022 -0500
+
+    Improve formatting in script opcodes doc.
+
+commit 666447346ed8d48dba4b5de8adc29f93f3f28095
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Jul 15 18:48:13 2022 -0500
+
+    Add script_opcodes.md.
+
+commit 9e6234c3a8bed492651bdd8d0869fefc6e66c1b6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Jul 15 16:26:50 2022 -0500
+
+    More script parsing work.
+
+commit a12e05f0534d375b3f1d3b744b4b987d7511d23f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Jul 15 13:38:22 2022 -0500
+
+    Add useful_links.md.
+
+commit 32d4662a790381b92529ba3e2ccbb75e49b69b3f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Apr 10 12:25:03 2022 -0500
+
+    Fix encoding on FILETABLE mappings.
+
+commit d48a703bbb83d73a6868cb9a333e72c278bc3db5
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Apr 10 12:21:01 2022 -0500
+
+    Update FILETABLE mappings.
+
+commit 482b46be5ec9c5d13a50ef1cbb1e6c261dc0ecc5
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Nov 24 12:14:00 2021 -0600
+
+    Add effects to FILETABLE mappings.
+
+commit 6b0ffdf95dc6e3cc243da9fdfe89a06b0f98b8a4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Nov 24 12:11:44 2021 -0600
+
+    Update FILETABLE mappings.
+    
+    - Rename death_agony to global in FILETABLE mappings.
+    - Add more files in screenplays/global in FILETABLE mappings.
+
+commit 74c0fd3168b8aafc563b14c9713fb177856060c1
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Nov 24 12:10:56 2021 -0600
+
+    Add warren report files to FILETABLE mappings.
+
+commit 1edc7cfe7905ed94927ae7174743e3ef06771835
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Nov 24 12:09:05 2021 -0600
+
+    Update FILETABLE mappings.
+    
+    - Rename music to sounds in FILETABLE mappings.
+    - Stub BGM files in FILETABLE mappings.
+
+commit 063a1aea04825a570e34ce8d2b8d4baaf95da2b1
+Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>
+Date:   Tue Feb 1 10:30:14 2022 -0600
+
+    Bump SharpZipLib to 1.3.3.
+
+commit f5c927a9058f6147aa8e080f4803b2f67465e13c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Oct 3 13:21:50 2021 -0500
+
+    Update Tommy submodule.
+
+commit ac67d16b6d1955029b7b22bcfc9ece8de00d744f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 30 21:13:18 2021 -0500
+
+    Update README.md.
+
+commit 406505abd011ceaca10735f537a5f3cfb13710b6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 23 14:19:58 2021 -0500
+
+    Update FILETABLEs.
+
+commit b0d651c5e06f8fb2b2f7a186ca782076f4108db3
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 23 14:10:32 2021 -0500
+
+    Don't split file ID in pack IDs when unpacking.
+
+commit 118957508ed1c18e2805bcefca2470df48bf032d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 23 14:09:48 2021 -0500
+
+    Clean up file detections.
+
+commit 8cfa5c72c491c3ede3930ea95664a1940cbc47c7
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 23 08:57:20 2021 -0500
+
+    Update FILETABLE mappings.
+
+commit 9ba3d533f57b104e9e19745172425a7693fe23a5
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Sep 20 14:47:03 2021 -0500
+
+    Update FILETABLE mappings.
+
+commit 543c3d3e211358975b8a7e1a62ad244ca0eaa92d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Sep 20 14:46:26 2021 -0500
+
+    Update Tommy dependency.
+
+commit b3dad3a2689b0dcc5423cdd79511475d3460c774
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Sep 20 12:40:13 2021 -0500
+
+    Replace Tommy with submodule of fork.
+
+commit c845aea4539e2b6669df6f5c90bdf2ed6b769585
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 04:46:28 2021 -0500
+
+    Fix AppVeyor config.
+    
+    Fix AppVeyor config to include configs in artifacts.
+
+commit 890ee3422f9e000d61c1334062360c77cd7c63cc
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 04:38:47 2021 -0500
+
+    Update FILETABLE mappings.
+
+commit 56da13f5d58c222733a9e684cea8027e6c08aa28
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 04:02:13 2021 -0500
+
+    Fix insert string/number variable doc.
+
+commit ee2cd681f83ff64af6878176d5a849000c740968
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 03:50:07 2021 -0500
+
+    Fix insert number variable args.
+
+commit 4bd0a73a8463a0ba458dffb74697f522c56e3e04
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 03:49:00 2021 -0500
+
+    Fix insert number variable args.
+
+commit d3c65ec330f53d770fccea6c8a765bb4b817fcb2
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 03:46:26 2021 -0500
+
+    Fix some markdown formatting.
+
+commit 6188f9db801c0a976cc0511f26d6f4b3143f9f23
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 03:44:36 2021 -0500
+
+    Update text formatting doc.
+    
+    Describe insert string/number variable.
+
+commit 6dab6c63e8e4e437d8602b47f3a2b8b57c439eca
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 01:48:25 2021 -0500
+
+    Update text formatting doc.
+    
+    Add insert variables. Maybe.
+
+commit 3b9a0581afc6d22590dfab8217afd7c38c438fc3
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 01:47:08 2021 -0500
+
+    Update text formatting doc.
+    
+    Variables in FC.
+
+commit 47c8f19a4bd5f91dcf9d6b997728f02860341a22
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Sep 19 01:19:56 2021 -0500
+
+    Update text formatting doc.
+    
+    Clarify some parts of FC.
+
+commit b62952a86dc89ae917283059de2e82d64f67ffcf
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 20:52:36 2021 -0500
+
+    Strip ext from path when unpacking nested packs.
+    
+    Strip extension from path when unpacking nested packs.
+
+commit 921b9ed874e55544da0c22941f500e5be3160dfc
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 20:13:45 2021 -0500
+
+    Update FILETABLE mappings.
+    
+    Fix mappings for .map files.
+
+commit 0b3db5f43c052600185728818abaf300deb86c16
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 20:13:03 2021 -0500
+
+    Fix unpacking modded FILETABLEs.
+
+commit 5fed989e95c5a543304e77b2651bccf7636e5c06
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 19:56:17 2021 -0500
+
+    Update FILETABLE mappings.
+
+commit 5920adb14c662fbb10bc70a23e96ee079ed7f7bb
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 19:37:37 2021 -0500
+
+    Update AppVeyor config.
+    
+    Update AppVeyor config to include configs in artifacts.
+
+commit a6884c8579022ae28e936d99fc470c59ff9339be
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 19:35:29 2021 -0500
+
+    Add initial FILETABLE mappings.
+
+commit 4b42d33d41eedfdd0d191003f17b24576bb75277
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 19:31:08 2021 -0500
+
+    Improvements to FILETABLE unpacking/packing.
+    
+    - Add support for FILETABLE entry lookup when unpacking.
+    - Use TOML instead of JSON for FILETABLE manifests.
+
+commit 8207ea6ac73aa51b141d22333c6837da2cb00d19
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 19:32:57 2021 -0500
+
+    Add shorthand for invariant string interpolation.
+
+commit 10775b333ebc52135d64bad5af0094aabfb32881
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 17:03:08 2021 -0500
+
+    Bump language version in projects.
+
+commit e5f332c7fbec072e380ed0f6fee73b942b09d294
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 16:57:33 2021 -0500
+
+    Add Tommy project, modified from original.
+    
+    Temporary addition until NuGet package for Tommy is updated.
+    
+    - Add TomlArray.IsMultiline.
+    - Fix for Tommy.Extensions.MergeWith mergeWithNew issue.
+
+commit 37793155b4464078e0a9729c5e4d46f7584a6e41
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 12:51:37 2021 -0500
+
+    Add TestScripts project.
+
+commit 0f38e49d8e44f7959057664a4e6429cdafff7325
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 12:51:17 2021 -0500
+
+    Update AppVeyor badge in README.md.
+
+commit 70e712e22a8b654fb54374f121696b667622777a
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 12:49:46 2021 -0500
+
+    Update AppVeyor config for new branch name.
+
+commit 630a78ead4889c283cf86e9aafd5d531c0405a3f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 12:43:42 2021 -0500
+
+    Update .gitignore.
+
+commit 22e9d830678ecc7ac456d7e6a582fa3e894ba49f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Sep 18 12:43:33 2021 -0500
+
+    More script parsing work.
+
+commit d59076fd7855804ba1f9dba4cb53f6aa7fa8a253
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 12:46:27 2021 -0500
+
+    Add initial parsing for event scripts.
+
+commit 3bbd05912bacd4bc9ad86da3627de415e4fb9a90
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 11:59:58 2021 -0500
+
+    Bump license.
+
+commit 3920cc44a79456cca9dfbc1f0a329abd7ed44d57
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 11:44:10 2021 -0500
+
+    Add support for Zip data in FILETABLE.
+    
+    Add support for Zip data in FILETABLE. Packing not functional yet.
+
+commit 806544ec2d5365d9dd80d2b6425f9263b377906e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 11:40:13 2021 -0500
+
+    Make Palettes public and invert palette reading.
+
+commit 3417963f3689965ad6f2956c02fce62f6d2501e4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 02:33:02 2021 -0500
+
+    Fix local name.
+
+commit 60f1d2c9e7cc90628f30d94a8d44a10c13602d66
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 02:32:27 2021 -0500
+
+    Add detection for '.task'.
+
+commit 48d66fb7b37f9d0c532da72284b1cc2de0dac2b3
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 02:32:02 2021 -0500
+
+    Update detection of EMES to .event_messages.
+
+commit 0cfdfb9afd7bc535aa4352f842a2e2e6960ae5d1
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 02:05:19 2021 -0500
+
+    Add missing props overrides.
+
+commit 56a4a3358a1453230d072537a8916cf569f0c596
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 02:04:49 2021 -0500
+
+    Rename extra to extras.
+
+commit 077b5171f0a2aa1cd8af1420cbfaacf63a6141c0
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 01:36:27 2021 -0500
+
+    Bump .NET framework version.
+
+commit 189b9cc00fbec66fd428ad23fef09aa817644190
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Sep 17 01:32:05 2021 -0500
+
+    Update external dependencies.
+
+commit 55b75191c833472e72883a234052d9195e875ef5
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 16 10:01:07 2021 -0500
+
+    Change protagonist to hero.
+
+commit 5df3c2523feb0c35d106c990015e48b2972b905d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 16 09:59:31 2021 -0500
+
+    Change choice to select.
+
+commit c09fc63cca2dabde12f879f64074e743f2f551ca
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 16 09:39:02 2021 -0500
+
+    Add links to codepoint table docs.
+
+commit 6469fec758b36744dc99ede3f923e870792e715e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 16 09:38:02 2021 -0500
+
+    Add text_encoding_codepoints_EN.md.
+
+commit 6d3c4791e5054acd8e8d5a51caa5b65220654315
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 16 09:26:16 2021 -0500
+
+    Add text_encoding_codepoints_JP.md.
+
+commit 48db89fe9fcbfa4bc3af32c5ed0e535213bb87a4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Sep 16 08:25:04 2021 -0500
+
+    Describe codepoints.
+
+commit 815b4d93f8d6e939a72a53eadb33e873f34019b2
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Sep 15 15:06:58 2021 -0500
+
+    Change glyph to icon.
+    
+    Change glyph to icon, to distinguish it from font character glyphs.
+
+commit 140d5cd1ccf5777763fe604aa96b7b069919b450
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Sep 15 00:41:11 2021 -0500
+
+    Add insert choice.
+
+commit b54a2ef483d30e7f90b4ca4800200844a986130c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon May 11 23:56:18 2020 -0500
+
+    Update README with Discord info.
+
+commit 15fffa3263b2636b646df115e7e5edb93ebf7cda
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 10:51:04 2020 -0500
+
+    Update text formatting doc.
+    
+    Minor formatting changes.
+
+commit af1d91a0ad5b8c795995aa74511d35e8d866d503
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 10:43:38 2020 -0500
+
+    Update text formatting doc.
+    
+    Update text formatting doc:
+    - Add set font palette.
+    - Add reset font palette.
+
+commit 6c130f624b563df9c17f5c7b976b3a2a1a6c6e70
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 10:32:27 2020 -0500
+
+    Update text formatting doc.
+    
+    Update text formatting doc:
+    - Add insert page break.
+    - Add indicate wrap area.
+
+commit 553a2d9bebae599d2a5483a22f75adda50c92443
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 09:33:31 2020 -0500
+
+    Update text formatting doc.
+
+commit a5ad72d09bdbe74955f2b38deb9e6c5d4e739559
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 08:00:48 2020 -0500
+
+    Update glyph descs in text formatting doc.
+
+commit 4d49b63cf4efd2b6c0195185c1e78ec1a003a870
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 07:58:00 2020 -0500
+
+    Update text formatting doc.
+    
+    Minor formatting changes.
+
+commit ca2616f7cd9d456afab8ef633613dd1a7d867232
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 07:51:45 2020 -0500
+
+    Update args & glyph table in text formatting doc.
+
+commit 8add233f8432677d18d5a5b3b82d3ac64bcca76b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 07:33:53 2020 -0500
+
+    Ignore docs directory for AppVeyor builds.
+
+commit 074b6377a791bb6ea03cf7b9390b9d1b24268be3
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 07:32:17 2020 -0500
+
+    Add glyph table to text formatting doc.
+
+commit 24931e660656f4504a6a382938a710a9767c7002
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 06:21:34 2020 -0500
+
+    Remove old text formatting doc.
+
+commit 5073e0b20e8264d7dd3895cc929805aaca51673c
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 03:09:16 2020 -0500
+
+    Add text formatting doc (markdown format).
+
+commit 6a1c95a193e5fbc6ceff77839e27aa6c79a3c5d4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Tue May 5 03:08:18 2020 -0500
+
+    Add text encoding doc.
+
+commit 8ba835b58c0aeb82f73ac71f275d30de8e7cb0ae
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat May 2 07:01:37 2020 -0500
+
+    Add detection of a few more types.
+    
+    Add detection of '.emes', '.idx0', '.invk', '.script'.
+
+commit 87402b8e14f4cd44d302c81eee7bd3e4c22442fd
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat May 2 06:59:32 2020 -0500
+
+    Add support for compressed sprites.
+    
+    Add support for compressed sprites to ExportSprite.
+
+commit bff142a9c292f07d881cf38e246b7a78a12c0e75
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat May 2 06:56:38 2020 -0500
+
+    More text formatting notes.
+
+commit d4f8f9ad5d8cd35b4cb2c322ab46860a2caa6daa
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Jan 30 08:46:45 2020 -0600
+
+    Fix detection of sprite files.
+
+commit 129e6336f786302e83cceb17fa07bb0a9d904845
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 27 09:56:06 2020 -0600
+
+    Add code for reading/writing challenge party data.
+
+commit bd7eac1ad0beecd532b9e4ab8ee58c07e1c5a9e6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 27 06:52:33 2020 -0600
+
+    Add detection of '.pgrs'.
+
+commit 749904e3efb818b28c24bffe3f112a7cd14e3421
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Jan 26 21:00:10 2020 -0600
+
+    Change detection of '.eclx' to '.xlc'.
+
+commit d9d8c588db1036f1114a00b143beb8b7840c3dd3
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Jan 26 20:58:36 2020 -0600
+
+    Rename FileExtensions to FileDetection and code cleanup.
+
+commit 6d9a8df1bde32c32496c7910671b7b9e2dc09f7b
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jan 25 11:27:25 2020 -0600
+
+    Add README.md.
+
+commit b07eace9ae5285f2b10fd980e22804d5e35d3456
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jan 25 11:22:14 2020 -0600
+
+    Display directory ID in LookupFILETABLE.
+
+commit 05b85a1fbbccfcb74a83cb04811997ac76a7987d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jan 25 11:21:29 2020 -0600
+
+    Prettify LookupFILETABLE output.
+
+commit 6590bcd87ee6872d8a9df880ed0f4a533d7ee6f6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jan 25 11:10:52 2020 -0600
+
+    Add LookupFILETABLE project.
+
+commit b1b01ce25d83f733955fc133e7a9f7ebe9128c1e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jan 25 09:45:51 2020 -0600
+
+    Oops. Remove spaces from the doc names.
+
+commit ba185fd13a3c9ffe8737c07cb4bf914307040fa1
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jan 25 09:43:57 2020 -0600
+
+    Add useful breakpoints doc.
+
+commit 30e54708a6311a3049260510162528fc19b53b31
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jan 25 09:43:48 2020 -0600
+
+    Add text formatting doc.
+
+commit f2b843e7b6e7315f9219656bc23f6e8602368c3e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sat Jan 25 09:14:38 2020 -0600
+
+    Improve PackFILETABLE packing and UnpackFILETABLE unpacking.
+    
+    - Add support to PackFILETABLE to recursively pack PAKD files.
+    - Improvements to UnpackFILETABLE so PackFILETABLE can work properly.
+
+commit 04e9c662a0d20023def4b353c4d2dc3e7109dc44
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Jan 24 10:38:21 2020 -0600
+
+    Add missing string helpers.
+
+commit 28ea566ef8d10fcd6940f86bcfd72a44411ebdd4
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Jan 24 10:35:24 2020 -0600
+
+    Add AppVeyor configuration.
+
+commit f0d4a68cf4a00994bdf8a6cc73a9490c863a69b1
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Jan 24 10:32:43 2020 -0600
+
+    Improve UnpackFILETABLE unpacking.
+    
+    Add support to UnpackFILETABLE to recursively unpack PAKD files.
+
+commit 9789a4e3de014ca7dd6f20b37e83d83cdefc60af
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Fri Jan 24 02:12:28 2020 -0600
+
+    Overhaul pack parsing and unpacking.
+
+commit 42eceef8a918355ee3ee13b666de0951051967d5
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Jan 23 03:47:01 2020 -0600
+
+    Rename solution to better distinguish the target.
+    
+    Rename solution to Let Us Cling Together to better distinguish the target this code is for.
+
+commit 77705e1d10f98fcde4f3b7e2645373d8ff172e4f
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Thu Jan 23 03:34:36 2020 -0600
+
+    Rename ConvertSprite project to ExportSprite & clean up sprite code.
+    
+    - Rename ConvertSprite project to ExportSprite.
+    - Modernization and clean up sprite parsing code.
+
+commit e2c83d29436a7d71922f07cfbfd3fcce9c9b43db
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 22 17:46:03 2020 -0600
+
+    Change detection of .sedbsscf extension to .scd (sound container data?).
+
+commit f6b2b5025db57918fa723b950222cf72d0234e4e
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 22 15:23:41 2020 -0600
+
+    Use zero for data install base offset when writing FILETABLE.BIN.
+
+commit d94e69820e274c0d25137aee9d394c76a1fb7405
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 22 15:20:40 2020 -0600
+
+    Add PackFILETABLE project.
+
+commit 8cd1f0b6bd4181233c533a5f62120eaf04e21b6d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 22 13:04:46 2020 -0600
+
+    Disable adding target framework to output path for all projects.
+
+commit 05e67f6aed9f1fbba92af16512fb3591a98d01b1
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 22 12:59:48 2020 -0600
+
+    Rename UnpackBin project to UnpackFILETABLE.
+
+commit 6de853e433b2c4f30b016485acf2ac9d3de3b06a
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 22 12:56:43 2020 -0600
+
+    Write a manifest when unpacking FILETABLE.
+
+commit 730359bbe56a530f3711e67129df1bff548559f6
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Wed Jan 22 10:04:23 2020 -0600
+
+    Improve FILETABLE parsing/unpacking.
+    
+    - Improve FILETABLE parsing (99% accurate now!).
+    - Add hardcoded list of currently known names.
+
+commit 26f12c461ad03be20b608b154d37da629df98f00
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 20 18:19:02 2020 -0600
+
+    Fix duplicate file id handling in UnpackBin.
+
+commit 834fbb483323b9e5a5208f641b6940e574201c34
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Mon Jan 20 18:00:12 2020 -0600
+
+    Overhaul FILETABLE parsing and unpacking.
+
+commit e48ff8856fb6bc0154ae8937909b92b8cc8453ba
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Jan 19 14:40:10 2020 -0600
+
+    Add license.
+
+commit ea94018733fd5309a9657b51a9591facf2a7cb67
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Jan 19 14:19:07 2020 -0600
+
+    Add external dependencies.
+
+commit f6ea805566db0e9c4537731fe4e02d51aa8f869d
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Jan 19 14:18:01 2020 -0600
+
+    Add .gitignore.
+
+commit e0fc04843d13c8bd170ce12df5287daa5dc33cd0
+Author: Rick Gibbed <rick@gibbed.us>
+Date:   Sun Feb 20 03:05:17 2011 -0600
+
+    Add original code.
