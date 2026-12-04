@@ -1,0 +1,16 @@
+AUDITORÍA DE TODAS LAS COPIAS PRELOAD FRENTE A LOS BIN PRINCIPALES
+ISO original: E:\Tactics ogre\One Vision.iso
+Entradas PRELOAD: 10
+Recursos completos idénticos: 9
+Recursos completos diferentes/sin BIN: 1
+Diferencias no confirmadas previamente (excluye solo 500/10241): 0
+Hojas PAKD diferentes/ausentes: 7
+Contenedores PAKD con cabecera/estructura diferente o ausente: 0
+Tails PAKD/PRELOAD detectados: 4
+Errores de parseo PAKD: 0
+
+RECURSOS COMPLETOS DIFERENTES O SIN CORRESPONDENCIA
+  #02 01F4/10241: DIFERENTE; 209728 vs 209728 bytes; hojas dif/aus=7; ruta=(sin ruta Gibbed directa); nota=shop_items.xlc: diferencia PRELOAD/BIN principal confirmada
+
+ARCHIVOS TSV: preload_entradas.tsv, preload_hojas.tsv, preload_pakd.tsv, preload_tails.tsv, preload_errores_pakd.tsv
+El informe es de solo lectura: no modifica la ISO ni los recursos.
