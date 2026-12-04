@@ -1,0 +1,37 @@
+{
+  "original_usrdir": "E:\\OneVisionUSRDIR",
+  "translated_usrdir": "E:\\TraducidoUSRDIR",
+  "original_filetable": {
+    "size": 61046,
+    "sha256": "194ce618030e996af8abf40514d0db89a54ab77fcc0b4205a3b8988a6e4d2b84",
+    "names": 751,
+    "dirs": 29,
+    "ft_off": 12724,
+    "total": 61046
+  },
+  "translated_filetable": {
+    "size": 61048,
+    "sha256": "c46a2b80b67cb932b7041ed189287db8e14fca40b21bf7ae00dfc79353a4b668",
+    "names": 751,
+    "dirs": 29,
+    "ft_off": 12724,
+    "total": 61048
+  },
+  "filetable_name_differences": 0,
+  "directory_metadata_differences": 0,
+  "batch_descriptor_differences": 603,
+  "directory_count": 29,
+  "filetable_entry_differences": 2625,
+  "top_level_entries_with_different_content": 532,
+  "resource_leaves_original": 19634,
+  "resource_leaves_translated": 19634,
+  "resource_leaf_status_counts": {
+    "CONTENT_CHANGED": 1081,
+    "IDENTICAL": 18553
+  },
+  "pakd_containers_original": 5258,
+  "pakd_containers_translated": 5258,
+  "pakd_containers_modified": 239,
+  "errors": 2066,
+  "output_dir": "E:\\Comparacion_USRDIR"
+}

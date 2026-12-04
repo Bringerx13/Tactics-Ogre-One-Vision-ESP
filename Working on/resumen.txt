@@ -1,0 +1,23 @@
+COMPARACIÓN USRDIR ONE VISION
+================================
+Original:  E:\OneVisionUSRDIR
+Traducida: E:\TraducidoUSRDIR
+
+FILETABLE original:  61,046 bytes | SHA-256 194ce618030e996af8abf40514d0db89a54ab77fcc0b4205a3b8988a6e4d2b84
+FILETABLE traducido: 61,048 bytes | SHA-256 c46a2b80b67cb932b7041ed189287db8e14fca40b21bf7ae00dfc79353a4b668
+Nombres cambiados: 0
+Metadatos de directorios cambiados: 0
+Descriptores de lote cambiados: 603 de 744
+Entradas FILETABLE modificadas: 2625
+Entradas de primer nivel cuyo contenido cambió: 532
+Hojas de recursos original/traducida: 19,634 / 19,634
+Contenedores PAKD con diferencias: 239
+
+ESTADO DE HOJAS DE RECURSOS:
+  IDENTICAL: 18,553
+  CONTENT_CHANGED: 1,081
+  ADDED_IN_TRANSLATED: 0
+  MISSING_IN_TRANSLATED: 0
+
+Errores de lectura: 2066
+Informes guardados en: E:\Comparacion_USRDIR
