@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151d">
+  <meta name="description" content="Catálogo en español de armas, armaduras y objetos de Tactics Ogre: One Vision v1.11d.">
+  <title>Arsenal y objetos — One Vision en español</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/catalogos.css">
+  <script defer src="assets/catalogos.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">
+      <span class="brand-mark">OV</span>
+      <span><strong>ONE VISION</strong><small>BASE DE DATOS · ESPAÑOL</small></span>
+    </a>
+    <nav class="top-links" aria-label="Navegación">
+      <a href="./">Inicio</a>
+      <a href="https://ogre-db.github.io/one-vision/" target="_blank" rel="noopener">Base original ↗</a>
+    </nav>
+  </header>
+
+  <main class="shell catalog-shell">
+    <nav class="crumbs"><a href="./">Inicio</a><span>/</span><span>Arsenal y objetos</span></nav>
+    <section class="catalog-hero">
+      <p class="eyebrow">CATÁLOGO DE EQUIPO · ONE VISION v1.11d</p>
+      <h1>Arsenal y <em>objetos</em></h1>
+      <p>Consulta las armas, armaduras y objetos del mod. Los nombres españoles se han cotejado con el CSV de la traducción; las propuestas manuales están identificadas.</p>
+      <div class="catalog-tabs" role="group" aria-label="Tipo de catálogo">
+        <button type="button" class="active" data-kind="armas">Armas <span id="count-weapons">—</span></button>
+        <button type="button" data-kind="armaduras">Armaduras <span id="count-armor">—</span></button>
+        <button type="button" data-kind="objetos">Objetos <span id="count-sundries">—</span></button>
+      </div>
+    </section>
+
+    <section class="catalog-controls" aria-label="Buscar y filtrar">
+      <label class="catalog-search"><span aria-hidden="true">⌕</span><input id="catalogSearch" type="search" placeholder="Buscar por nombre español o inglés…" autocomplete="off"></label>
+      <label class="select-control"><span>Categoría</span><select id="categorySelect"><option value="all">Todas</option></select></label>
+      <label class="select-control"><span>Ordenar por</span><select id="sortSelect"><option value="name">Nombre</option><option value="price">Precio</option><option value="level">Nivel requerido</option></select></label>
+    </section>
+
+    <div class="catalog-result-line">
+      <p id="resultCount" aria-live="polite">Cargando catálogo…</p>
+      <p class="catalog-legend"><span class="legend-dot verified"></span> Coincide con el CSV <span class="legend-dot proposal"></span> Propuesta manual</p>
+    </div>
+
+    <section class="catalog-layout">
+      <div class="catalog-list-wrap">
+        <div id="itemList" class="item-list" aria-live="polite"><div class="loading-state">Cargando los datos del equipo…</div></div>
+      </div>
+      <aside id="itemDetail" class="item-detail" aria-live="polite">
+        <div class="detail-empty"><span>⚔</span><h2>Selecciona un objeto</h2><p>Elige una entrada del catálogo para consultar sus estadísticas y detalles.</p></div>
+      </aside>
+    </section>
+
+    <section class="source-note">
+      <p><strong>Sobre los datos:</strong> las estadísticas y clasificaciones corresponden a One Vision v1.11d. Los nombres marcados como coincidentes proceden de una comparación exacta con las entradas de `battle_text.xlc` del CSV privado del proyecto. Las propuestas manuales se muestran como tales para facilitar su revisión.</p>
+      <p>Referencia de datos: <a href="https://ogre-db.github.io/one-vision/" target="_blank" rel="noopener">ogre-db — One Vision</a>. La base original sigue siendo la autoridad para cualquier dato que aún no esté disponible aquí.</p>
+    </section>
+  </main>
+  <footer class="footer"><span>TACTICS OGRE · ONE VISION · ESPAÑOL</span><a href="./">Volver al inicio ↑</a></footer>
+</body>
+</html>
