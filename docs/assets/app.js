@@ -33,7 +33,7 @@
       const label = term.status === 'ok' ? 'Coherente' : 'Revisar';
       return '<tr>' +
         '<td>' + escapeHtml(term.en) + '</td>' +
-        '<td>' + escapeHtml(term.es) + (term.variants?.length ? '<div class="muted-variant">Variantes detectadas: ' + escapeHtml(term.variants.join(', ')) + '</div>' : '') + '</td>' +
+        '<td>' + escapeHtml(term.es) + (term.variants?.length ? '<div class="muted-variant">Otras formas según el contexto: ' + escapeHtml(term.variants.join(', ')) + '</div>' : '') + '</td>' +
         '<td><span class="tag ' + (term.status === 'ok' ? 'ok' : 'review') + '">' + label + '</span><div>' + escapeHtml(term.note) + '</div></td>' +
       '</tr>';
     }).join('');
