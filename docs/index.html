@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151d">
+  <meta name="description" content="Base de datos en español de Tactics Ogre: One Vision. Catálogos, términos y herramientas para la versión española.">
+  <title>One Vision — Base de datos en español</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Inicio de la base de datos">
+      <span class="brand-mark">OV</span>
+      <span><strong>ONE VISION</strong><small>BASE DE DATOS · ESPAÑOL</small></span>
+    </a>
+    <nav class="top-links" aria-label="Enlaces externos">
+      <a href="https://ogre-db.github.io/one-vision/" target="_blank" rel="noopener">Base original ↗</a>
+      <a href="https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP" target="_blank" rel="noopener">Proyecto de traducción ↗</a>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">TACTICS OGRE: LET US CLING TOGETHER · PSP</p>
+        <h1>One Vision,<br><em>en español.</em></h1>
+        <p class="lead">Una guía de consulta para el mod One Vision v1.11d, adaptada a la terminología de la traducción española.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#catalogos">Explorar la base de datos</a>
+          <a class="button secondary" href="#auditoria">Consultar glosario</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Estado del proyecto">
+        <div class="sigil">⚔</div>
+        <p class="panel-kicker">EDICIÓN EN ESPAÑOL</p>
+        <strong>Versión inicial</strong>
+        <span class="status-pill"><i></i> En desarrollo</span>
+        <p class="panel-note">La estructura independiente está creada. Los catálogos y las herramientas se irán incorporando y verificando por etapas.</p>
+      </div>
+    </section>
+
+    <section class="section" id="catalogos">
+      <div class="section-heading">
+        <div><p class="eyebrow">CONTENIDO</p><h2>Explora One Vision</h2></div>
+        <p>El objetivo es reunir en un solo sitio los datos del mod y sus herramientas de consulta, con nombres y términos coherentes con la traducción.</p>
+      </div>
+      <div class="catalog-grid">
+        <article class="catalog-card">
+          <span class="card-icon">⚔</span><div><h3>Arsenal</h3><p>Armas, armaduras, escudos, accesorios y objetos consumibles.</p></div><span class="card-state">En preparación</span>
+        </article>
+        <article class="catalog-card">
+          <span class="card-icon">♜</span><div><h3>Ejército</h3><p>Personajes, clases, características, habilidades y técnicas.</p></div><span class="card-state">En preparación</span>
+        </article>
+        <article class="catalog-card">
+          <span class="card-icon">✧</span><div><h3>Magia y efectos</h3><p>Hechizos, elementos, estados alterados, efectos y resistencias.</p></div><span class="card-state">En preparación</span>
+        </article>
+        <article class="catalog-card">
+          <span class="card-icon">▤</span><div><h3>Botín y fabricación</h3><p>Obtención de objetos, enemigos, localizaciones y materiales.</p></div><span class="card-state">En preparación</span>
+        </article>
+        <article class="catalog-card">
+          <span class="card-icon">⌘</span><div><h3>Herramientas</h3><p>Calculadora de daño, simulador del Tarot y generador CWCheat.</p></div><span class="card-state">En preparación</span>
+        </article>
+        <article class="catalog-card">
+          <span class="card-icon">⌖</span><div><h3>Guías</h3><p>Instalación, compatibilidad, mecánicas y documentación del mod.</p></div><span class="card-state">En preparación</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section audit-section" id="auditoria">
+      <div class="section-heading">
+        <div><p class="eyebrow">CONTROL DE CALIDAD</p><h2>Glosario y auditoría</h2></div>
+        <p>Selección de términos contrastados con el CSV de traducción del proyecto. Las discrepancias se muestran para que no se conviertan en errores de la web.</p>
+      </div>
+      <div class="audit-toolbar">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="termSearch" type="search" placeholder="Buscar en inglés o español…" autocomplete="off"></label>
+        <select id="auditFilter" aria-label="Filtrar términos">
+          <option value="all">Todos los términos</option>
+          <option value="ok">Coherentes</option>
+          <option value="review">Requieren revisión</option>
+        </select>
+      </div>
+      <div class="audit-summary" id="auditSummary" aria-live="polite"></div>
+      <div class="table-wrap">
+        <table class="audit-table">
+          <thead><tr><th>Término original</th><th>Forma española acordada</th><th>Auditoría del CSV</th></tr></thead>
+          <tbody id="termRows"><tr><td colspan="3">Cargando el glosario…</td></tr></tbody>
+        </table>
+      </div>
+      <p class="audit-footnote">El CSV completo se utiliza como referencia interna de auditoría y no se publica en esta web. Esta tabla contiene únicamente términos seleccionados y sus observaciones.</p>
+    </section>
+
+    <section class="credits">
+      <div><p class="eyebrow">CRÉDITOS Y REFERENCIAS</p><h2>Un proyecto comunitario</h2></div>
+      <p>Esta página es una implementación independiente en español para acompañar la traducción. One Vision es un mod de <strong>raics</strong>. La base de datos original en inglés, mantenida por <strong>ogre-db</strong>, sigue siendo la referencia para consultar sus datos mientras se desarrolla esta edición.</p>
+      <div class="credit-links">
+        <a href="https://ogre-db.github.io/one-vision/" target="_blank" rel="noopener">Base de datos original</a>
+        <a href="https://www.moddb.com/mods/one-vision1" target="_blank" rel="noopener">One Vision en ModDB</a>
+        <a href="https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP" target="_blank" rel="noopener">Traducción al español</a>
+      </div>
+      <p class="disclaimer">Proyecto de aficionados no oficial y no afiliado a Square Enix ni a los autores del mod o de la base de datos original. Los créditos y enlaces se incluyen para reconocer las fuentes y dirigir a los usuarios a ellas.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><span>TACTICS OGRE · ONE VISION · ESPAÑOL</span><span>Hecho para consultar, comparar y jugar.</span></footer>
+</body>
+</html>
