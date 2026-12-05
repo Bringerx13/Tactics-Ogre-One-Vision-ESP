@@ -5,7 +5,7 @@
     "source": "https://ogre-db.github.io/one-vision/",
     "translation_audit": "Tactics_Ogre_espanol_neutral_desde_hash.csv",
     "audit_csv_rows": 23435,
-    "note": "Los nombres marcados como csv coinciden con traducciones exactas de battle_text.xlc. Las propuestas manuales no aparecen en el CSV y quedan identificadas para revisión."
+    "note": "Los nombres marcados como csv tienen una traducción localizada en battle_text.xlc. Cuando el catálogo y el CSV usan nombres distintos o variantes, se conserva el nombre del catálogo y se muestra el nombre con el que aparece en el CSV. Las propuestas manuales, si las hubiera, quedan identificadas para revisión."
   },
   "categories": {
     "armas": {
@@ -11570,8 +11570,8 @@
       "id": 284,
       "kind": "armas",
       "name": "Biblion Teratus",
-      "name_es": "Biblion Teratus",
-      "translation_status": "propuesta",
+      "name_es": "Biblion Teratos",
+      "translation_status": "csv",
       "type_label": "Grimorios",
       "subtype_label": null,
       "typ": 175,
@@ -11601,7 +11601,10 @@
       "ing2": 0,
       "ing3": 0,
       "ing4": 0,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "Biblion Teratos",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "La web lo registra como «Biblion Teratus»; el CSV escribe «Biblion Teratos»."
     },
     {
       "id": 285,
@@ -15308,7 +15311,7 @@
       "kind": "armas",
       "name": "Icarus Bolter",
       "name_es": "Ballesta de Ícaro",
-      "translation_status": "propuesta",
+      "translation_status": "csv",
       "type_label": "Ballestas",
       "subtype_label": null,
       "typ": 179,
@@ -15338,7 +15341,10 @@
       "ing2": 1545,
       "ing3": 1093,
       "ing4": 0,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "Icarus Bowgun",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "La web lo registra como «Icarus Bolter»; el CSV lo identifica como «Icarus Bowgun»."
     },
     {
       "id": 361,
@@ -24852,8 +24858,8 @@
       "id": 1034,
       "kind": "objetos",
       "name": "Gerum Powder",
-      "name_es": "Polvo de Gerum",
-      "translation_status": "propuesta",
+      "name_es": "Polvo de Gerun",
+      "translation_status": "csv",
       "type_label": "Consumibles",
       "subtype_label": null,
       "typ": 32,
@@ -24866,7 +24872,10 @@
       "ing2": 1513,
       "ing3": 0,
       "ing4": 0,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "Gerun Powder",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "La web lo registra como «Gerum Powder»; el CSV escribe «Gerun Powder»."
     },
     {
       "id": 1035,
@@ -25232,8 +25241,8 @@
       "id": 1064,
       "kind": "objetos",
       "name": "Dynast King's Mead",
-      "name_es": "Hidromiel del rey Dinasta",
-      "translation_status": "propuesta",
+      "name_es": "Hidromiel del Rey Dinasta",
+      "translation_status": "csv",
       "type_label": "Consumibles",
       "subtype_label": null,
       "typ": 32,
@@ -25246,7 +25255,10 @@
       "ing2": 0,
       "ing3": 0,
       "ing4": 0,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "Dynast-King's Mead",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "El CSV incluye el guion en «Dynast-King's Mead»."
     },
     {
       "id": 1065,
@@ -26312,8 +26324,8 @@
       "id": 1347,
       "kind": "objetos",
       "name": "Palace Guide 1st Ed",
-      "name_es": "Guía del Palacio (1.ª ed.)",
-      "translation_status": "propuesta",
+      "name_es": "Guía del Palacio 1.ª ed.",
+      "translation_status": "csv",
       "type_label": "Consumibles",
       "subtype_label": null,
       "typ": 32,
@@ -26326,14 +26338,17 @@
       "ing2": 1414,
       "ing3": 1073,
       "ing4": 1492,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "Palace Guide, 1st Ed.",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "El CSV lo registra como «Palace Guide, 1st Ed.»."
     },
     {
       "id": 1351,
       "kind": "objetos",
       "name": "Palace Guide 2nd Ed",
-      "name_es": "Guía del Palacio (2.ª ed.)",
-      "translation_status": "propuesta",
+      "name_es": "Guía del Palacio, 2.ª ed.",
+      "translation_status": "csv",
       "type_label": "Consumibles",
       "subtype_label": null,
       "typ": 32,
@@ -26346,14 +26361,17 @@
       "ing2": 1414,
       "ing3": 1073,
       "ing4": 1500,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "Palace Guide, 2nd Ed.",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "El CSV lo registra como «Palace Guide, 2nd Ed.»."
     },
     {
       "id": 1392,
       "kind": "objetos",
       "name": "Palace Guide 3rd Ed",
-      "name_es": "Guía del Palacio (3.ª ed.)",
-      "translation_status": "propuesta",
+      "name_es": "Guía del Palacio de los Muertos, 3.ª ed.",
+      "translation_status": "csv",
       "type_label": "Consumibles",
       "subtype_label": null,
       "typ": 32,
@@ -26366,7 +26384,10 @@
       "ing2": 1414,
       "ing3": 1073,
       "ing4": 1096,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "Palace Guide, 3rd Ed.",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "El CSV lo registra como «Palace Guide, 3rd Ed.»."
     },
     {
       "id": 1084,
@@ -32432,8 +32453,8 @@
       "id": 1433,
       "kind": "objetos",
       "name": "Juggernaut's Mark",
-      "name_es": "Marca de Juggernaut",
-      "translation_status": "propuesta",
+      "name_es": "Marca del Destructor",
+      "translation_status": "csv",
       "type_label": "Marcas de clase",
       "subtype_label": null,
       "typ": 35,
@@ -32446,7 +32467,10 @@
       "ing2": 1523,
       "ing3": 1509,
       "ing4": 1074,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "Destroyer's Mark",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "El nombre del catálogo es «Juggernaut's Mark», pero el CSV lo registra como «Destroyer's Mark»; su descripción dice que permite convertirse en JUGGERNAUT/TITANIA."
     },
     {
       "id": 1434,
@@ -34892,8 +34916,8 @@
       "id": 1556,
       "kind": "objetos",
       "name": "2H Sword Enchiridion",
-      "name_es": "Manual de espada a dos manos",
-      "translation_status": "propuesta",
+      "name_es": "Guía de espadas de dos manos",
+      "translation_status": "csv",
       "type_label": "Recetas",
       "subtype_label": null,
       "typ": 37,
@@ -34906,7 +34930,10 @@
       "ing2": 0,
       "ing3": 0,
       "ing4": 0,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "2-H Sword Enchiridion",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "El CSV escribe «2-H Sword Enchiridion»."
     },
     {
       "id": 1557,
@@ -35032,8 +35059,8 @@
       "id": 1563,
       "kind": "objetos",
       "name": "2H Katana Enchiridion",
-      "name_es": "Manual de katana a dos manos",
-      "translation_status": "propuesta",
+      "name_es": "Guía de katanas de dos manos",
+      "translation_status": "csv",
       "type_label": "Recetas",
       "subtype_label": null,
       "typ": 37,
@@ -35046,7 +35073,10 @@
       "ing2": 0,
       "ing3": 0,
       "ing4": 0,
-      "notes": 0
+      "notes": 0,
+      "csv_name": "2-H Katana Enchiridion",
+      "translation_match": "nombre-alternativo",
+      "translation_note": "El CSV escribe «2-H Katana Enchiridion»."
     },
     {
       "id": 1564,
