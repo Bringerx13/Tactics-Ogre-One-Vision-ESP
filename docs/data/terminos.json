@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "source_audit": {
+    "file": "Tactics_Ogre_espanol_neutral_desde_hash.csv",
+    "rows": 23435,
+    "translated_rows": 22121,
+    "note": "El CSV completo se utiliza internamente para auditoría. No se distribuye desde esta web."
+  },
+  "terms": [
+    {
+      "en": "HP",
+      "es": "PS",
+      "status": "ok",
+      "variants": [],
+      "note": "El CSV usa PS en descripciones traducidas, por ejemplo «Infusion de PS», «RESTAURA PS» y «PS MÁX.»; 157 filas contienen el término original HP."
+    },
+    {
+      "en": "MP",
+      "es": "PM",
+      "status": "ok",
+      "variants": [],
+      "note": "El CSV usa PM en traducciones como «Conservar PM», «Infusion de PM» y «restaura parte de sus PS/PM»; 130 filas contienen MP."
+    },
+    {
+      "en": "TP",
+      "es": "PT",
+      "status": "review",
+      "variants": [
+        "TP"
+      ],
+      "note": "Hay traducciones con PT (por ejemplo, «PT MAX. I»), pero otras conservan TP en descripciones. Se debe normalizar antes de darlo por cerrado; 194 filas contienen TP."
+    },
+    {
+      "en": "RT",
+      "es": "TE",
+      "status": "review",
+      "variants": [
+        "RT"
+      ],
+      "note": "El CSV traduce algunas apariciones como TE («Conservar TE», «reinicia el TE»), pero otras conservan RT. Se debe normalizar; 73 filas contienen RT."
+    },
+    {
+      "en": "Art of War",
+      "es": "Arte de Guerra",
+      "status": "ok",
+      "variants": [],
+      "note": "Coincide con la entrada de nombre en battle_text.xlc. Mantener «Arte de Guerra», sin artículo."
+    },
+    {
+      "en": "Parry",
+      "es": "Parada",
+      "status": "ok",
+      "variants": [],
+      "note": "Coincide en battle_text.xlc y menu_data/8.xlc."
+    },
+    {
+      "en": "Spellstrike",
+      "es": "Golpe mágico",
+      "status": "ok",
+      "variants": [],
+      "note": "Coincide con las entradas de battle_text.xlc."
+    },
+    {
+      "en": "Shackled",
+      "es": "Atado",
+      "status": "ok",
+      "variants": [],
+      "note": "Coincide con el nombre de estado en battle_text.xlc."
+    },
+    {
+      "en": "Knockback",
+      "es": "Empuje",
+      "status": "review",
+      "variants": [
+        "Empujar"
+      ],
+      "note": "El CSV contiene «Empujar» en dos etiquetas de menú/guía; el término estándar del proyecto es «Empuje». Corregir esas apariciones para mantener la categoría como sustantivo."
+    },
+    {
+      "en": "STOP",
+      "es": "PARO",
+      "status": "review",
+      "variants": [
+        "DETENER",
+        "Parar"
+      ],
+      "note": "El CSV contiene «DETENER» en menu_data/10.xlc y «Parar» en el menú del Warren Report. El glosario del proyecto fija «PARO»; revisar ambas entradas."
+    }
+  ]
+}
