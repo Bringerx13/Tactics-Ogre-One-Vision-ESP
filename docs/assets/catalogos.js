@@ -57,7 +57,7 @@
     const filtered=allItems.filter(item=>{
       if(item.kind!==kind)return false;
       if(selectedCategory!=='all'&&(item.type_label||'Otros')!==selectedCategory)return false;
-      const haystack=[item.name,item.name_es,item.type_label,item.subtype_label].join(' ').toLocaleLowerCase('es');
+      const haystack=[item.name,item.name_es,item.csv_name,item.type_label,item.subtype_label].join(' ').toLocaleLowerCase('es');
       return !q||haystack.includes(q);
     });
     const mode=sort.value;
@@ -78,7 +78,7 @@
     }
     list.innerHTML=filtered.map(item=>{
       const status=item.translation_status==='propuesta'?'proposal':'verified';
-      const statusText=status==='proposal'?'Propuesta':'CSV';
+      const statusText=status==='proposal'?'Propuesta':(item.csv_name?'CSV · variante':'CSV');
       return '<button type="button" class="item-card '+(item.id===selectedId?'selected':'')+'" data-id="'+item.id+'">'+
         '<div class="item-card-top"><span class="item-category">'+escapeHtml(item.type_label||'Otros')+'</span><span class="item-status '+status+'">'+statusText+'</span></div>'+
         '<strong>'+escapeHtml(shownName(item))+'</strong>'+
@@ -108,8 +108,10 @@
     const values=keys.map(k=>statCell(k,item[k])).filter(Boolean).join('');
     const sub=item.subtype_label?'<div class="detail-original">Tipo de armadura: '+escapeHtml(item.subtype_label)+'</div>':'';
     const status=proposal?
-      '<div class="detail-audit proposal"><strong>Propuesta manual.</strong> Este nombre no aparece como coincidencia exacta en el CSV. Se eligió por contexto y queda identificado para revisión.</div>':
-      '<div class="detail-audit"><strong>Coincidencia exacta con el CSV.</strong> El nombre español coincide con una entrada de battle_text.xlc.</div>';
+      '<div class="detail-audit proposal"><strong>Propuesta manual.</strong> No se ha localizado una entrada equivalente en el CSV; queda identificada para revisión.</div>':
+      item.csv_name?
+      '<div class="detail-audit"><strong>Entrada localizada en battle_text.xlc.</strong> El catálogo usa «'+escapeHtml(item.name)+'»; el CSV la registra como «'+escapeHtml(item.csv_name)+'» y la traduce como «'+escapeHtml(item.name_es)+'». '+escapeHtml(item.translation_note||'')+'</div>':
+      '<div class="detail-audit"><strong>Coincidencia con el CSV.</strong> El nombre español coincide con una entrada de battle_text.xlc.</div>';
     detail.innerHTML='<div class="detail-topline"><span class="item-category">'+escapeHtml(item.type_label||kindTitles[kind])+'</span><span class="detail-id">ID '+escapeHtml(item.id)+'</span></div>'+
       '<h2>'+escapeHtml(shownName(item))+'</h2><div class="detail-original">'+escapeHtml(item.name)+'</div>'+sub+status+
       '<div class="detail-stats">'+values+'</div>'+
