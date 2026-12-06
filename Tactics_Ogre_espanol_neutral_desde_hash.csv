@@ -802,8 +802,8 @@ battle/battle_data_release/battle_text.xlc,XLC,387,4,,,{span 02 9e01 0b 08}Throw
 battle/battle_data_release/battle_text.xlc,XLC,388,4,,,{span 02 ce01 10 08}Shuriken,35,{span 02 ce01 10 08},Shuriken
 battle/battle_data_release/battle_text.xlc,XLC,389,4,,,{span 02 8e01 0c 08}Throw Stone,31,{span 02 8e01 0c 08},Lanzar Piedra
 battle/battle_data_release/battle_text.xlc,XLC,390,4,,,{span 02 9a01 0d 08}Malediction,32,{span 02 9a01 0d 08},Maldición
-battle/battle_data_release/battle_text.xlc,XLC,391,4,,,{span 02 9c01 0d 08}Lob Boulder,32,{span 02 9c01 0d 08},Lanzarrocas
-battle/battle_data_release/battle_text.xlc,XLC,392,4,,,{span 02 a401 0d 08}Boulder Toss,32,{span 02 a401 0d 08},Lanzamiento de Roca
+battle/battle_data_release/battle_text.xlc,XLC,391,4,,,{span 02 9c01 0d 08}Lob Boulder,32,{span 02 9c01 0d 08},Lanzar Roca
+battle/battle_data_release/battle_text.xlc,XLC,392,4,,,{span 02 a401 0d 08}Boulder Toss,32,{span 02 a401 0d 08},Lanza Peñon
 battle/battle_data_release/battle_text.xlc,XLC,395,4,,,{span 02 b801 10 08}Longhorn,35,{span 02 b801 10 08},Cuerno largo
 battle/battle_data_release/battle_text.xlc,XLC,396,4,,,{span 02 ac01 0f 08}Hyperion,34,{span 02 ac01 0f 08},Hyperion
 battle/battle_data_release/battle_text.xlc,XLC,397,4,,,{span 02 6401 08 08}Buckler,27,{span 02 6401 08 08},Broquel
@@ -1270,7 +1270,7 @@ battle/battle_data_release/battle_text.xlc,XLC,857,4,,,{span 02 c401 12 08}Demon
 battle/battle_data_release/battle_text.xlc,XLC,858,4,,,{span 02 8801 09 08}Emmeth,28,{span 02 8801 09 08},Emmeth
 battle/battle_data_release/battle_text.xlc,XLC,859,4,,,{span 02 5e01 07 08}Agony,26,{span 02 5e01 07 08},Agonía
 battle/battle_data_release/battle_text.xlc,XLC,860,4,,,{span 02 9201 0c 08}Springboard,31,{span 02 9201 0c 08},Trampolín
-battle/battle_data_release/battle_text.xlc,XLC,861,4,,,{span 02 7401 09 08}Teleport,28,{span 02 7401 09 08},Teletransporte
+battle/battle_data_release/battle_text.xlc,XLC,861,4,,,{span 02 7401 09 08}Teleport,28,{span 02 7401 09 08},Portal
 battle/battle_data_release/battle_text.xlc,XLC,862,4,,,{span 02 8801 09 08}Arbiter,28,{span 02 8801 09 08},Árbitro
 battle/battle_data_release/battle_text.xlc,XLC,863,4,,,{span 02 e601 14 08}Soul Harvest,39,{span 02 e601 14 08},Cosecha de Almas
 battle/battle_data_release/battle_text.xlc,XLC,864,4,,,{span 02 c401 10 08}Renewal,35,{span 02 c401 10 08},Regeneración
@@ -1623,7 +1623,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1236,4,,,{span 02 8801 0b 08}Mind
 battle/battle_data_release/battle_text.xlc,XLC,1237,4,,,{span 02 bc01 0f 08}Healing Strike,34,{span 02 bc01 0f 08},Golpe Curativo
 battle/battle_data_release/battle_text.xlc,XLC,1238,4,,,{span 02 8a01 0a 08}Speedstar,29,{span 02 8a01 0a 08},Velocidad Estelar
 battle/battle_data_release/battle_text.xlc,XLC,1239,4,,,{span 02 b001 0e 08}Torinoko,33,{span 02 b001 0e 08},Torinoko
-battle/battle_data_release/battle_text.xlc,XLC,1240,4,,,{span 02 9401 0b 08}Last Rites,30,{span 02 9401 0b 08},Ultimos Ritos
+battle/battle_data_release/battle_text.xlc,XLC,1240,4,,,{span 02 9401 0b 08}Last Rites,30,{span 02 9401 0b 08},Extremaunción
 battle/battle_data_release/battle_text.xlc,XLC,1241,4,,,{span 02 b801 0f 08}Tabula Rasa,34,{span 02 b801 0f 08},Tabula Rasa
 battle/battle_data_release/battle_text.xlc,XLC,1242,4,,,{span 02 ce01 12 08}Mother's Blessing,37,{span 02 ce01 12 08},Bendicion Maternal
 battle/battle_data_release/battle_text.xlc,XLC,1243,4,,,{span 02 d201 11 08}Armata Strigoi,36,{span 02 d201 11 08},Armata Strigoi
@@ -2039,7 +2039,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1656,4,,,{span 02 8801 0b 08}Mind
 battle/battle_data_release/battle_text.xlc,XLC,1657,4,,,{span 02 bc01 0f 08}Healing Strike,34,{span 02 bc01 0f 08},Golpe Curativo
 battle/battle_data_release/battle_text.xlc,XLC,1658,4,,,{span 02 8a01 0a 08}Speedstar,29,{span 02 8a01 0a 08},Velocidad Estelar
 battle/battle_data_release/battle_text.xlc,XLC,1659,4,,,{span 02 b001 0e 08}Torinoko,33,{span 02 b001 0e 08},Torinoko
-battle/battle_data_release/battle_text.xlc,XLC,1660,4,,,{span 02 9401 0b 08}Last Rites,30,{span 02 9401 0b 08},Ultimos Ritos
+battle/battle_data_release/battle_text.xlc,XLC,1660,4,,,{span 02 9401 0b 08}Last Rites,30,{span 02 9401 0b 08},Extremaunción
 battle/battle_data_release/battle_text.xlc,XLC,1661,4,,,{span 02 b801 0f 08}Tabula Rasa,34,{span 02 b801 0f 08},Tabula Rasa
 battle/battle_data_release/battle_text.xlc,XLC,1662,4,,,{span 02 ce01 12 08}Mother's Blessing,37,{span 02 ce01 12 08},Bendicion Maternal
 battle/battle_data_release/battle_text.xlc,XLC,1663,4,,,{span 02 d201 11 08}Armata Strigoi,36,{span 02 d201 11 08},Armata Strigoi
@@ -2507,7 +2507,7 @@ battle/battle_data_release/battle_text.xlc,XLC,2128,4,,,{span 02 f801 16 08}Demo
 battle/battle_data_release/battle_text.xlc,XLC,2129,4,,,"{span 04 0801 16 08}Palace Guide, 1st Ed.",41,{span 04 0801 16 08},Guía del Palacio 1.ª ed.
 battle/battle_data_release/battle_text.xlc,XLC,2130,4,,,{span 02 f801 14 08}Agony Arcana,39,{span 02 f801 14 08},Arcano Agonía
 battle/battle_data_release/battle_text.xlc,XLC,2131,4,,,{span 02 ee01 13 08}Springboard Arcana,38,{span 02 ee01 13 08},Arcano Trampolín
-battle/battle_data_release/battle_text.xlc,XLC,2132,4,,,{span 02 e601 13 08}Teleport Arcana,38,{span 02 e601 13 08},Arcano Teletransporte
+battle/battle_data_release/battle_text.xlc,XLC,2132,4,,,{span 02 e601 13 08}Teleport Arcana,38,{span 02 e601 13 08},Arcano Portal
 battle/battle_data_release/battle_text.xlc,XLC,2133,4,,,"{span 04 0c01 16 08}Palace Guide, 2nd Ed.",41,{span 04 0c01 16 08},"Guía del Palacio, 2.ª ed."
 battle/battle_data_release/battle_text.xlc,XLC,2134,4,,,{span 02 f601 16 08}Soul Harvest Arcana,41,{span 02 f601 16 08},Arcano Cosecha de almas
 battle/battle_data_release/battle_text.xlc,XLC,2135,4,,,{span 04 0a01 16 08}Renewal Arcana,41,{span 04 0a01 16 08},Arcano Regeneración
@@ -2573,9 +2573,9 @@ battle/battle_data_release/battle_text.xlc,XLC,2198,4,,,{span 02 b801 0f 08}Warr
 battle/battle_data_release/battle_text.xlc,XLC,2199,4,,,{span 02 aa01 0e 08}Archer's Mark,33,{span 02 aa01 0e 08},Marca de Arquero
 battle/battle_data_release/battle_text.xlc,XLC,2200,4,,,{span 02 9c01 0c 08}Mage's Mark,31,{span 02 9c01 0c 08},Marca de Mago
 battle/battle_data_release/battle_text.xlc,XLC,2201,4,,,{span 02 9a01 0d 08}Monk's Mark,32,{span 02 9a01 0d 08},Marca de Monje
-battle/battle_data_release/battle_text.xlc,XLC,2202,4,,,{span 02 ee01 13 08}Spellblade's Mark,38,{span 02 ee01 13 08},Marca de Espadachín mágico
+battle/battle_data_release/battle_text.xlc,XLC,2202,4,,,{span 02 ee01 13 08}Spellblade's Mark,38,{span 02 ee01 13 08},Marca de Hoja Mágica
 battle/battle_data_release/battle_text.xlc,XLC,2203,4,,,{span 02 aa01 0e 08}Knight's Mark,33,{span 02 aa01 0e 08},Marca de Caballero
-battle/battle_data_release/battle_text.xlc,XLC,2204,4,,,{span 02 e601 13 08}Dreadknight's Mark,38,{span 02 e601 13 08},Marca de Caballero Tétrico
+battle/battle_data_release/battle_text.xlc,XLC,2204,4,,,{span 02 e601 13 08}Dreadknight's Mark,38,{span 02 e601 13 08},Marca de Cab. Tétrico
 battle/battle_data_release/battle_text.xlc,XLC,2205,4,,,{span 02 cc01 11 08}Berserker's Mark,36,{span 02 cc01 11 08},Marca de Bárbaro
 battle/battle_data_release/battle_text.xlc,XLC,2206,4,,,{span 02 de01 11 08}Swordsman's Mark,36,{span 02 de01 11 08},Marca de Espadachín
 battle/battle_data_release/battle_text.xlc,XLC,2207,4,,,{span 02 c001 0f 08}Dragoon's Mark,34,{span 02 c001 0f 08},Marca de Dragoon
@@ -4954,7 +4954,7 @@ battle/battle_data_release/battle_text.xlc,XLC,2198,8,,,{span 06 7801 35 08}Perm
 battle/battle_data_release/battle_text.xlc,XLC,2199,8,,,{span 06 6a01 34 08}Permits a character to become an ARCHER.,71,{span 06 6a01 34 08},Permite que un personaje se convierta en ARQUERO.
 battle/battle_data_release/battle_text.xlc,XLC,2200,8,,,{span 06 6801 34 08}Permits a character to become a WIZARD/SORCERESS.,71,{span 06 6801 34 08},Permite que un personaje se convierta en MAGO/HECHICERA.
 battle/battle_data_release/battle_text.xlc,XLC,2201,8,,,{span 06 6001 34 08}Permits a character to become a CLERIC/MONK.,71,{span 06 6001 34 08},Permite que un personaje se convierta en CLÉRIGO/MONJE.
-battle/battle_data_release/battle_text.xlc,XLC,2202,8,,,{span 06 ae01 39 08}Permits a character to become a SPELLBLADE/VALKYRIE.,76,{span 06 ae01 39 08},Permite que un personaje se convierta en ESPADACHÍN MÁGICO/VALQUIRIA.
+battle/battle_data_release/battle_text.xlc,XLC,2202,8,,,{span 06 ae01 39 08}Permits a character to become a SPELLBLADE/VALKYRIE.,76,{span 06 ae01 39 08},Permite que un personaje se convierta en HOJA MÁGICA/VALQUIRIA.
 battle/battle_data_release/battle_text.xlc,XLC,2203,8,,,{span 06 6201 34 08}Permits a character to become a KNIGHT.,71,{span 06 6201 34 08},Permite que un personaje se convierta en CABALLERO.
 battle/battle_data_release/battle_text.xlc,XLC,2204,8,,,{span 06 ca01 3b 08}Permits a character to become a TERROR KNIGHT.,78,{span 06 ca01 3b 08},Permite que un personaje se convierta en CABALLERO TÉTRICO.
 battle/battle_data_release/battle_text.xlc,XLC,2205,8,,,{span 06 9401 37 08}Permits a character to become a BERSERKER/MAENAD.,74,{span 06 9401 37 08},Permite que un personaje se convierta en BÁRBARO/MÉNADE.
@@ -5576,7 +5576,7 @@ battle/battle_data_release/class_text.xlc,XLC,1,4,,,{span 02 6c01 08 08}Warrior,
 battle/battle_data_release/class_text.xlc,XLC,2,4,,,{span 02 5e01 07 08}Archer,26,{span 02 5e01 07 08},Arquero
 battle/battle_data_release/class_text.xlc,XLC,3,4,,,{span 02 5c01 07 08}Wizard,26,{span 02 5c01 07 08},Mago
 battle/battle_data_release/class_text.xlc,XLC,4,4,,,{span 02 5401 07 08}Cleric,26,{span 02 5401 07 08},Clérigo
-battle/battle_data_release/class_text.xlc,XLC,5,4,,,{span 02 9e01 0b 08}Spellblade,31,{span 02 9e01 0b 08},Espadachín Mágico
+battle/battle_data_release/class_text.xlc,XLC,5,4,,,{span 02 9e01 0b 08}Spellblade,31,{span 02 9e01 0b 08},Hoja Mágica
 battle/battle_data_release/class_text.xlc,XLC,6,4,,,{span 02 5e01 07 08}Knight,26,{span 02 5e01 07 08},Caballero
 battle/battle_data_release/class_text.xlc,XLC,7,4,,,{span 02 ac01 0e 08}Terror Knight,33,{span 02 ac01 0e 08},Caballero Tétrico
 battle/battle_data_release/class_text.xlc,XLC,8,4,,,{span 02 8001 0a 08}Berserker,29,{span 02 8001 0a 08},Bárbaro
@@ -5947,7 +5947,7 @@ battle/battle_data_release/class_text.xlc,XLC,81,12,,,"A {if 02}formerly living 
 battle/battle_data_release/class_text.xlc,XLC,82,12,,,"A {if 02}formerly living {/if}knight of the Dark Knights Loslorien, an elite specially trained in the skills of an Archer.               ",137,{/if} | {if 02},"Un caballero de los Caballeros Oscuros de Loslorien, {if 02}antaño vivo{/if}, perteneciente a una élite especialmente adiestrada en las técnicas de combate de un arquero."
 battle/battle_data_release/class_text.xlc,XLC,83,12,,,"A {if 02}formerly living {/if}knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Wizard.                ",137,{/if} | {if 02},"Un caballero de los Caballeros Oscuros de Loslorien, {if 02}antaño vivo{/if}, perteneciente a una élite especialmente adiestrada en las técnicas de combate de un mago."
 battle/battle_data_release/class_text.xlc,XLC,84,12,,,"A {if 02}formerly living {/if}knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Cleric.                ",137,{/if} | {if 02},"Un caballero de los Caballeros Oscuros de Loslorien, {if 02}antaño vivo{/if}, perteneciente a una élite especialmente adiestrada en las técnicas de combate de un clérigo."
-battle/battle_data_release/class_text.xlc,XLC,85,12,,,"A {if 02}formerly living {/if}knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Spellblade.            ",137,{/if} | {if 02},"Un caballero de los Caballeros Oscuros de Loslorien, {if 02}antaño vivo{/if}, perteneciente a una élite especialmente adiestrada en las técnicas de combate de un espadachín mágico."
+battle/battle_data_release/class_text.xlc,XLC,85,12,,,"A {if 02}formerly living {/if}knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Spellblade.            ",137,{/if} | {if 02},"Un caballero de los Caballeros Oscuros de Loslorien, {if 02}antaño vivo{/if}, perteneciente a una élite especialmente adiestrada en las técnicas de combate de una hoja mágica."
 battle/battle_data_release/class_text.xlc,XLC,86,12,,,"A {if 02}formerly living {/if}knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Knight.                ",137,{/if} | {if 02},"Un caballero de los Caballeros Oscuros de Loslorien, {if 02}que en otro tiempo estuvo vivo{/if}, perteneciente a una élite especialmente adiestrada en las técnicas de combate de un Caballero."
 battle/battle_data_release/class_text.xlc,XLC,87,12,,,"A {if 02}formerly living {/if}knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Terror Knight.         ",137,{/if} | {if 02},"Un caballero de los Caballeros Oscuros de Loslorien, {if 02}que en otro tiempo estuvo vivo{/if}, perteneciente a una élite especialmente adiestrada en las técnicas de combate de un Caballero del Terror."
 battle/battle_data_release/class_text.xlc,XLC,88,12,,,"A {if 02}formerly living {/if}knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Berserker.             ",137,{/if} | {if 02},"Un caballero de los Caballeros Oscuros de Loslorien, {if 02}que en otro tiempo estuvo vivo{/if}, perteneciente a una élite especialmente adiestrada en las técnicas de combate de un Bárbaro."
@@ -9060,7 +9060,7 @@ event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_2.emes,EMES,3,,4,255,"{np}We've 
 event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_2.emes,EMES,4,,5,6,"{np}At {w}it {w}again, {w}are {w}you?
 Give {w}your {w}quibbling {w}a {w}rest {w}and {w}look {w}at {w}this.",106,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¿Otra vez con eso?
 Deja de discutir y mira esto."
-event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_2.emes,EMES,5,,6,6,"{np}As {w}the {w}duke {w}grows {w}more {w}impatient, {w}you {w}grow {w}more {w}valuable! {w}Up {w}to {w}30,000 {w}goth {w}now.",126,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¡Cuanto más se impacienta el duque, más valioso te vuelves! ¡Ahora ofrecen hasta 30 000 goth por ti!"
+event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_2.emes,EMES,5,,6,6,"{np}As {w}the {w}duke {w}grows {w}more {w}impatient, {w}you {w}grow {w}more {w}valuable! {w}Up {w}to {w}30,000 {w}goth {w}now.",126,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¡Cuanto más se impacienta el duque, más valioso te vuelves! ¡Ahora ofrecen hasta 30,000 goth por ti!"
 event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_2.emes,EMES,6,,7,3,{np}Salt {w}in {w}our {w}wounds. {w}We {w}are {w}criminals {w}before {w}all {w}the {w}world.,92,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}Es como echar sal en nuestras heridas. El mundo entero nos considera criminales.
 event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_2.emes,EMES,7,,8,6,"{np}Justice {w}and {w}war {w}seldom {w}keep {w}company. {w}In {w}the {w}heat {w}of {w}battle, {w}all {w}are {w}criminal {w}and {w}all {w}are {w}innocent.{pp}Only {w}later {w}does {w}the {w}victor {w}decide {w}who {w}is {w}which.{pp}That's {w}the {w}way {w}of {w}the {w}world.",275,{np} | {pp} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}La justicia y la guerra rara vez van de la mano. En el fragor de la batalla, todos son criminales y todos son inocentes.{pp}Solo después el vencedor decide quién es quién.{pp}Así es el mundo."
 event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_2.emes,EMES,8,,9,255,{np}And {w}since {w}I {w}lost―since {w}I {w}failed {w}Balmamusa―I {w}am {w}made {w}a {w}criminal {w}for {w}it.,110,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Y como perdí... como fracasé en Balmamusa, por eso me consideran un criminal."
@@ -9079,7 +9079,7 @@ I {w}couldn't {w}save {w}them.",55,{np} | {w} | {w} | {w} | {w} | {w},"{np}No hi
 No pude salvarlos."
 event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_3.emes,EMES,2,,21,3,"{np}{hero}, {w}what {w}if {w}we {w}left {w}this {w}place? {w}Sailed {w}far {w}away {w}and {w}never {w}looked {w}back?",117,{hero} | {np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}{hero}, ¿y si nos fuéramos de aquí? ¿Y si navegáramos lejos y no volviéramos la vista atrás?"
 event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_3.emes,EMES,3,,22,255,"{np}We've {w}been {w}through {w}this―father {w}must {w}be {w}avenged!{pp}Besides, {w}how {w}could {w}we {w}leave {w}things {w}as {w}they {w}are?{pp}No, {w}we {w}stay {w}and {w}see {w}this {w}through. {w}We {w}owe {w}it {w}to {w}those {w}who {w}died {w}at {w}Balmamusa.",268,{np} | {pp} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Ya hablamos de esto: ¡debemos vengar a nuestro padre!{pp}Además, ¿cómo podríamos dejar las cosas como están?{pp}No, nos quedaremos y llegaremos hasta el final. Se lo debemos a quienes murieron en Balmamusa."
-event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_3.emes,EMES,4,,23,3,"{np}Here, {w}have {w}a {w}look. {w}The {w}likeness {w}is {w}uncanny! {w}Say, {w}you're {w}up {w}to {w}30,000 {w}goth {w}now.",124,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Mira esto. ¡El parecido es increíble! Por cierto, ahora vales hasta 30 000 goth."
+event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_3.emes,EMES,4,,23,3,"{np}Here, {w}have {w}a {w}look. {w}The {w}likeness {w}is {w}uncanny! {w}Say, {w}you're {w}up {w}to {w}30,000 {w}goth {w}now.",124,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Mira esto. ¡El parecido es increíble! Por cierto, ahora vales hasta 30,000 goth."
 event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_3.emes,EMES,5,,24,3,{np}There's {w}nothing {w}left {w}for {w}us {w}here. {w}We {w}should {w}leave. {w}Sail {w}somewhere {w}far {w}away.,115,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}Aquí ya no nos queda nada. Deberíamos irnos. Naveguemos hacia algún lugar lejano.
 event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_3.emes,EMES,6,,25,255,"{np}You {w}know {w}I {w}can't {w}do {w}that, {w}Sister. {w}Not {w}now.",70,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Sabes que no puedo hacerlo, hermana. No ahora."
 event/scene/chapter_2/chaos/C2a_ST_020/scene_2a_3.emes,EMES,7,,26,3,"{np}But {w}what {w}can {w}we {w}do, {w}few {w}as {w}we {w}are? {w}We've {w}nowhere {w}to {w}turn.",97,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Pero ¿qué podemos hacer, siendo tan pocos? No tenemos adónde ir."
@@ -9098,7 +9098,7 @@ event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_11.emes,EMES,3,,57,212,{np}Am {w
 event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_11.emes,EMES,4,,58,6,"{np}Sky {w}above, {w}what {w}is {w}it {w}that {w}makes {w}you {w}Valerian {w}women {w}so {w}stubborn?",101,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}¡Cielos! ¿Qué hace que las mujeres valerienses sean tan tercas?
 event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_12.emes,EMES,0,,59,212,{np}I {w}know {w}when {w}I {w}am {w}bested...though {w}the {w}knowledge {w}that {w}my {w}brother {w}goes {w}unavenged {w}pains {w}me {w}more {w}than {w}any {w}wound.,165,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}Sé cuándo me han vencido... aunque saber que la muerte de mi hermano quedará sin vengar me duele más que cualquier herida.
 event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_12.emes,EMES,1,,60,212,{np}It {w}is {w}done. {w}Now {w}kill {w}me. {w}Kill {w}as {w}you {w}did {w}in {w}Balmamusa!,91,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}Ya está. Ahora mátame. ¡Mátame como hiciste en Balmamusa!
-event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_12.emes,EMES,2,,61,255,"{np}I {w}will {w}not. {w}You {w}are {w}not {w}my {w}foe.{pp}If {w}you {w}have {w}lost {w}the {w}will {w}to {w}fight, {w}leave. {w}I {w}will {w}not {w}give {w}chase.",164,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}No lo haré. No eres mi enemigo.{pp}Si has perdido la voluntad de luchar, vete. No te perseguiré."
+event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_12.emes,EMES,2,,61,255,"{np}I {w}will {w}not. {w}You {w}are {w}not {w}my {w}foe.{pp}If {w}you {w}have {w}lost {w}the {w}will {w}to {w}fight, {w}leave. {w}I {w}will {w}not {w}give {w}chase.",164,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}No lo haré. No eres mi enemiga.{pp}Si has perdido la voluntad de luchar, vete. No te perseguiré."
 event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_12.emes,EMES,3,,62,212,"{np}If {w}I {w}leave {w}here {w}now, {w}I {w}will {w}only {w}return {w}to {w}claim {w}your {w}life.",99,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Si me voy ahora, solo regresaré para quitarte la vida."
 event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_12.emes,EMES,4,,63,255,"{np}Then {w}know {w}I {w}am {w}bound {w}for {w}Tynemouth. {w}If {w}you {w}would {w}hunt {w}me, {w}hunt {w}me {w}there.",118,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Entonces, que sepas que voy rumbo a Tynemouth. Si quieres darme caza, búscame allí."
 event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_12.emes,EMES,5,,64,212,{np}You're {w}going {w}to {w}regret {w}this.,44,{np} | {w} | {w} | {w} | {w},{np}Te vas a arrepentir de esto.
@@ -9106,7 +9106,7 @@ event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_12.emes,EMES,6,,65,255,{np}Regre
 event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_4.emes,EMES,0,,34,212,"{np}At {w}last {w}I {w}find {w}you, {w}{hero}.
 You've {w}given {w}good {w}chase, {w}but {w}the {w}hunt {w}ends {w}here!",119,{hero} | {np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¡Al fin te encuentro, {hero}!
 Me has dado bastante trabajo, pero la cacería termina aquí."
-event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_4.emes,EMES,1,,35,255,{np}You're {w}not {w}the {w}first {w}headhunter {w}to {w}mistake {w}me {w}for {w}easy {w}quarry.,96,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}No eres el primer cazarrecompensas que me toma por una presa fácil.
+event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_4.emes,EMES,1,,35,255,{np}You're {w}not {w}the {w}first {w}headhunter {w}to {w}mistake {w}me {w}for {w}easy {w}quarry.,96,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}No eres la primera cazarrecompensas que me toma por una presa fácil.
 event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_4.emes,EMES,2,,36,212,"{np}Oh, {w}I'll {w}have {w}your {w}head, {w}but {w}I {w}am {w}no {w}headhunter. {w}You'll {w}pay {w}in {w}blood {w}for {w}what {w}you {w}did {w}in {w}Balmamusa!",160,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¡Ah, voy a cortarte la cabeza, pero no soy un cazarrecompensas! ¡Pagarás con sangre por lo que hiciste en Balmamusa!"
 event/scene/chapter_2/chaos/C2a_ST_030/scene_2a_4.emes,EMES,3,,37,255,"{np}You {w}were {w}in {w}Balmamusa!?
 Please, {w}you {w}must {w}hear {w}me!",74,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¡¿Estuviste en Balmamusa?!
@@ -9137,7 +9137,7 @@ event/scene/chapter_2/chaos/C2a_ST_040/scene_2a_13.emes,EMES,3,,69,23,"{np}Well,
 event/scene/chapter_2/chaos/C2a_ST_040/scene_2a_14.emes,EMES,0,,70,6,"{np}You {w}there, {w}warrior. {w}You've {w}the {w}look {w}of {w}a {w}man {w}who {w}settles {w}for {w}digging {w}in {w}the {w}dust {w}when {w}he {w}could {w}be {w}moving {w}mountains.{pp}You'll {w}find {w}more {w}glory {w}in {w}battle {w}than {w}chasing {w}after {w}a {w}pittance {w}of {w}bounty, {w}no?",302,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Tú, guerrero. Tienes aspecto de conformarte con escarbar en el polvo cuando podrías estar moviendo montañas.{pp}Encontrarás más gloria en la batalla que persiguiendo una mísera recompensa, ¿no crees?"
 event/scene/chapter_2/chaos/C2a_ST_040/scene_2a_14.emes,EMES,1,,71,23,"{np}Glory {w}in {w}battle? {w}Ha!
 There's {w}no {w}glory {w}to {w}be {w}had {w}there, {w}not {w}any {w}more.{pp}Balmamusa {w}made {w}a {w}cripple {w}of {w}Galgastan. {w}She {w}only {w}has {w}the {w}one {w}leg {w}left, {w}and {w}that {w}already {w}in {w}the {w}grave.",266,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¿Gloria en la batalla? ¡Ja!
-Ya no hay gloria alguna en ella.{pp}Balmamusa dejó a Galgastan cojo. Solo le queda una pierna, y esa ya está en la tumba."
+Ya no hay gloria alguna en ella.{pp}Balmamusa dejó a Galgastan coja. Solo le queda una pierna, y esa ya está en la tumba."
 event/scene/chapter_2/chaos/C2a_ST_040/scene_2a_14.emes,EMES,2,,72,6,"{np}Little {w}profit {w}to {w}be {w}had {w}from {w}laying {w}siege {w}to {w}Coritanae, {w}then?",95,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}¿Entonces se gana poco con sitiar Coritanae?
 event/scene/chapter_2/chaos/C2a_ST_040/scene_2a_14.emes,EMES,3,,73,23,"{np}Aye, {w}that's {w}the {w}truth {w}of {w}it. {w}Still {w}profit {w}in {w}claiming {w}heads {w}like {w}yours, {w}though.",122,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Sí, esa es la verdad. Aun así, sigue siendo rentable cobrar recompensas por cabezas como la tuya."
 event/scene/chapter_2/chaos/C2a_ST_040/scene_2a_15.emes,EMES,0,,74,23,"{np}Feh. {w}That {w}was {w}ill {w}played.
@@ -9192,11 +9192,11 @@ Perdónenme, hermanos. Sus muertes quedarán... sin vengar."
 event/scene/chapter_2/chaos/C2a_ST_050/scene_2a_23.emes,EMES,1,,107,19,{np}I {w}can {w}go {w}no {w}further.,36,{np} | {w} | {w} | {w} | {w},{np}No puedo seguir adelante.
 event/scene/chapter_2/chaos/C2a_ST_050/scene_2a_23.emes,EMES,2,,108,19,"{np}I {w}surrender, {w}{hero}.
 I'm {w}too {w}weary {w}to {w}go {w}on.",69,{hero} | {np} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Me rindo, {hero}. 
-Estoy demasiado agotado para continuar."
+Estoy demasiado agotada para continuar."
 event/scene/chapter_2/chaos/C2a_ST_050/scene_2a_23.emes,EMES,3,,109,255,{np}Then {w}your {w}life {w}is {w}mine. {w}But {w}I {w}will {w}not {w}claim {w}it {w}here.,90,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}Entonces tu vida está en mis manos. Pero no te mataré aquí.
 event/scene/chapter_2/chaos/C2a_ST_050/scene_2a_23.emes,EMES,4,,110,19,{np}So {w}I {w}am {w}to {w}be {w}your {w}hostage? {w}Do {w}not {w}think {w}such {w}tactics {w}will {w}dissuade {w}the {w}duke.,126,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}¿Así que seré tu rehén? No creas que esas tácticas harán cambiar de opinión al duque.
 event/scene/chapter_2/chaos/C2a_ST_050/scene_2a_23.emes,EMES,5,,111,255,"{np}You {w}have {w}it {w}wrong. {w}We {w}wish {w}only {w}to {w}clear {w}our {w}names.{pp}Watch {w}with {w}your {w}eyes, {w}listen {w}with {w}your {w}ears. {w}Witness {w}the {w}truth {w}of {w}this {w}war {w}for {w}yourself.{pp}If {w}still {w}you {w}cannot {w}trust {w}me, {w}your {w}life {w}will {w}be {w}yours {w}once {w}more.{pp}And {w}my {w}life {w}yours {w}as {w}well.",371,{np} | {pp} | {pp} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Estás equivocado. Solo queremos limpiar nuestros nombres. {pp}Mira con tus propios ojos y escucha con tus propios oídos. Sé testigo de la verdad de esta guerra por ti mismo.{pp}Si aun así no puedes confiar en mí, tu vida volverá a pertenecerte. {pp}Y mi vida también quedará en tus manos."
-event/scene/chapter_2/chaos/C2a_ST_050/scene_2a_23.emes,EMES,6,,112,19,"{np}Your {w}words {w}have {w}the {w}ring {w}of {w}truth, {w}but {w}I {w}am {w}a {w}Knight {w}of {w}Almorica.{pp}Honor {w}demands {w}evidence {w}more {w}substantial.",164,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Tus palabras suenan verdaderas, pero soy Caballero de Almorica. {pp}El honor me exige pruebas mucho más sólidas."
+event/scene/chapter_2/chaos/C2a_ST_050/scene_2a_23.emes,EMES,6,,112,19,"{np}Your {w}words {w}have {w}the {w}ring {w}of {w}truth, {w}but {w}I {w}am {w}a {w}Knight {w}of {w}Almorica.{pp}Honor {w}demands {w}evidence {w}more {w}substantial.",164,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Tus palabras suenan verdaderas, pero soy Caballera de Almorica. {pp}El honor me exige pruebas mucho más sólidas."
 event/scene/chapter_2/chaos/C2a_ST_050/scene_2a_23.emes,EMES,7,,113,255,"{np}Then {w}I {w}will {w}speak {w}on {w}this {w}no {w}more. {w}Come, {w}we {w}should {w}be {w}going.",100,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Entonces no hablaré más sobre esto. Vamos, debemos marcharnos ya de aquí."
 event/scene/chapter_2/chaos/C2a_ST_050/scene_2a_24.emes,EMES,0,,104,127,"{np}My {w}life {w}spills {w}on {w}the {w}ground...
 Forgive {w}me, {w}brothers. {w}Your {w}deaths {w}go...unavenged.",115,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}Mi vida se derrama sobre el suelo... 
@@ -19820,7 +19820,7 @@ menu/menu_data/18.xlc,XLC,33,0,,,{span 02 c801 0f 08}Rampart Shadow,34,{span 02 
 menu/menu_data/18.xlc,XLC,34,0,,,{span 02 da01 11 08}Sanctuary Shadow,36,{span 02 da01 11 08},Sombra de Santuario
 menu/menu_data/18.xlc,XLC,35,0,,,{span 02 a401 0c 08}Shadowbreak,31,{span 02 a401 0c 08},Rompesombra
 menu/menu_data/18.xlc,XLC,36,0,,,{span 02 4201 05 08}Flee,24,{span 02 4201 05 08},Huir
-menu/menu_data/18.xlc,XLC,37,0,,,{span 02 7401 09 08}Teleport,28,{span 02 7401 09 08},Teletransporte
+menu/menu_data/18.xlc,XLC,37,0,,,{span 02 7401 09 08}Teleport,28,{span 02 7401 09 08},Portal
 menu/menu_data/18.xlc,XLC,38,0,,,{span 04 0401 15 08}Disarm Trap (Target),40,{span 04 0401 15 08},Desactivar Trampa (objetivo)
 menu/menu_data/18.xlc,XLC,39,0,,,{span 04 1401 15 08}Disarm Trap (Random),40,{span 04 1401 15 08},Desactivar Trampa (aleatoria)
 menu/menu_data/18.xlc,XLC,40,0,,,{span 02 9601 0c 08}Detect Trap,31,{span 02 9601 0c 08},Detectar Trampa
@@ -20723,8 +20723,8 @@ menu/menu_data/6.xlc,XLC,157,0,,,{span 02 4a41 05 08}Use {icon 23},33,{icon 23} 
 menu/menu_data/6.xlc,XLC,158,0,,,{span 02 4a41 05 08}Use {icon 22},33,{icon 22} | {span 02 4a41 05 08},Usar {icon 22}
 menu/menu_data/6.xlc,XLC,159,0,,,{span 02 7e41 0a 08}Req. Lv. {icon 22},38,{icon 22} | {span 02 7e41 0a 08},Niv. req. {icon 22}
 menu/menu_data/6.xlc,XLC,160,0,,,{span 04 ba01 27 08}(Unable to load challenge party data.),58,{span 04 ba01 27 08},(No se pudieron cargar los datos del grupo de desafío.)
-menu/menu_data/6.xlc,XLC,161,0,,,{span 03 e041 11 08 02e030703032}{FF 84 01ff01}%-{FF 84 02ff01}% Success Rate,77,{FF 84 01ff01} | {FF 84 02ff01} | {span 03 e041 11 08 02e030703032},Porcentaje de éxito: {FF 84 01ff01}%-{FF 84 02ff01}%
-menu/menu_data/6.xlc,XLC,162,0,,,{span 03 c041 0f 08 02c030303031}{FF 84 01ff01}% Success Rate,61,{FF 84 01ff01} | {span 03 c041 0f 08 02c030303031},Porcentaje de éxito:{FF 84 01ff01}%
+menu/menu_data/6.xlc,XLC,161,0,,,{span 03 e041 11 08 02e030703032}{FF 84 01ff01}%-{FF 84 02ff01}% Success Rate,77,{FF 84 01ff01} | {FF 84 02ff01} | {span 03 e041 11 08 02e030703032},Prob. de exito: {FF 84 01ff01}%-{FF 84 02ff01}%
+menu/menu_data/6.xlc,XLC,162,0,,,{span 03 c041 0f 08 02c030303031}{FF 84 01ff01}% Success Rate,61,{FF 84 01ff01} | {span 03 c041 0f 08 02c030303031},Prob. de exito:{FF 84 01ff01}%
 menu/menu_data/6.xlc,XLC,7,4,,,{span 04 3c01 17 08}Sort by DEFAULT ORDER.,42,{span 04 3c01 17 08},Ordenar por ORDEN PREDETERMINADO.
 menu/menu_data/6.xlc,XLC,8,4,,,{span 06 2401 29 08}Sort by QUANTITY from GREATEST to LEAST.,60,{span 06 2401 29 08},Ordenar por CANTIDAD de MAYOR a MENOR.
 menu/menu_data/6.xlc,XLC,9,4,,,{span 06 0a01 27 08}Sort by ATTACK from GREATEST to LEAST.,58,{span 06 0a01 27 08},Ordenar por ATAQUE de MAYOR a MENOR.
@@ -21288,7 +21288,7 @@ menu/menu_data/8.xlc,XLC,22,0,,,{span 02 a801 0b 08}TP/REAGENT,30,{span 02 a801 
 menu/menu_data/8.xlc,XLC,24,0,,,{span 02 4a01 06 08}Agile,25,{span 02 4a01 06 08},Agil
 menu/menu_data/8.xlc,XLC,25,0,,,{span 02 4a01 06 08}Agile,25,{span 02 4a01 06 08},Agil
 menu/menu_data/8.xlc,XLC,26,0,,,{span 02 4401 05 08}Slow,24,{span 02 4401 05 08},Lento
-menu/menu_data/8.xlc,XLC,27,0,,,{span 02 7401 09 08}Teleport,28,{span 02 7401 09 08},Teletransportarse
+menu/menu_data/8.xlc,XLC,27,0,,,{span 02 7401 09 08}Teleport,28,{span 02 7401 09 08},Portal
 menu/menu_data/8.xlc,XLC,28,0,,,{span 02 3601 04 08}Fly,23,{span 02 3601 04 08},Vuela
 menu/menu_data/8.xlc,XLC,29,0,,,{span 02 5001 06 08}Float,25,{span 02 5001 06 08},Flota
 menu/menu_data/8.xlc,XLC,30,0,,,{span 02 6201 06 08}RANGE,25,{span 02 6201 06 08},ALCANCE
@@ -21322,11 +21322,11 @@ menu/menu_data/8.xlc,XLC,77,0,,,{span 02 4c01 05 08}Qty.,24,{span 02 4c01 05 08}
 menu/menu_data/8.xlc,XLC,78,0,,,{span 02 ca01 0e 08}NEW ID NUMBER,33,{span 02 ca01 0e 08},NUEVO NUMERO DE ID
 menu/menu_data/8.xlc,XLC,90,0,,,{span 02 6601 07 08}RECIPE,26,{span 02 6601 07 08},RECETA
 menu/menu_data/8.xlc,XLC,91,0,,,{span 02 aa01 0c 08}INGREDIENTS,31,{span 02 aa01 0c 08},INGREDIENTES
-menu/menu_data/8.xlc,XLC,92,0,,,{span 02 e801 13 08}   Current/Maximum,38,{span 02 e801 13 08},Actual/Máximo
+menu/menu_data/8.xlc,XLC,92,0,,,{span 02 e801 13 08}   Current/Maximum,38,{span 02 e801 13 08},   Actual/Máximo
 menu/menu_data/8.xlc,XLC,93,0,,,{span 02 4601 05 08}ITEM,24,{span 02 4601 05 08},OBJETO
 menu/menu_data/8.xlc,XLC,94,0,,,{span 02 7601 07 08}AMOUNT,26,{span 02 7601 07 08},CANTIDAD
-menu/menu_data/8.xlc,XLC,95,0,,,{span 02 4c01 05 08}Day,24,{span 02 4c01 05 08},Día
-menu/menu_data/8.xlc,XLC,96,0,,,{span 02 4001 05 08} of,24,{span 02 4001 05 08}, de
+menu/menu_data/8.xlc,XLC,95,0,,,{span 02 4c01 05 08}Day,24,{span 02 4c01 05 08},Día 
+menu/menu_data/8.xlc,XLC,96,0,,,{span 02 4001 05 08} of,24,{span 02 4001 05 08}, de 
 menu/menu_data/8.xlc,XLC,97,0,,,{span 02 7a01 09 08}Godscale,28,{span 02 7a01 09 08},Deidraco
 menu/menu_data/8.xlc,XLC,98,0,,,{span 02 8601 0b 08}Earthscale,30,{span 02 8601 0b 08},Terradraco
 menu/menu_data/8.xlc,XLC,99,0,,,{span 02 8c01 0b 08}Waterscale,30,{span 02 8c01 0b 08},Hidrodraco
@@ -21449,7 +21449,7 @@ menu/menu_data/8.xlc,XLC,229,0,,,{span 02 4601 05 08}+INT,24,{span 02 4601 05 08
 menu/menu_data/8.xlc,XLC,230,0,,,{span 02 5201 05 08}+MND,24,{span 02 5201 05 08},+MEN
 menu/menu_data/8.xlc,XLC,231,0,,,{span 02 4e01 05 08}+RES,24,{span 02 4e01 05 08},+RES
 menu/menu_data/8.xlc,XLC,232,0,,,{span 03 6641 07 08 026630303031}+{FF 84 01ff01} LUCK,53,{FF 84 01ff01} | {span 03 6641 07 08 026630303031},+{FF 84 01ff01} SUERTE
-menu/menu_data/8.xlc,XLC,233,0,,,{span 03 8c41 0a 08 028c30303031}+{FF 84 01ff01} LOYALTY,56,{FF 84 01ff01} | {span 03 8c41 0a 08 028c30303031},+{FF 84 01ff01} LEALTAD
+menu/menu_data/8.xlc,XLC,233,0,,,{span 03 8c41 0a 08 028c30303031}+{FF 84 01ff01} LOYALTY,56,{FF 84 01ff01} | {span 03 8c41 0a 08 028c30303031},#ERROR!
 menu/menu_data/8.xlc,XLC,234,0,,,{span 03 6841 09 08 026830303031}Max HP -{FF 84 01ff01},55,{FF 84 01ff01} | {span 03 6841 09 08 026830303031},PS MÁX. -{FF 84 01ff01}
 menu/menu_data/8.xlc,XLC,235,0,,,{span 03 6a41 09 08 026a30303031}Max MP -{FF 84 01ff01},55,{FF 84 01ff01} | {span 03 6a41 09 08 026a30303031},PM MÁX. -{FF 84 01ff01}
 menu/menu_data/8.xlc,XLC,236,0,,,{span 02 4c01 05 08}-STR,24,{span 02 4c01 05 08},-FUE
@@ -21461,7 +21461,7 @@ menu/menu_data/8.xlc,XLC,241,0,,,{span 02 4401 05 08}-INT,24,{span 02 4401 05 08
 menu/menu_data/8.xlc,XLC,242,0,,,{span 02 5001 05 08}-MND,24,{span 02 5001 05 08},-MEN
 menu/menu_data/8.xlc,XLC,243,0,,,{span 02 4c01 05 08}-RES,24,{span 02 4c01 05 08},-RES
 menu/menu_data/8.xlc,XLC,244,0,,,{span 03 6441 07 08 026430303031}-{FF 84 01ff01} LUCK,53,{FF 84 01ff01} | {span 03 6441 07 08 026430303031},-{FF 84 01ff01} SUERTE
-menu/menu_data/8.xlc,XLC,245,0,,,{span 03 8a41 0a 08 028a30303031}-{FF 84 01ff01} LOYALTY,56,{FF 84 01ff01} | {span 03 8a41 0a 08 028a30303031},-{FF 84 01ff01} LEALTAD
+menu/menu_data/8.xlc,XLC,245,0,,,{span 03 8a41 0a 08 028a30303031}-{FF 84 01ff01} LOYALTY,56,{FF 84 01ff01} | {span 03 8a41 0a 08 028a30303031},-{FF 84 01ff01} LEAL
 menu/menu_data/8.xlc,XLC,246,0,,,{span 02 aa01 0b 08}TAROT CARD,30,{span 02 aa01 0b 08},CARTA DEL TAROT
 menu/menu_data/8.xlc,XLC,247,0,,,{span 02 a001 0b 08}BASE STATS,30,{span 02 a001 0b 08},ESTA. BASE
 menu/menu_data/8.xlc,XLC,248,0,,,{span 02 9201 0a 08}DLC PARTY,29,{span 02 9201 0a 08},GRUPO DLC
@@ -21498,7 +21498,7 @@ menu/menu_data/8.xlc,XLC,277,0,,,{span 02 7a01 08 08}OPTIONS,27,{span 02 7a01 08
 menu/menu_data/8.xlc,XLC,278,0,,,{span 02 6c01 07 08}SYSTEM,26,{span 02 6c01 07 08},SISTEMA
 menu/menu_data/8.xlc,XLC,279,0,,,{span 02 6a01 07 08}BATTLE,26,{span 02 6a01 07 08},BATALLA
 menu/menu_data/8.xlc,XLC,280,0,,,{span 02 5a01 06 08}MISC.,25,{span 02 5a01 06 08},VARIOS
-menu/menu_data/8.xlc,XLC,281,0,,,{span 02 ba01 0d 08}MASTERY INFO,32,{span 02 ba01 0d 08},INFORMACION DE MAESTRIA
+menu/menu_data/8.xlc,XLC,281,0,,,{span 02 ba01 0d 08}MASTERY INFO,32,{span 02 ba01 0d 08},MAESTRIA
 menu/menu_data/8.xlc,XLC,282,0,,,{span 02 6e01 07 08}DAY(S),26,{span 02 6e01 07 08},DIA(S)
 menu/menu_data/8.xlc,XLC,283,0,,,{span 02 7e01 08 08}CLASSES,27,{span 02 7e01 08 08},CLASES
 menu/menu_data/8.xlc,XLC,284,0,,,{span 02 be01 0e 08}ACTIVE SKILLS,33,{span 02 be01 0e 08},HABILIDADES ACTIVAS
@@ -22559,7 +22559,7 @@ menu/menu_data/unit_condition_help_text.xlc,XLC,90,4,,,"{span 0a e842 38 10}Slow
 Movement type of most spellcaster classes. Indicates the unit's general ability to scale differences in elevation.",139,{span 0a e842 38 10},"Lento
 Tipo de movimiento de la mayoría de las clases de hechiceros. Indica la capacidad general de la unidad para superar desniveles."
 menu/menu_data/unit_condition_help_text.xlc,XLC,91,4,,,"{span 0a ce42 36 10}Teleport
-A special movement type. Teleporting units can move across greater elevation differences than units on foot.",137,{span 0a ce42 36 10},"Teletransporte
+A special movement type. Teleporting units can move across greater elevation differences than units on foot.",137,{span 0a ce42 36 10},"Portal
 Tipo de movimiento especial. Las unidades que se teletransportan pueden superar desniveles mayores que las unidades que se desplazan a pie."
 menu/menu_data/unit_condition_help_text.xlc,XLC,92,4,,,"{span 0a 9242 2c 10}Fly
 A special movement type. Flying units can move across greater elevation differences than units on foot.",127,{span 0a 9242 2c 10},"Vuelo
