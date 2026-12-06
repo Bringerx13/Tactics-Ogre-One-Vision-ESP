@@ -31,7 +31,7 @@ def measure(body):
     extra = [0]
     for m in TAG.finditer(body):
         t = m.group(0)
-        if t == '\\n':
+        if t == '\n':
             lines.append([]); extra.append(0); continue
         if t in ('{{', '}}'):
             lines[-1].append(U2B[t[0]]); glyphs += 1; continue
