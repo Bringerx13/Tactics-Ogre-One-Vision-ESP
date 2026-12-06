@@ -1,4 +1,4 @@
-""""Recalcul de l'en-tête FC (span) : FC fl w1 w2 cc uu [vars].
+"""Recalcul de l'en-tête FC (span) : FC fl w1 w2 cc uu [vars].
 largeur = max(largeur originale, 20 + 2 * max(largeur_ligne_px))
           -> fl = 2*(1 + largeur//256) | var, w1 = largeur % 256
 compte  = nb glyphes visibles (hors \\n) + 1 -> w2 = 1 + (compte-1)//63 (+0x40 si \\n ou macro), cc = (compte-1)%63 + 1
