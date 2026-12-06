@@ -1,7 +1,12 @@
-"""Recalcul de l'en-tête FC (span) : FC fl w1 w2 cc uu [vars].
-largeur = 20 + 2 * max(largeur_ligne_px)  -> fl = 2*(1 + largeur//256) | var, w1 = largeur % 256
+""""Recalcul de l'en-tête FC (span) : FC fl w1 w2 cc uu [vars].
+largeur = max(largeur originale, 20 + 2 * max(largeur_ligne_px))
+          -> fl = 2*(1 + largeur//256) | var, w1 = largeur % 256
 compte  = nb glyphes visibles (hors \\n) + 1 -> w2 = 1 + (compte-1)//63 (+0x40 si \\n ou macro), cc = (compte-1)%63 + 1
 uu      = 8 * nb lignes
+
+La largeur d'origine est conservée comme minimum : recalculer une chaîne plus courte
+ne doit pas rétrécir le champ de l'interface défini par le jeu (notamment les boutons
+qui contiennent une icône ou un pictogramme).
 """
 import os, re
 from codec import U2B, TAG
@@ -26,7 +31,7 @@ def measure(body):
     extra = [0]
     for m in TAG.finditer(body):
         t = m.group(0)
-        if t == '\n':
+        if t == '\\n':
             lines.append([]); extra.append(0); continue
         if t in ('{{', '}}'):
             lines[-1].append(U2B[t[0]]); glyphs += 1; continue
@@ -60,7 +65,14 @@ def make_header(hdr, body, mode='recompute'):
     if mode == 'keep':
         return bytes([0xFC, fl]) + w + bytes([cc, uu]) + vars_
     nlines, glyphs, macro, wpx, wide = measure(body)
-    width = 20 + 2 * wpx
+    computed_width = 20 + 2 * wpx
+
+    # FC almacena el byte alto de la anchura en fl (excepto su bit de variables)
+    # y el byte bajo en w[0]. Nunca reducimos la anchura original del campo.
+    original_high = max(0, ((fl & ~1) // 2) - 1)
+    original_width = original_high * 256 + w[0]
+    width = max(computed_width, original_width)
+
     nfl = 2 * (1 + width // 256) | (fl & 1)
     w1 = width % 256
     count = glyphs + 1
