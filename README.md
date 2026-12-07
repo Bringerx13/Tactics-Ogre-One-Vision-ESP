@@ -5,6 +5,13 @@ Proyecto de traducción no oficial al español neutro de **Tactics Ogre: Let Us 
 
 La descarga pública se distribuye como un parche **xdelta**. No se distribuyen imágenes ISO ni archivos originales del juego.
 
+## Página de recursos en español
+
+**[ENTRAR A LA PÁGINA DE RECURSOS DE ONE VISION EN ESPAÑOL](https://bringerx13.github.io/one-vision-es/index.html)**
+
+Consulta desde la web las herramientas, bases de datos y recursos de One Vision traducidos al español.
+
+
 ## ¿Por qué One Vision y no la versión Vanilla?
 
 Elegí **One Vision** porque no se limita a aumentar la dificultad: replantea muchos de los sistemas de combate de *Tactics Ogre* para ofrecer una experiencia más equilibrada, variada y estratégica. Para mí, su mayor atractivo está en las posibilidades que abre a la hora de formar un ejército y desarrollar equipos diferentes.
