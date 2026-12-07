@@ -56,7 +56,9 @@ Para aplicar la traducción solo necesitas:
   - **PC:** [Descargar Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
   - **Android / celulares:** [Descargar Herramienta XDelta (XDeltaTool) desde Google Play](https://play.google.com/store/apps/details?id=com.bookerdev.xdeltatool&hl=es_DO).
 - [PPSSPP](https://www.ppsspp.org/download/) para jugar.
-- **Opcional — Pack de texturas HD:** [Tactics Ogre LUCT HD UI v0.9.9 (PNG)](https://www.mediafire.com/file/xl9q1t063v9m7g3/Tactics_Ogre_HD_UI_v0.9.9.rar/file). Consulta el apartado [HD UI Pack para PPSSPP](#hd-ui-pack-para-ppsspp-opcional) para instalarlo y configurar el `textures.ini` adaptado.
+- **Opcional — Pack de texturas HD v0.9.9** (consulta el apartado [HD UI Pack para PPSSPP](#hd-ui-pack-para-ppsspp-opcional) para las instrucciones de instalación):
+  - **PC / versión estándar PNG:** [Descargar HD UI Pack v0.9.9 (PNG)](https://www.mediafire.com/file/xl9q1t063v9m7g3/Tactics_Ogre_HD_UI_v0.9.9.rar/file).
+  - **Android / celulares — versión KTX2:** [Descargar HD UI Pack v0.9.9 (KTX2)](https://www.mediafire.com/file/tc6ze5zruhv5vm2/Tactics_Ogre_HD_UI_v0.9.9_-_KTX2_Version.rar/file).
 
 **No necesitas descargar ni instalar One Vision por separado.** El parche ya prepara el juego con la traducción y el contenido de One Vision. El mod original **One Vision**, creado por **raics**, se puede consultar en [ModDB](https://www.moddb.com/mods/one-vision1) y descargar desde [su página de archivos](https://www.moddb.com/mods/one-vision1/downloads/one-vision1); el enlace se incluye como referencia, no como requisito para aplicar esta traducción.
 
