@@ -52,7 +52,8 @@ Para aplicar la traducción solo necesitas:
 
 - Una copia propia de **Tactics Ogre: Let Us Cling Together para PSP**, edición **USA**, código **ULUS10565**, con el SHA-1 exacto indicado abajo.
 - El parche de la traducción, disponible en [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest).
-- [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) para aplicar el parche.
+- **En PC:** [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
+- **En Android:** [Herramienta XDelta (XDeltaTool) en Google Play](https://play.google.com/store/apps/details?id=com.bookerdev.xdeltatool&hl=es_DO).
 - [PPSSPP](https://www.ppsspp.org/download/) para jugar.
 - **Opcional — Pack de texturas HD:** [Tactics Ogre LUCT HD UI v0.9.9 (PNG)](https://www.mediafire.com/file/xl9q1t063v9m7g3/Tactics_Ogre_HD_UI_v0.9.9.rar/file). Consulta el apartado [HD UI Pack para PPSSPP](#hd-ui-pack-para-ppsspp-opcional) para instalarlo y configurar el `textures.ini` adaptado.
 
@@ -68,7 +69,7 @@ El parche está preparado para esta ISO USA concreta:
 
 > **Importante:** el parche solo se puede aplicar a una ISO USA cuyo SHA-1 coincida exactamente con el indicado arriba. No lo apliques a una ISO de otra región, a una ISO modificada ni a una ISO que ya tenga One Vision instalado. Si Delta Patcher indica que el archivo original no coincide, detente y comprueba el SHA-1.
 
-## Aplicar la traducción en PC
+## Aplicar la traducción en PC o Android
 
 1. Descarga el paquete de la traducción desde [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest). En *Assets*, descarga el archivo `.7z` de la versión que quieras instalar y extrae el parche `.xdelta`.
 2. Comprueba que tu ISO USA original tiene el SHA-1 `C215CB68B5D9163DC6A3CD4A75B7FC75E21BB2D3`. Puedes calcularlo en Windows PowerShell con este comando:
@@ -86,6 +87,23 @@ El parche está preparado para esta ISO USA concreta:
 6. Abre la ISO resultante en PPSSPP.
 
 No necesitas instalar One Vision por separado ni realizar **Data Install**. El parche aplica el contenido del mod y la traducción directamente sobre la ISO USA indicada.
+
+
+### Opción para Android
+
+También puedes aplicar el parche directamente desde un teléfono o tableta Android con [Herramienta XDelta (XDeltaTool)](https://play.google.com/store/apps/details?id=com.bookerdev.xdeltatool&hl=es_DO), de Booker Dev. La aplicación permite aplicar parches `.xdelta` sin conexión.
+
+1. Descarga el paquete de la traducción desde [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest) y extrae el archivo `.xdelta` del `.7z`.
+2. Comprueba que la ISO USA original corresponde al SHA-1 `C215CB68B5D9163DC6A3CD4A75B7FC75E21BB2D3`.
+3. Instala y abre **Herramienta XDelta (XDeltaTool)** desde Google Play.
+4. En la aplicación, selecciona la opción para aplicar un parche y elige los archivos correspondientes:
+   - **Archivo original:** tu ISO USA original, sin modificaciones.
+   - **Parche XDelta:** el archivo `.xdelta` que extrajiste del paquete.
+5. Inicia el parcheado y, cuando la aplicación solicite guardar el resultado, elige una ubicación con espacio suficiente y un nombre distinto, por ejemplo `Tactics_Ogre_One_Vision_ESP.iso`.
+6. Cuando termine, abre la ISO resultante en PPSSPP.
+
+Conserva intacta la ISO original hasta comprobar que la nueva imagen funciona correctamente. Asegúrate de tener espacio libre suficiente para conservar tanto el archivo original como la ISO traducida.
+
 
 ## HD UI Pack para PPSSPP (opcional)
 
