@@ -37,7 +37,7 @@ Para consultar los detalles del mod, sus clases, armas, armaduras, objetos, pers
 
 **[Descargar la última versión desde GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest)**
 
-En la sección *Assets* de la publicación, descarga el archivo `.7z` correspondiente a la versión que quieras instalar.
+En la sección *Assets* de la publicación, descarga el archivo `.zip` correspondiente a la versión que quieras instalar.
 
 ## Requisitos y compatibilidad
 
