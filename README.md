@@ -30,6 +30,9 @@ Para consultar los detalles del mod, sus clases, armas, armaduras, objetos, pers
   <img src="https://raw.githubusercontent.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/main/Im%C3%A1genes/One%20Vision%20ESP3.png" alt="Tactics Ogre One Vision en español — captura 3" width="49%">
   <img src="https://raw.githubusercontent.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/main/Im%C3%A1genes/One%20Vision%20ESP4.png" alt="Tactics Ogre One Vision en español — captura 4" width="49%">
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/main/Im%C3%A1genes/TOONEVISION.jpg" alt="Tactics Ogre One Vision — imagen del proyecto" width="49%">
+</p>
 
 ## Descargar la traducción
 
