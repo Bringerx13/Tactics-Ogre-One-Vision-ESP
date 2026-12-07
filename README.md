@@ -52,8 +52,9 @@ Para aplicar la traducción solo necesitas:
 
 - Una copia propia de **Tactics Ogre: Let Us Cling Together para PSP**, edición **USA**, código **ULUS10565**, con el SHA-1 exacto indicado abajo.
 - El parche de la traducción, disponible en [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest).
-- **En PC:** [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
-- **En Android:** [Herramienta XDelta (XDeltaTool) en Google Play](https://play.google.com/store/apps/details?id=com.bookerdev.xdeltatool&hl=es_DO).
+- **Parcheador XDelta (elige según tu dispositivo):**
+  - **PC:** [Descargar Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
+  - **Android / celulares:** [Descargar Herramienta XDelta (XDeltaTool) desde Google Play](https://play.google.com/store/apps/details?id=com.bookerdev.xdeltatool&hl=es_DO).
 - [PPSSPP](https://www.ppsspp.org/download/) para jugar.
 - **Opcional — Pack de texturas HD:** [Tactics Ogre LUCT HD UI v0.9.9 (PNG)](https://www.mediafire.com/file/xl9q1t063v9m7g3/Tactics_Ogre_HD_UI_v0.9.9.rar/file). Consulta el apartado [HD UI Pack para PPSSPP](#hd-ui-pack-para-ppsspp-opcional) para instalarlo y configurar el `textures.ini` adaptado.
 
