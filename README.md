@@ -54,7 +54,7 @@ Para aplicar la traducción solo necesitas:
 - El parche de la traducción, disponible en [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest).
 - **Parcheador XDelta (elige según tu dispositivo):**
   - **PC:** [Descargar Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
-  - **Android / celulares:** [Descargar Herramienta XDelta (XDeltaTool) desde Google Play](https://play.google.com/store/apps/details?id=com.bookerdev.xdeltatool&hl=es_DO).
+  - **Android / celulares:** [Descargar UniPatcher desde Google Play](https://play.google.com/store/apps/details?id=org.emunix.unipatcher&hl=es_DO).
 - [PPSSPP](https://www.ppsspp.org/download/) para jugar.
 - **Opcional — Pack de texturas HD v0.9.9** (consulta el apartado [HD UI Pack para PPSSPP](#hd-ui-pack-para-ppsspp-opcional) para las instrucciones de instalación):
   - **PC / versión estándar PNG:** [Descargar HD UI Pack v0.9.9 (PNG)](https://www.mediafire.com/file/xl9q1t063v9m7g3/Tactics_Ogre_HD_UI_v0.9.9.rar/file).
@@ -70,7 +70,7 @@ El parche está preparado para esta ISO USA concreta:
 |---|---|
 | ISO USA original de Tactics Ogre: Let Us Cling Together (ULUS10565) | `C215CB68B5D9163DC6A3CD4A75B7FC75E21BB2D3` |
 
-> **Importante:** el parche solo se puede aplicar a una ISO USA cuyo SHA-1 coincida exactamente con el indicado arriba. No lo apliques a una ISO de otra región, a una ISO modificada ni a una ISO que ya tenga One Vision instalado. Si Delta Patcher indica que el archivo original no coincide, detente y comprueba el SHA-1.
+> **Importante:** el parche solo se puede aplicar a una ISO USA cuyo SHA-1 coincida exactamente con el indicado arriba. No lo apliques a una ISO de otra región, a una ISO modificada ni a una ISO que ya tenga One Vision instalado. Si el programa de parcheo indica que el archivo original no coincide, detente y comprueba el SHA-1.
 
 ## Aplicar la traducción en PC o Android
 
@@ -94,16 +94,17 @@ No necesitas instalar One Vision por separado ni realizar **Data Install**. El p
 
 ### Opción para Android
 
-También puedes aplicar el parche directamente desde un teléfono o tableta Android con [Herramienta XDelta (XDeltaTool)](https://play.google.com/store/apps/details?id=com.bookerdev.xdeltatool&hl=es_DO), de Booker Dev. La aplicación permite aplicar parches `.xdelta` sin conexión.
+También puedes aplicar el parche directamente desde un teléfono o tableta Android con [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher&hl=es_DO), de Boris Timofeev. La aplicación admite parches XDelta3 y permite generar una copia parcheada sin usar un ordenador.
 
 1. Descarga el paquete de la traducción desde [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest) y extrae el archivo `.xdelta` del `.7z`.
 2. Comprueba que la ISO USA original corresponde al SHA-1 `C215CB68B5D9163DC6A3CD4A75B7FC75E21BB2D3`.
-3. Instala y abre **Herramienta XDelta (XDeltaTool)** desde Google Play.
-4. En la aplicación, selecciona la opción para aplicar un parche y elige los archivos correspondientes:
-   - **Archivo original:** tu ISO USA original, sin modificaciones.
-   - **Parche XDelta:** el archivo `.xdelta` que extrajiste del paquete.
-5. Inicia el parcheado y, cuando la aplicación solicite guardar el resultado, elige una ubicación con espacio suficiente y un nombre distinto, por ejemplo `Tactics_Ogre_One_Vision_ESP.iso`.
-6. Cuando termine, abre la ISO resultante en PPSSPP.
+3. Instala y abre **UniPatcher** desde Google Play.
+4. En UniPatcher, selecciona los archivos:
+   - **ROM file / Archivo ROM:** tu ISO USA original, sin modificaciones.
+   - **Patch file / Archivo de parche:** el archivo `.xdelta` que extrajiste del paquete.
+   - **Output file / Archivo de salida:** elige dónde guardar la ISO traducida y utiliza un nombre distinto, por ejemplo `Tactics_Ogre_One_Vision_ESP.iso`.
+5. Pulsa el botón rojo para iniciar el parcheado y espera a que la aplicación confirme que ha terminado.
+6. Abre la ISO resultante en PPSSPP.
 
 Conserva intacta la ISO original hasta comprobar que la nueva imagen funciona correctamente. Asegúrate de tener espacio libre suficiente para conservar tanto el archivo original como la ISO traducida.
 
