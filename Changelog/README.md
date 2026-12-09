@@ -74,9 +74,9 @@ No adivinar el capítulo, la escena ni los participantes. Consultar el contexto 
 
 **Ejemplo de nivel de detalle esperado:**
 
-- **Capítulo 1 — conversación entre el duque Ronway y Lanselot, el Caballero Sagrado:** «Como te plazca» → «Como desee».
+- **Capítulo [número y nombre confirmados] — [escena confirmada], conversación entre el duque Ronway y Lanselot, el Caballero Sagrado:** «Como te plazca» → «Como desee».
 
-En futuras entradas hay que identificar también el capítulo y la escena concreta; el ejemplo anterior no sustituye esa comprobación.
+El capítulo y la escena de este ejemplo deben comprobarse antes de completar los campos. No asignarles un capítulo por suposición.
 
 ## 6. No incluir detalles técnicos
 
