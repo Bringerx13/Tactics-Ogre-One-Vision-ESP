@@ -6,19 +6,29 @@
 ## v0.9.8
 
 ### Menús e interfaz
-*(Los primeros ajustes de esta sección ya estaban incluidos en el parche v0.9.7 único; se conservan aquí como registro inicial.)*
-- «Lista de unidades» pasa a ser «Unidades».
-- «Cambiar nombre» se simplifica a «Nombre».
-- Se corrige «Cerrar» por «Despedir» en las opciones para retirar personajes del grupo.
-- Se ajustan expresiones de la interfaz, como «NOMBRE DEL GRUPO» y los indicadores de lealtad.
-- Se revisan mensajes relacionados con la expulsión de personajes del grupo y la reproducción de contenidos.
-- «Porcentaje de éxito» se abrevia a «Prob. de exito».
-- «INFORMACION DE MAESTRIA» se simplifica a «MAESTRIA».
-- Se ajusta el uso de «Portal» en los menús relacionados con el movimiento.
+- «Lista de unidades» → «Unidades».
+- «Cambiar nombre» → «Nombre».
+- «Cerrar» → «Despedir».
+- «Aprender» → «Aprende».
+- ` Usar` → `Usar`.
+- «Porcentaje de éxito» → «Prob. de exito».
+- «NOMBRE DEL GRUPO» → «NOMBRE DE GRUPO».
+- «+ LEALTAD» → «+ LEAL».
+- «- LEALTAD» → «- LEAL».
+- «INFORMACION DE MAESTRIA» → «MAESTRIA».
+- «Teletransportarse» → «Portal».
+- «Teletransporte» → «Portal».
+- La descripción «Teletransporte: Tipo de movimiento especial. Las unidades que se teletransportan pueden superar desniveles mayores que las unidades que se desplazan a pie.» → «Portal: Tipo de movimiento especial. Las unidades que se teletransportan pueden superar desniveles mayores que las unidades que se desplazan a pie.»
+- «REPRODUCIR» → «REPRODUCE».
+- «[Nombre] ha sido expulsado del grupo» → «[Nombre] ya no forma parte del grupo».
+- `Actual/Máximo` → `   Actual/Máximo`.
+- «[Nombre] se ha unido a tus filas» → «[Nombre] ¡Se ha Unido!».
 
-### Recetas
+### Recetas y guías
 - «Combate cuerpo a cuerpo I» → «Cuerpo a cuerpo I».
 - «Combate cuerpo a cuerpo II» → «Cuerpo a cuerpo II».
+- «Combate a distancia I» → «A distancia I».
+- «Combate a distancia II» → «A distancia II».
 - «El puño» → «El Puño».
 - «Guía de armas de puño» → «Guía de Puños».
 - «La hoja» → «La Hoja».
@@ -37,8 +47,6 @@
 - «Guía de látigos» → «Guía de Látigos».
 - «Instrumentos musicales» → «Instrumentos Musicales».
 - «Guía de instrumentos» → «Guía de Instrumentos».
-- «Combate a distancia I» → «A distancia I».
-- «Combate a distancia II» → «A distancia II».
 - «Los caminos de lo salvaje» → «Caminos de lo Salvaje».
 - «El arco» → «El Arco».
 - «Guía de arcos» → «Guía de Arcos».
@@ -61,38 +69,199 @@
 - «Códice de gemas» → «Códice de Gemas».
 - «Códice de la vida» → «Códice de la Vida».
 - «Falsificación» → «Forja».
+- «Secretos del maestro» → «Secretos del Maestro».
+- «Ataques cuerpo a cuerpo y elevación» → «Cuerpo a cuerpo y Elevación».
+
 ### Armas y artes de armas
 - «Lanzarrocas» → «Lanzar Roca».
 - «Lanzamiento de Roca» → «Lanza Peñon».
-- Se revisan descripciones de ataques y artes vinculados a espadas, lanzas, dagas, hachas, martillos, katanas, bastones y ataques de puño.
-- Se mejora la claridad de las descripciones sobre alcance, tipo de daño, área u objetivo afectado y posibles estados alterados.
-- Se sustituye «garrotes» por «bastones» en la descripción de la habilidad de dominio de esta arma.
-- Se corrigen términos y expresiones para mantener una terminología coherente.
+- «[PREC] [Union] Ataque de puno de corto alcance que inflige daño de FUEGO a UN SOLO OBJETIVO y aplica INMÓVIL. La PT modifica la precision.» → «[PREC] [Inmóvil] Ataque de puño  de corto alcance que inflige daño de FUEGO a UN SOLO OBJETIVO y aplica INMÓVIL. La PT modifica la precision.».
+- «[DAÑO] Ataque de puno cuerpo a cuerpo que inflige daño de TIERRA a los objetivos en un AREA. La PT modifica el dano.» → «[DAÑO] Ataque de puño  cuerpo a cuerpo que inflige daño de TIERRA a los objetivos en un AREA. La PT modifica el daño.».
+- «[DAÑO] [Miedo] Ataque de puno cuerpo a cuerpo que inflige daño de OSCURIDAD a UN SOLO OBJETIVO y le causa MIEDO. La PT modifica el dano.» → «[DAÑO] [Miedo] Ataque de puño  cuerpo a cuerpo que inflige daño de OSCURIDAD a UN SOLO OBJETIVO y le causa MIEDO. La PT modifica el daño.».
+- «[DAÑO] [Encanto] Ataque de daga cuerpo a cuerpo que inflige daño de OSCURIDAD a UN SOLO OBJETIVO y aplica ENCANTO. La PT modifica el dano.» → «[DAÑO] [Encanto] Ataque de daga cuerpo a cuerpo que inflige daño de OSCURIDAD a UN SOLO OBJETIVO y aplica ENCANTO. La PT modifica el daño.».
+- «[DAÑO] [Veneno] Ataque de espada cuerpo a cuerpo que inflige daño de AGUA a UN SOLO OBJETIVO y aplica VENENO. La PT modifica el dano.» → «[DAÑO] [Veneno] Ataque de espada cuerpo a cuerpo que inflige daño de AGUA a UN SOLO OBJETIVO y aplica VENENO. La PT modifica el daño.».
+- «[PREC] [Sueno] Ataque de espada cuerpo a cuerpo que inflige daño de HIELO a los objetivos en un AREA y aplica DORMIDO. La PT modifica la precision.» → «[PREC] [Dormir] Ataque de espada cuerpo a cuerpo que inflige daño de HIELO a los objetivos en un ÁREA y aplica DORMIDO. La PT modifica la precision.».
+- «[DAÑO] [Aturdimiento] Ataque de espada cuerpo a cuerpo que inflige daño de AIRE a UN SOLO OBJETIVO y causa ATURDIMIENTO. La PT modifica el dano.» → «[DAÑO] [Aturdimiento] Ataque de espada cuerpo a cuerpo que inflige daño de AIRE a UN SOLO OBJETIVO y causa ATURDIMIENTO. La PT modifica el daño.».
+- «[PREC] [Reinicio de TE] Ataque de espada de corto alcance que inflige daño de OSCURIDAD a los objetivos en una LINEA y reinicia sus contadores de TE. La PT modifica la precision.» → «[PREC] [Reinicio de TE] Ataque de espada de corto alcance que inflige daño de OSCURIDAD a los objetivos en una LÍNEA y reinicia sus contadores de TE. La PT modifica la precision.».
+- «[DAÑO] Ataque de espada cuerpo a cuerpo que inflige daño de LUZ a los objetivos en un AREA. La PT modifica el dano.» → «[DAÑO] Ataque de espada cuerpo a cuerpo que inflige daño de LUZ a los objetivos en un AREA. La PT modifica el daño.».
+- «[DAÑO] [Lento] Ataque de hacha cuerpo a cuerpo que inflige daño de RAYO a UN SOLO OBJETIVO y aplica LENTO. La PT modifica el dano.» → «[DAÑO] [Lento] Ataque de hacha cuerpo a cuerpo que inflige daño de RAYO a UN SOLO OBJETIVO y aplica LENTO. La PT modifica el daño.».
+- «[DAÑO] Ataque de hacha de alcance medio que inflige daño de TIERRA a los objetivos en una LINEA. La PT modifica el dano.» → «[DAÑO] Ataque de hacha de alcance medio que inflige daño de TIERRA a los objetivos en una LINEA. La PT modifica el daño.».
+- «[PREC] [Lentitud] Ataque de lanza cuerpo a cuerpo que inflige daño de AGUA a los objetivos en un AREA y aplica LENTO. La PT modifica la precision.» → «[PREC] [Lentitud] Ataque de lanza cuerpo a cuerpo que inflige daño de AGUA a los objetivos en un ÁREA y aplica LENTO. La PT modifica la precision.».
+- «[DAÑO] [Reinicio de PT] Ataque cuerpo a cuerpo que inflige daño de HIELO a UN SOLO OBJETIVO y reduce su PT a cero. La PT modifica el dano.» → «[DAÑO] [Reinicio de PT] Ataque cuerpo a cuerpo que inflige daño de HIELO a UN SOLO OBJETIVO y reduce su PT a cero. La PT modifica el daño.».
+- «[DAÑO] Ataque de martillo cuerpo a cuerpo que inflige daño de RAYO a los objetivos en un AREA. La PT modifica el dano.» → «[DAÑO] Ataque de martillo cuerpo a cuerpo que inflige daño de RAYO a los objetivos en un AREA. La PT modifica el daño.».
+- «[PREC] [Sueno] Ataque de katana de corto alcance que inflige daño de OSCURIDAD a los objetivos en una LINEA y aplica DORMIDO. La PT modifica la precision.» → «[PREC] [Dormir] Ataque de katana de corto alcance que inflige daño de OSCURIDAD a los objetivos en una LÍNEA y aplica DORMIDO. La PT modifica la precision.».
+- «[PREC] [Atado] Ataque de katana cuerpo a cuerpo que inflige daño de LUZ a los objetivos en un AREA y aplica ATADO. La PT modifica la precision.» → «[PREC] [Atado] Ataque de katana cuerpo a cuerpo que inflige daño de LUZ a los objetivos en un ÁREA y aplica ATADO. La PT modifica la precision.».
+- «[DAÑO] [Silencio, Ruptura] Ataque de lanza cuerpo a cuerpo que inflige daño de FUEGO a UN SOLO OBJETIVO y aplica SILENCIO/RUPTURA. La PT modifica el dano.» → «[DAÑO] [Silencio, Ruptura] Ataque de lanza cuerpo a cuerpo que inflige daño de FUEGO a UN SOLO OBJETIVO y aplica SILENCIO/RUPTURA. La PT modifica el daño.».
+- «[DAÑO] Ataque de katana cuerpo a cuerpo que inflige daño de AIRE a los objetivos en un AREA. La PT modifica el dano.» → «[DAÑO] Ataque de katana cuerpo a cuerpo que inflige daño de AIRE a los objetivos en un AREA. La PT modifica el daño.».
+- «[DAÑO] [Atado] Ataque de baston de corto alcance que inflige daño de HIELO a UN SOLO OBJETIVO y aplica ATADO. La PT modifica el dano.» → «[DAÑO] [Atado] Ataque de baston de corto alcance que inflige daño de HIELO a UN SOLO OBJETIVO y aplica ATADO. La PT modifica el daño.».
+- «[PREC] [Maldicion] Ataque de baston de alcance medio que inflige daño de OSCURIDAD a los objetivos en un AREA y aplica MALDICION. La PT modifica la precision.» → «[PREC] [Maldicion] Ataque de baston de alcance medio que inflige daño de OSCURIDAD a los objetivos en un ÁREA y aplica MALDICION. La PT modifica la precision.».
+- «[PREC] [Veneno] Ataque de latigo de alcance medio que inflige daño de AGUA a los objetivos en una LINEA y aplica VENENO. La PT modifica la precision.» → «[PREC] [Veneno] Ataque de latigo de alcance medio que inflige daño de AGUA a los objetivos en una LÍNEA y aplica VENENO. La PT modifica la precision.».
+- «[DAÑO] [Atado] Ataque de latigo cuerpo a cuerpo que inflige daño de RAYO a UN SOLO OBJETIVO y aplica ATADO. La PT modifica el dano.» → «[DAÑO] [Atado] Ataque de latigo cuerpo a cuerpo que inflige daño de RAYO a UN SOLO OBJETIVO y aplica ATADO. La PT modifica el daño.».
+- «[DAÑO] Ataque de latigo cuerpo a cuerpo que inflige daño de OSCURIDAD a los objetivos en un AREA. La PT modifica el dano.» → «[DAÑO] Ataque de latigo cuerpo a cuerpo que inflige daño de OSCURIDAD a los objetivos en un AREA. La PT modifica el daño.».
+- «[PREC] [Reinicio de TE] Ataque de alcance medio que inflige daño de AGUA a los objetivos en un AREA y reinicia sus contadores de TE. La PT modifica la precision.» → «[PREC] [Reinicio de TE] Ataque de alcance medio que inflige daño de AGUA a los objetivos en un ÁREA y reinicia sus contadores de TE. La PT modifica la precision.».
+- «[PREC] [Aturdimiento] Ataque de libro de hechizos de corto alcance que inflige daño de RAYO a los objetivos en un AREA y causa ATURDIMIENTO. La PT modifica la precision.» → «[PREC] [Aturdimiento] Ataque de libro de hechizos de corto alcance que inflige daño de RAYO a los objetivos en un ÁREA y causa ATURDIMIENTO. La PT modifica la precision.».
+- «[PREC] [Aturdimiento] Ataque de instrumento de corto alcance que inflige daño de AIRE a los objetivos en un AREA y causa ATURDIMIENTO. La PT modifica la precision.» → «[PREC] [Aturdimiento] Ataque de instrumento de corto alcance que inflige daño de AIRE a los objetivos en un ÁREA y causa ATURDIMIENTO. La PT modifica la precision.».
+- «[DAÑO] [Embrujo] Ataque de instrumento de corto alcance que inflige daño de AGUA a UN SOLO OBJETIVO y aplica EMBRUJO. La PT modifica el dano.» → «[DAÑO] [Embrujo] Ataque de instrumento de corto alcance que inflige daño de AGUA a UN SOLO OBJETIVO y aplica EMBRUJO. La PT modifica el daño.».
+- «[DAÑO] Ataque de fusil de corto alcance que inflige daño de RAYO a UN SOLO OBJETIVO. La PT modifica el dano.» → «[DAÑO] Ataque de fusil de corto alcance que inflige daño de RAYO a UN SOLO OBJETIVO. La PT modifica el daño.».
+- «[PREC] [Atado] Ataque de lanza de alcance medio que inflige daño de FUEGO a los objetivos en un AREA y aplica ATADO. La PT modifica la precision.» → «[PREC] [Atado] Ataque de lanza de alcance medio que inflige daño de FUEGO a los objetivos en un ÁREA y aplica ATADO. La PT modifica la precision.».
+- «[PREC] [Miedo] Ataque de martillo de corto alcance que inflige daño de TIERRA a los objetivos en un AREA y les causa MIEDO. La PT modifica la precision.» → «[PREC] [Miedo] Ataque de martillo de corto alcance que inflige daño de TIERRA a los objetivos en un ÁREA y les causa MIEDO. La PT modifica la precision.».
+- «[PREC] [Veneno, Lentitud] Ataque de espada de corto alcance que inflige daño de AGUA a los objetivos en un AREA y aplica VENENO y LENTO. La PT modifica la precision.» → «[PREC] [Veneno, Lentitud] Ataque de espada de corto alcance que inflige daño de AGUA a los objetivos en un ÁREA y aplica VENENO y LENTO. La PT modifica la precision.».
+- «[PREC] [Dormir] Ataque de espada de corto alcance que inflige daño de AIRE a los objetivos en un AREA y aplica DORMIDO. La PT modifica la precision.» → «[PREC] [Dormir] Ataque de espada de corto alcance que inflige daño de AIRE a los objetivos en un ÁREA y aplica DORMIDO. La PT modifica la precision.».
+- «[PREC] [Reinicio de TE] Ataque de puno de corto alcance que inflige daño de RAYO a los objetivos en un AREA y REINICIA sus contadores de TE. La PT modifica la precision.» → «[PREC] [Reinicio de TE] Ataque de puño  de corto alcance que inflige daño de RAYO a los objetivos en un ÁREA y REINICIA sus contadores de TE. La PT modifica la precision.».
+- «[PREC] [Encanto] Ataque de latigo cuerpo a cuerpo que inflige daño de HIELO a los objetivos en un AREA y aplica ENCANTO. La PT modifica la precision.» → «[PREC] [Encanto] Ataque de latigo cuerpo a cuerpo que inflige daño de HIELO a los objetivos en un ÁREA y aplica ENCANTO. La PT modifica la precision.».
+- «[PREC] [Paro] Ataque de hacha de corto alcance que inflige daño de OSCURIDAD a los objetivos en un AREA y aplica PARO. La PT modifica la precision.» → «[PREC] [Paro] Ataque de hacha de corto alcance que inflige daño de OSCURIDAD a los objetivos en un ÁREA y aplica PARO. La PT modifica la precision.».
+- «[PREC] [Petrificación extendida] Ataque de espada de corto alcance que inflige daño de LUZ a los objetivos en un AREA y aplica PETRIFICACION prolongada. La PT modifica la precision.» → «[PREC] [Petrificación extendida] Ataque de espada de corto alcance que inflige daño de LUZ a los objetivos en un ÁREA y aplica PETRIFICACION prolongada. La PT modifica la precision.».
 
 ### Habilidades, hechizos y efectos
+- «Inflige daño de HIELO en el AREA al activarse.» → «Inflige daño de HIELO en el ÁREA al activarse.».
+- «Armas auxiliares» → «Armas Auxiliares».
 - «Teletransporte» → «Portal».
 - «Arcano Teletransporte» → «Arcano Portal».
-- «Últimos Ritos» → «Extremaunción».
+- «Ultimos Ritos» → «Extremaunción».
 - «Disparo Doble» → «Tiro Doble».
 - «Disparo Tremendo» → «Tiro Tremendo».
 - «Disparo Certero» → «Tiro Certero».
 - «Frenesi» → «Frenesí».
-- «Armas Auxiliares» → «Armas Cortas».
-- Se revisan descripciones de hechizos, habilidades y efectos para precisar el daño, el área de efecto, los objetivos y los estados alterados.
-- Se corrigen términos y acentos como «PRECISIÓN», «ÁREA» y «VACÍO».
+- «Anatomia» → «Anatomía».
+- «Teratologia» → «Teratología».
+- «Herpetologia» → «Herpetología».
+- «Draconologia» → «Draconología».
+- «Sacrologia» → «Sacrología».
+- «Demonologia» → «Demonología».
+- «Aurologia» → «Aurología».
+- «Tanatologia» → «Tanatología».
+- «Golemologia» → «Golemología».
+- «Arte de guerra» → «Arte de Guerra».
+- «Inflige daño de VACIO en LINEA.» → «Inflige daño de VACÍO en LINEA.».
+- «Otorga PUNTERIA SEGURA a los aliados en un AREA.» → «Otorga TIRO CERTERO a los aliados en un AREA.».
+- «Otorga PRECISION a una sola UNIDAD.» → «Otorga PRECISIÓN a una sola UNIDAD.».
+- «Consume toda la energia del usuario para REVIVIR a un ALIADO y obligarlo a HUIR.» → «Consume toda la energía del usuario para REVIVIR a un ALIADO y obligarlo a HUIR.».
+- «Consume toda la energia del usuario para REVIVIR POR COMPLETO a un ALIADO y obligarlo a HUIR.» → «Consume toda la energía del usuario para REVIVIR POR COMPLETO a un ALIADO y obligarlo a HUIR.».
+- «Hechizo que inflige daño de AIRE en un AREA y puede restablecer los PT de sus objetivos. Solo se puede usar en casillas de HIERBA.» → «Hechizo que inflige daño de AIRE en un ÁREA y puede restablecer los PT de sus objetivos. Solo se puede usar en casillas de HIERBA.».
+- «Hechizo que inflige daño de TIERRA en un AREA y puede ATURDIR. Solo se puede usar en casillas de SUELO, ACEITE y PIEDRA NATURAL.» → «Hechizo que inflige daño de TIERRA en un ÁREA y puede ATURDIR. Solo se puede usar en casillas de SUELO, ACEITE y PIEDRA NATURAL.».
+- «Hechizo que inflige daño de AGUA en un AREA y puede causar LENTO. Solo se puede usar en casillas de PANTANO, AGUA y MOHO.» → «Hechizo que inflige daño de AGUA en un ÁREA y puede causar LENTO. Solo se puede usar en casillas de PANTANO, AGUA y MOHO.».
+- «Hechizo que inflige daño de FUEGO en un AREA y puede causar ATADO. Solo se puede usar en casillas de LAVA y ROCA VOLCANICA.» → «Hechizo que inflige daño de FUEGO en un ÁREA y puede causar ATADO. Solo se puede usar en casillas de LAVA y ROCA VOLCANICA.».
+- «Hechizo que inflige daño de RAYO en un AREA y puede causar INMÓVIL. Solo se puede usar en casillas de MADERA/PIEDRA TALLADA.» → «Hechizo que inflige daño de RAYO en un ÁREA y puede causar INMÓVIL. Solo se puede usar en casillas de MADERA/PIEDRA TALLADA.».
+- «TECNICA DE LANZA que inflige daño de RAYO en LINEA y puede causar ATADO.» → «TÉCNICA DE LANZA que inflige daño de RAYO en LÍNEA y puede causar ATADO.».
+- «TECNICA DE LANZA que inflige daño de RAYO, puede anadir daño de HECHIZO DE RAYO y tambien causar ATURDIMIENTO.» → «TÉCNICA DE LANZA que inflige daño de RAYO, puede anadir daño de HECHIZO DE RAYO y también causar ATURDIMIENTO.».
+- «TECNICA DE ESPADA que inflige daño de FUEGO a un solo OBJETIVO y puede causar INMÓVIL.» → «TÉCNICA DE ESPADA que inflige daño de FUEGO a un solo OBJETIVO y puede causar INMÓVIL.».
+- «Inflige daño de RAYO en el AREA al activarse.» → «Inflige daño de RAYO en el ÁREA al activarse.».
+- «Inflige daño de AIRE en el AREA al activarse.» → «Inflige daño de AIRE en el ÁREA al activarse.».
+- «Causa QUEBRADO a un solo OBJETIVO y tambien puede eliminar todas las MERMAS del usuario.» → «Causa QUEBRADO a un solo OBJETIVO y también puede eliminar todas las MERMAS del usuario.».
+- «Inflige daño de OSCURIDAD en el AREA y causa VENENO al activarse.» → «Inflige daño de OSCURIDAD en el ÁREA y causa VENENO al activarse.».
+- «Inflige daño de TIERRA en el AREA al activarse.» → «Inflige daño de TIERRA en el ÁREA al activarse.».
+- «TECNICA DE ESPADA que inflige daño de FUEGO en un AREA y puede causar MIEDO.» → «TÉCNICA DE ESPADA que inflige daño de FUEGO en un ÁREA y puede causar MIEDO.».
+- «Inflige daño de AGUA en el AREA al activarse.» → «Inflige daño de AGUA en el ÁREA al activarse.».
+- «Inflige daño de FUEGO en el AREA al activarse.» → «Inflige daño de FUEGO en el ÁREA al activarse.».
+- «Inflige daño de LUZ en el AREA y puede ATURDIR al activarse.» → «Inflige daño de LUZ en el ÁREA y puede ATURDIR al activarse.».
+- «Restaura una pequena cantidad de PS al usuario y le otorga ESQUIVAR/REGENERACIÓN.» → «Restaura una pequeña cantidad de PS al usuario y le otorga ESQUIVAR/REGENERACIÓN.».
+- «Restaura una pequena cantidad de PS al usuario y le otorga ARIETE/REGENERACIÓN, lo que lo vuelve imposible de detener.» → «Restaura una pequeña cantidad de PS al usuario y le otorga ARIETE/REGENERACIÓN, lo que lo vuelve imposible de detener.».
+- «Hace que los ataques cuerpo a cuerpo por la espalda inflijan mucho mas dano.» → «Hace que los ataques cuerpo a cuerpo por la espalda inflijan mucho mas daño.».
+- «Elimina las HABILIDADES PREPARADAS de los enemigos en el AREA y puede reducir su PT a la mitad.» → «Elimina las HABILIDADES PREPARADAS de los enemigos en el ÁREA y puede reducir su PT a la mitad.».
+- «Otorga PORTADOR DE AIRE a los aliados en el AREA y aplica DEBILIDAD AL AIRE a los enemigos. El rango aumenta la precision.» → «Otorga PORTADOR DE AIRE a los aliados en el ÁREA y aplica DEBILIDAD AL AIRE a los enemigos. El rango aumenta la precision.».
+- «Otorga PORTADOR DE TIERRA a los aliados en el AREA y aplica DEBILIDAD A LA TIERRA a los enemigos. El rango aumenta la precision.» → «Otorga PORTADOR DE TIERRA a los aliados en el ÁREA y aplica DEBILIDAD A LA TIERRA a los enemigos. El rango aumenta la precision.».
+- «Otorga PORTADOR DE RAYO a los aliados en el AREA y aplica DEBILIDAD AL RAYO a los enemigos. El rango aumenta la precision.» → «Otorga PORTADOR DE RAYO a los aliados en el ÁREA y aplica DEBILIDAD AL RAYO a los enemigos. El rango aumenta la precision.».
+- «Otorga PORTADOR DE AGUA a los aliados en el AREA y aplica DEBILIDAD AL AGUA a los enemigos. El rango aumenta la precision.» → «Otorga PORTADOR DE AGUA a los aliados en el ÁREA y aplica DEBILIDAD AL AGUA a los enemigos. El rango aumenta la precision.».
+- «Otorga PORTADOR DE FUEGO a los aliados en el AREA y aplica DEBILIDAD AL FUEGO a los enemigos. El rango aumenta la precision.» → «Otorga PORTADOR DE FUEGO a los aliados en el ÁREA y aplica DEBILIDAD AL FUEGO a los enemigos. El rango aumenta la precision.».
+- «Otorga PORTADOR DE HIELO a los aliados en el AREA y aplica DEBILIDAD AL HIELO a los enemigos. El rango aumenta la precision.» → «Otorga PORTADOR DE HIELO a los aliados en el ÁREA y aplica DEBILIDAD AL HIELO a los enemigos. El rango aumenta la precision.».
+- «Otorga PORTADOR DE LUZ a los aliados en el AREA y aplica DEBILIDAD A LA LUZ a los enemigos. El rango aumenta la precision.» → «Otorga PORTADOR DE LUZ a los aliados en el ÁREA y aplica DEBILIDAD A LA LUZ a los enemigos. El rango aumenta la precision.».
+- «Otorga PORTADOR DE OSCURIDAD a los aliados en el AREA y aplica DEBILIDAD A LA OSCURIDAD a los enemigos. El rango aumenta la precision.» → «Otorga PORTADOR DE OSCURIDAD a los aliados en el ÁREA y aplica DEBILIDAD A LA OSCURIDAD a los enemigos. El rango aumenta la precision.».
+- «Otorga PRECISION a los aliados en el AREA mediante consejos para coordinar sus ataques.» → «Otorga PRECISIÓN a los aliados en el ÁREA mediante consejos para coordinar sus ataques.».
+- «Aumenta el daño de ATAQUE que los aliados en el AREA infligen a las unidades UMBRA.» → «Aumenta el daño de ATAQUE que los aliados en el ÁREA infligen a las unidades UMBRA.».
+- «Otorga ANULACIÓN al usuario, lo que le permite evitar por completo el siguiente ataque fisico. Ten en cuenta que los efectos de los objetos tambien se anularan.» → «Otorga ANULACIÓN al usuario, lo que le permite evitar por completo el siguiente ataque fisico. Ten en cuenta que los efectos de los objetos también se anularan.».
+- «Redirige al usuario la mitad del daño que reciban los aliados en el AREA hasta el siguiente turno.» → «Redirige al usuario la mitad del daño que reciban los aliados en el ÁREA hasta el siguiente turno.».
+- «Restaura una pequena cantidad de PS y otorga REFLEJO.» → «Restaura una pequeña cantidad de PS y otorga REFLEJO.».
+- «Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que tambien incluye las habilidades de ARTE DE GUERRA.» → «Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que también incluye las habilidades de ARTE DE GUERRA.».
+- «Aumenta el daño de ATAQUE que los aliados en el AREA infligen a las unidades GOLEM.» → «Aumenta el daño de ATAQUE que los aliados en el ÁREA infligen a las unidades GOLEM.».
+- «Otorga VUELO al dragon, lo que le permite surcar el cielo gracias a sus alas vestigiales y a la magia draconica.» → «Otorga VUELO al dragón, lo que le permite surcar el cielo gracias a sus alas vestigiales y a la magia draconica.».
+- «Aumenta el daño de ATAQUE CUERPO A CUERPO que los aliados en el AREA infligen a las unidades DRAGON.» → «Aumenta el daño de ATAQUE CUERPO A CUERPO que los aliados en el ÁREA infligen a las unidades DRAGON.».
+- «Aumenta el daño de ATAQUE CUERPO A CUERPO que los aliados en el AREA infligen a las unidades BESTIA.» → «Aumenta el daño de ATAQUE CUERPO A CUERPO que los aliados en el ÁREA infligen a las unidades BESTIA.».
+- «Otorga ESQUIVAR a los aliados en el AREA mediante consejos sobre formaciones de batalla.» → «Otorga ESQUIVAR a los aliados en el ÁREA mediante consejos sobre formaciones de batalla.».
+- «Otorga FORTIFICADO y REGENERACIÓN a UN SOLO OBJETIVO y restaura una pequena cantidad de PS.» → «Otorga FORTIFICADO y REGENERACIÓN a UN SOLO OBJETIVO y restaura una pequeña cantidad de PS.».
+- «Impide que los NO MUERTOS INERTES en el AREA se levanten y otorga ARTE CURATIVA a los aliados.» → «Impide que los NO MUERTOS INERTES en el ÁREA se levanten y otorga ARTE CURATIVA a los aliados.».
+- «Hace que los hechizos lanzados sobre los aliados en un AREA se reflejen hacia quien los lanzo.» → «Hace que los hechizos lanzados sobre los aliados en un ÁREA se reflejen hacia quien los lanzo.».
+- «Ataque de aliento de corto alcance que inflige daño PERFORANTE de AGUA en una LINEA y puede aplicar LENTO con un liquido altamente corrosivo.» → «Ataque de aliento de corto alcance que inflige daño PERFORANTE de AGUA en una LÍNEA y puede aplicar LENTO con un liquido altamente corrosivo.».
+- «Ataque de aliento de corto alcance que inflige daño PERFORANTE de AGUA en un AREA y puede aplicar LENTO con una descarga de alta presion.» → «Ataque de aliento de corto alcance que inflige daño PERFORANTE de AGUA en un ÁREA y puede aplicar LENTO con una descarga de alta presion.».
+- «Danza seductora que cura a los aliados en el AREA y puede aplicar ENCANTO a los enemigos.» → «Danza seductora que cura a los aliados en el ÁREA y puede aplicar ENCANTO a los enemigos.».
+- «Himno sin palabras que elimina todos los PM de los objetivos en el AREA y les inflige una cantidad equivalente de daño a sus PS.» → «Himno sin palabras que elimina todos los PM de los objetivos en el ÁREA y les inflige una cantidad equivalente de daño a sus PS.».
+- «Ataque de corto alcance que elimina un porcentaje de los PS de todos los objetivos en una LINEA con un eructo pestilente.» → «Ataque de corto alcance que elimina un porcentaje de los PS de todos los objetivos en una LÍNEA con un eructo pestilente.».
+- «Un triste requiem en la lengua divina que inflige daño de LUZ a los NO MUERTOS en el AREA y destruye sus restos si estan INERTES.» → «Un triste requiem en la lengua divina que inflige daño de LUZ a los NO MUERTOS en el ÁREA y destruye sus restos si estan INERTES.».
+- «Ataque de aliento de corto alcance que inflige daño PERFORANTE de RAYO en una LINEA y puede aplicar ATURDIMIENTO con una descarga de alta intensidad.» → «Ataque de aliento de corto alcance que inflige daño PERFORANTE de RAYO en una LÍNEA y puede aplicar ATURDIMIENTO con una descarga de alta intensidad.».
+- «Ataque de aliento de corto alcance que inflige daño PERFORANTE de RAYO en un AREA y puede aplicar ATURDIMIENTO al crear una tormenta localizada.» → «Ataque de aliento de corto alcance que inflige daño PERFORANTE de RAYO en un ÁREA y puede aplicar ATURDIMIENTO al crear una tormenta localizada.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en una LINEA y puede aplicar VENENO con gas miasmatico.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en una LÍNEA y puede aplicar VENENO con gas miasmatico.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en un AREA y puede aplicar VENENO con un gas letal.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en un ÁREA y puede aplicar VENENO con un gas letal.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de TIERRA en una LINEA y retrasa el TE al lanzar escombros sobre la zona.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de TIERRA en una LÍNEA y retrasa el TE al lanzar escombros sobre la zona.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de TIERRA en un AREA y retrasa el TE al abrir una grieta en el lecho rocoso.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de TIERRA en un ÁREA y retrasa el TE al abrir una grieta en el lecho rocoso.».
+- «Ataque de aliento de corto alcance que inflige daño CORTANTE de LUZ en una LINEA y puede aplicar SUEÑO con llamas sagradas.» → «Ataque de aliento de corto alcance que inflige daño CORTANTE de LUZ en una LÍNEA y puede aplicar DORMIDO con llamas sagradas.».
+- «Ataque de aliento de corto alcance que inflige daño CORTANTE de LUZ en un AREA y puede aplicar DORMIDO con una lluvia de estrellas fugaces.» → «Ataque de aliento de corto alcance que inflige daño CORTANTE de LUZ en un ÁREA y puede aplicar DORMIDO con una lluvia de estrellas fugaces.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en una LINEA y puede aplicar ENCANTO con una nube de gas almizclado.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en una LÍNEA y puede aplicar ENCANTO con una nube de gas almizclado.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en un AREA y puede aplicar ENCANTO con una niebla cargada de feromonas.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en un ÁREA y puede aplicar ENCANTO con una niebla cargada de feromonas.».
+- «Ataque de aliento de corto alcance que inflige daño CORTANTE de AIRE en una LINEA y aplica SILENCIO/RUPTURA al crear una pequena bolsa de vacio.» → «Ataque de aliento de corto alcance que inflige daño CORTANTE de AIRE en una LÍNEA y aplica SILENCIO/RUPTURA al crear una pequeña bolsa de vacío.».
+- «Ataque de aliento de corto alcance que inflige daño CORTANTE de AIRE en un AREA y aplica SILENCIO/RUPTURA con una potente implosion.» → «Ataque de aliento de corto alcance que inflige daño CORTANTE de AIRE en un ÁREA y aplica SILENCIO/RUPTURA con una potente implosion.».
+- «Ataque de alcance medio que inflige daño de VACIO en un AREA y puede aplicar PESADO al dejar caer una calabaza gigante y putrefacta desde gran altura.» → «Ataque de alcance medio que inflige daño de VACÍO en un ÁREA y puede aplicar PESADO al dejar caer una calabaza gigante y putrefacta desde gran altura.».
+- «Hace caer una lluvia de pasteles de calabaza sobre los ALIADOS en un AREA y duplica sus PS hasta el maximo.» → «Hace caer una lluvia de pasteles de calabaza sobre los ALIADOS en un ÁREA y duplica sus PS hasta el maximo.».
+- «Detona un FAROL DE CALABAZA e inflige daño de VACIO en el AREA que lo rodea.» → «Detona un FAROL DE CALABAZA e inflige daño de VACÍO en el ÁREA que lo rodea.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de FUEGO en una LINEA y elimina PT con un chorro de gas sobrecalentado.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de FUEGO en una LÍNEA y elimina PT con un chorro de gas sobrecalentado.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de FUEGO en un AREA y elimina PT con una enorme nova.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de FUEGO en un ÁREA y elimina PT con una enorme nova.».
+- «Ataque CORTANTE cuerpo a cuerpo que inflige daño de AIRE a UN SOLO OBJETIVO y le absorbe PS con un potente vacio.» → «Ataque CORTANTE cuerpo a cuerpo que inflige daño de AIRE a UN SOLO OBJETIVO y le absorbe PS con un potente vacío.».
+- «Ataque de alcance medio que inflige daño PERFORANTE de AGUA a los objetivos en una LINEA con un chorro capaz de cortar el acero. Solo se puede usar en casillas de AGUA.» → «Ataque de alcance medio que inflige daño PERFORANTE de AGUA a los objetivos en una LÍNEA con un chorro capaz de cortar el acero. Solo se puede usar en casillas de AGUA.».
+- «Ataque de aliento de corto alcance que inflige daño PERFORANTE de HIELO en una LINEA y puede aplicar INMÓVIL con una niebla congelante.» → «Ataque de aliento de corto alcance que inflige daño PERFORANTE de HIELO en una LÍNEA y puede aplicar INMÓVIL con una niebla congelante.».
+- «Ataque de aliento de corto alcance que inflige daño PERFORANTE de HIELO en un AREA y puede aplicar INMÓVIL al invocar una ventisca cegadora.» → «Ataque de aliento de corto alcance que inflige daño PERFORANTE de HIELO en un ÁREA y puede aplicar INMÓVIL al invocar una ventisca cegadora.».
+- «Ataque de corto alcance que inflige daño CONTUNDENTE de TIERRA en un AREA al dejar caer una masa de energia muy concentrada.» → «Ataque de corto alcance que inflige daño CONTUNDENTE de TIERRA en un ÁREA al dejar caer una masa de energía muy concentrada.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en una LINEA y puede aplicar PETRIFICACION con gas fosilizante.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en una LÍNEA y puede aplicar PETRIFICACION con gas fosilizante.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en un AREA y puede aplicar PETRIFICACION con una mirada maligna.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en un ÁREA y puede aplicar PETRIFICACION con una mirada maligna.».
+- «Ataque de alcance medio que inflige daño de AGUA en un AREA y puede aplicar VENENO con un aguacero corrosivo. Solo se puede usar en casillas de AGUA.» → «Ataque de alcance medio que inflige daño de AGUA en un ÁREA y puede aplicar VENENO con un aguacero corrosivo. Solo se puede usar en casillas de AGUA.».
+- «Ataque de aliento de corto alcance que inflige daño PERFORANTE de OSCURIDAD en una LINEA y puede aplicar VENENO con gas corrosivo.» → «Ataque de aliento de corto alcance que inflige daño PERFORANTE de OSCURIDAD en una LÍNEA y puede aplicar VENENO con gas corrosivo.».
+- «Ataque de aliento de corto alcance que inflige daño PERFORANTE de OSCURIDAD en un AREA y puede aplicar VENENO al esparcir miasma.» → «Ataque de aliento de corto alcance que inflige daño PERFORANTE de OSCURIDAD en un ÁREA y puede aplicar VENENO al esparcir miasma.».
+- «Himno sereno en la lengua divina que elimina todos los PT de los objetivos en el AREA y les inflige una cantidad equivalente de daño a sus PS.» → «Himno sereno en la lengua divina que elimina todos los PT de los objetivos en el ÁREA y les inflige una cantidad equivalente de daño a sus PS.».
+- «Ataque de corto alcance que inflige daño CORTANTE de AGUA en un AREA extensa al invocar un enorme remolino. Solo se puede usar en casillas de AGUA.» → «Ataque de corto alcance que inflige daño CORTANTE de AGUA en un ÁREA extensa al invocar un enorme remolino. Solo se puede usar en casillas de AGUA.».
+- «Alza la bandera pirata, adelanta la cuenta regresiva de TE de los aliados en el AREA y retrasa la de los enemigos.» → «Alza la bandera pirata, adelanta la cuenta regresiva de TE de los aliados en el ÁREA y retrasa la de los enemigos.».
+- «Ataque de corto alcance que inflige daño CONTUNDENTE de TIERRA en el AREA con una arremetida de brazos descontrolados.» → «Ataque de corto alcance que inflige daño CONTUNDENTE de TIERRA en el ÁREA con una arremetida de brazos descontrolados.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en una LINEA y puede aplicar MIEDO con vapores putrefactos.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en una LÍNEA y puede aplicar MIEDO con vapores putrefactos.».
+- «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en un AREA y puede aplicar MIEDO con una maldicion poderosa.» → «Ataque de aliento de corto alcance que inflige daño CONTUNDENTE de OSCURIDAD en un ÁREA y puede aplicar MIEDO con una maldicion poderosa.».
+- «Himno de extasis en la lengua divina que restaura PS a otras unidades VIVAS en el AREA y elimina todos sus EFECTOS NEGATIVOS.» → «Himno de extasis en la lengua divina que restaura PS a otras unidades VIVAS en el ÁREA y elimina todos sus EFECTOS NEGATIVOS.».
+- «Maldicion de largo alcance que inflige daño CORTANTE a los objetivos en un AREA y absorbe sus PM al corromper el tejido de la realidad.» → «Maldicion de largo alcance que inflige daño CORTANTE a los objetivos en un ÁREA y absorbe sus PM al corromper el tejido de la realidad.».
+- «Maldicion de largo alcance que inflige daño CORTANTE de AIRE a los objetivos en un AREA y aplica SILENCIO/RUPTURA con un vendaval aterrador.» → «Maldicion de largo alcance que inflige daño CORTANTE de AIRE a los objetivos en un ÁREA y aplica SILENCIO/RUPTURA con un vendaval aterrador.».
+- «Maldicion de largo alcance que inflige daño CONTUNDENTE de TIERRA a los objetivos en un AREA y reinicia su TE al manipular los vinculos de la gravedad.» → «Maldicion de largo alcance que inflige daño CONTUNDENTE de TIERRA a los objetivos en un ÁREA y reinicia su TE al manipular los vinculos de la gravedad.».
+- «Maldicion de largo alcance que inflige daño PERFORANTE de RAYO a los objetivos en un AREA y aplica ATURDIMIENTO con una brutal rafaga de rayos.» → «Maldicion de largo alcance que inflige daño PERFORANTE de RAYO a los objetivos en un ÁREA y aplica ATURDIMIENTO con una brutal rafaga de rayos.».
+- «Maldicion de largo alcance que inflige daño PERFORANTE de AGUA a los objetivos en un AREA y aplica LENTO con una ola que solidifica la materia.» → «Maldicion de largo alcance que inflige daño PERFORANTE de AGUA a los objetivos en un ÁREA y aplica LENTO con una ola que solidifica la materia.».
+- «Maldicion de largo alcance que inflige daño CONTUNDENTE de FUEGO a los objetivos en un AREA y reduce sus PT a cero con una onda expansiva de energia.» → «Maldicion de largo alcance que inflige daño CONTUNDENTE de FUEGO a los objetivos en un ÁREA y reduce sus PT a cero con una onda expansiva de energia.».
+- «Maldicion de largo alcance que inflige daño PERFORANTE de HIELO a los objetivos en un AREA y aplica INMÓVIL con una descarga helada que penetra hasta el nucleo del cuerpo.» → «Maldicion de largo alcance que inflige daño PERFORANTE de HIELO a los objetivos en un ÁREA y aplica INMÓVIL con una descarga helada que penetra hasta el nucleo del cuerpo.».
+- «Maldicion de largo alcance que inflige daño CONTUNDENTE de OSCURIDAD a los objetivos en un AREA y aplica MIEDO con susurros malignos.» → «Maldicion de largo alcance que inflige daño CONTUNDENTE de OSCURIDAD a los objetivos en un ÁREA y aplica MIEDO con susurros malignos.».
+- «Otorga PUNTERÍA SEGURA en un ÁREA.» → «Otorga TIRO CERTERO en un ÁREA.».
+- «Inflige daño de VACIO en LINEA.» → «Inflige daño de VACÍO en LÍNEA.».
+- «Ataque de aliento de corto alcance que inflige daño CORTANTE de LUZ en una LINEA y puede aplicar DORMIDO con llamas sagradas.» → «Ataque de aliento de corto alcance que inflige daño CORTANTE de LUZ en una LÍNEA y puede aplicar DORMIDO con llamas sagradas.».
+- «Ataque de aliento de corto alcance que inflige daño CORTANTE de LUZ en un AREA y puede aplicar SOMNOLENCIA con una lluvia de estrellas fugaces.» → «Ataque de aliento de corto alcance que inflige daño CORTANTE de LUZ en un ÁREA y puede aplicar DORMIDO con una lluvia de estrellas fugaces.».
+- «Detona un FAROL DE CALABAZA e inflige daño de VACIO en el AREA que lo rodea.» → «Detona un Jack d' Linterna e inflige daño de VACÍO en el ÁREA que lo rodea.».
+- «Contiene el arcano FUEGO FUNESTO, un hechizo LINEAL que inflige daño de FUEGO al azar. Los objetivos NO MUERTOS siempre reciben daño adicional de LUZ.» → «Contiene el arcano FUEGO FUNESTO, un hechizo LÍNEAL que inflige daño de FUEGO al azar. Los objetivos NO MUERTOS siempre reciben daño adicional de LUZ.».
 
 ### Clases y marcas de clase
-*(Los primeros ajustes de esta sección ya estaban incluidos en el parche v0.9.7 único; se conservan aquí como registro inicial.)*
+*(Los siguientes ajustes de denominaciones ya estaban incluidos en el parche único v0.9.7; se conservan como parte del historial de la traducción.)*
 - «Espadachín Mágico» → «Hoja Mágica».
 - «Nacido del Dragón» → «Dracónida».
 - «Señor» → «Monarca».
 - «Maestro de Espada» → «Maestro Espadachín».
-- «Domador de Bestias / Doma Dragones» → «Domador / Dragonera».
+- «Domador de Bestias» → «Domador».
+- «Doma Dragones» → «Dragonera».
 - «Cantora» → «Cantante».
-- «Cazador» / «Cazadora» → «Cazacabezas».
-- Se revisan las denominaciones de varias marcas de clase, como las de Exiliado, Mercenario, Druida, Artífice, Hoja Mágica, Caballero Sagrado y Domador.
+- «Cazador» → «Cazacabezas».
+- «Cazadora» → «Cazacabezas».
+- «Marca del exiliado» → «Marca del Exiliado».
+- «Marca del mercenario» → «Marca del Mercenario».
+- «Marca del druida» → «Marca del Druida».
+- «Marca del artífice» → «Marca del Artífice».
 - «Marca de Espadachín mágico» → «Marca de Hoja Mágica».
-- Se acorta «Marca de Caballero Tétrico» a «Marca de Cab. Tétrico» para ajustarla al espacio disponible.
+- «Marca de Caballero Tétrico» → «Marca de Cab. Tétrico».
+- «Marca de Maestro de Bestias» → «Marca de Domador».
+- «Marca de Caballero sagrado» → «Marca de Caballero Sagrado».
+- «Has recibido la Marca de aprendiz de nigromante.» → «Has recibido la Marca de aprendiz de Nigromante.».
+- «Permite que un personaje se convierta en ESPADACHÍN MÁGICO/VALQUIRIA.» → «Permite que un personaje se convierta en HOJA MÁGICA/VALQUIRIA.».
+- «Permite que un personaje se convierta en MAESTRO DE ESPADA/DAMA DE LA ESPADA.» → «Permite que un personaje se convierta en MAESTRO ESPADACHÍN/DAMA DE LA ESPADA.».
+- «Permite que un personaje se convierta en DOMADOR DE BESTIAS/DOMA DRAGONES.» → «Permite que un personaje se convierta en DOMADOR/DRAGONERA.».
+- «Permite que un personaje se convierta en NACIDO DEL DRAGÓN.» → «Permite que un personaje se convierta en DRACONIDA.».
+- «Permite que un personaje se convierta en SEÑOR.» → «Permite que un personaje se convierta en MONARCA.».
+- «Permite que un personaje se convierta en CANTORA.» → «Permite que un personaje se convierta en CANTANTE.».
+- «Un caballero de los Caballeros Oscuros de Loslorien, antaño vivo, perteneciente a una élite especialmente adiestrada en las técnicas de combate de un espadachín mágico.» → «Un caballero de los Caballeros Oscuros de Loslorien, antaño vivo, perteneciente a una élite especialmente adiestrada en las técnicas de combate de una hoja mágica.»
 
 ### Objetos y materiales
 - «Polvo de Escamas Feéricas» → «Polvo Escamas de Hadas».
@@ -101,36 +270,67 @@
 - «Cera de Rana Perlada» → «Cera de Rana Perla».
 - «Mineral de Baja Calidad» → «Mineral Inferior».
 - «Infusión de Polvo Estelar» → «Infusión Estelar».
-- Se ajustan otros nombres de objetos y materiales para mejorar su claridad y mantener una terminología coherente.
 
 ### Mensajes de combate
-- «ELIMINADO» → «REMOVIDO» en los mensajes correspondientes.
-- Se completan algunos mensajes que antes aparecían vacíos, como «nada».
-- Se revisan avisos relacionados con el reclutamiento de personajes y otros mensajes del combate.
+- «ELIMINADO» → «REMOVIDO».
+- «¡[Nombre] se ha unido a tus filas!» → «[Nombre] ¡Se ha Unido!».
 
 ### Conversaciones y escenas
-- «Como te plazca» → «Como desee» en la conversación entre el duque Ronway y Lanselot, el Caballero Sagrado.
-- Se corrige la concordancia de género en varios diálogos de la ruta Caótica.
-- En una intervención dirigida a Catiua, «gustoso» pasa a «gustosa».
-- En el diálogo de Arycelle se corrigen las formas femeninas «muerta» y «por mí misma».
-- Se ajustan otras intervenciones con referencias femeninas, como «mi enemiga», «la primera cazarrecompensas», «agotada» y «Caballera».
-- Se unifica la escritura del importe de la recompensa a «30,000 goth» en dos diálogos de la ruta Caótica.
-- Se corrigen puntuación, mayúsculas y separación entre frases cuando es necesario para mejorar la lectura de los diálogos.
+- **Capítulo 1 — el protagonista, Vyce y Catiua se preparan para encontrarse con los caballeros xenobianos:** «¡Chist! Ya están aquí.» → «¡Shhh! Ya están aquí.».
+- **Capítulo 1 — audiencia en el castillo de Almorica tras la liberación del duque Ronway; conversación entre el duque Ronway y Lanselot, el Caballero Sagrado:** «Como te plazca» → «Como desee».
+- **Capítulo 1 — primer encuentro con los caballeros xenobianos; conversación entre Vyce y Lanselot:** «¿Quién va ahí?» → «¿Quién anda ahí?».
+- **Capítulo 1 — presentación de Lanselot Hamilton ante Vyce, Catiua y el protagonista:** «Soy Lanselot Hamilton, Caballero Santo de Xenobia.» → «Soy Lanselot Hamilton, Caballero Sagrado de Xenobia.».
+- **Capítulo 1 — presentación de Mirdyn Walhorn ante Vyce, Catiua y el protagonista:** «Mirdyn Walhorn, Caballero de Xenobia, para serviros.» → «Mirdyn Walhorn, Caballero de Xenobia, para servirles.».
+- **Capítulo 1 — audiencia en Almorica; el duque Ronway pregunta a Lanselot y a los caballeros xenobianos por la historia que han contado:** «Ahora debo preguntaros si, en efecto, la historia que nos han contado nuestros invitados es cierta.» → «Ahora debo preguntarles si, en efecto, la historia que nos han contado nuestros invitados es cierta.».
+- **Capítulo 1 — el duque Ronway se despide del protagonista y sus compañeros después de encomendarles su primera misión:** «Que la victoria y la gloria los acompañen, jóvenes héroes de Walister.» → «Que la victoria y la gloria los acompañen, jóvenes héroes de los Walister.».
+- **Capítulo 1 — tras la audiencia con el duque Ronway; conversación entre Lanselot y el protagonista sobre el empleo que les ha ofrecido el duque:** «Al final, nos has conseguido un trabajo bien remunerado. Gracias.» → «Al final, nos has conseguido un trabajo bien remunerado. Te doy las Gracias.».
+- **Capítulo 1 — misma conversación entre Lanselot y el protagonista:** «No, soy yo quien debe daros las gracias.» → «No, soy yo quien debería agradecerles.».
+- **Capítulo 1 — encuentro de Vyce y Ravness en el castillo recuperado:** «No te preocupes, amigo. Recuperamos este castillo, ¿verdad?» → «No te preocupes, amiga. Recuperamos este castillo, ¿verdad?».
+- **Capítulo 1 — misma conversación entre Ravness y Vyce:** «Por así decirlo, supongo.» → «En cierta manera, supongo.».
+- **Capítulo 1 — explicación de los puntos tácticos y las artes supremas; Canopus instruye al protagonista:** «Ya conoces los PT, es decir, los puntos técnicos, ¿verdad? Las habilidades de acción, las habilidades especiales y los movimientos finales requieren PT para ejecutarse.» → «Ya conoces los PT, es decir, los puntos tácticos, ¿verdad? Las habilidades de acción, las habilidades especiales y las artes supremas requieren PT para ejecutarse.».
+- **Capítulo 1 — conversación entre Vyce y Canopus después de que Vyce lo reprende durante la marcha:** «Tan terco como siempre, ¿eh? ¿Cómo ha podido alguien tan joven volverse tan duro de mollera?» → «Tan terco como siempre, ¿eh? ¿Cómo ha podido alguien tan joven volverse tan cabeza dura?».
+- **Capítulo 1 — conversación del protagonista con Vyce y Catiua durante la marcha de la Resistencia:** «Hoy luchamos por el honor de Walister, pero ¿adónde nos llevará esto?» → «Hoy luchamos por el honor Walister, pero ¿adónde nos llevará esto?».
+- **Capítulo 1 — conversación entre dos soldados galgastanos que debaten si retirarse hacia Rhime:** «¡Prefiero caer en mi tumba! ¿Acaso eres hijo de Galgastan o no?» → «¡Prefiero caer en mi tumba! ¿Acaso eres Galgastán o no?».
+- **Capítulo 1 — audiencia de Leonar con Lanselot Tartaros; el protagonista responde a Catiua cuando ella reconoce al caballero como uno de los implicados en el ataque a Golyat:** «Fuimos unos necios al tratar con nuestro enemigo.» → «Fuimos necios al tratar con el enemigo.».
+- **Capítulo 1 — continuación de la audiencia con Lanselot Tartaros; conversación entre Lanselot Tartaros y el noble que lo acompaña al recordar a Hobyrim, después de la intervención de Catiua:** «Nada. Solo que ese hermano y esa hermana me hicieron pensar en él y en ti.» → «Nada. Solo que esos hermanos me hicieron pensar en él y en ti.».
+- **Capítulo 1 — variante de la misma audiencia; conversación entre Lanselot Tartaros y el noble que lo acompaña, después de la intervención del protagonista:** «Nada. Solo que ese hermano y esa hermana me hicieron pensar en él y en ti.» → «Nada. Solo que esos hermanos me hicieron pensar en él y en ti.».
+- **Capítulo 1 — Ravness se enfrenta a Grion y a los guerreros galgastanos que encuentra en el campo de batalla:** «¡Guerreros de Galgastán! ¡Depongan las armas y todavía podrán salvar la vida!» → «¡Guerreros de Galgastan! ¡Depongan las armas y quizá aún puedan salvar sus vidas!».
+- **Capítulo 1 — Leonar llega al asentamiento donde el protagonista, Vyce y Catiua hablan con los aldeanos y pide hablar en privado con el protagonista:** «Perdón, me retrasé. ¿Podría hablar con usted en privado?» → «Perdón, me retrasé. ¿Podría hablar contigo en privado?».
+- **Capítulo 1 — conversación entre el protagonista y Leonar sobre la orden del duque de ejecutar a los aldeanos:** «Pero ¿por qué? ¡Si conoce aunque sea una razón, quiero escucharla!» → «Pero ¿por qué? ¡Si sabes aunque sea una razón, quiero escucharla!».
+- **Capítulo 1 — enfrentamiento entre Ravness y Leonar por la orden de sacrificar a los aldeanos; el protagonista, Vyce y Catiua están presentes:** «Pensar que estaba dispuesto a dar mi vida por un hombre así... ¡Qué necio fui!» → «Pensar que estaba dispuesto a dar mi vida por un hombre así... ¡Qué tonta fui!».
+- **Capítulo 2, ruta Caótica — conversación entre Canopus, el protagonista y Catiua en la que hablan de la recompensa por la cabeza del protagonista:** «¡Cuanto más se impacienta el duque, más valioso te vuelves! ¡Ahora ofrecen hasta 30 000 goth por ti!» → «¡Cuanto más se impacienta el duque, más valioso te vuelves! ¡Ahora ofrecen hasta 30,000 goth por ti!».
+- **Capítulo 2, ruta Caótica — Canopus informa al protagonista y a Catiua de dónde se encuentra Lanselot:** «Me han informado que el Caballero Santo Lanselot ha tomado posiciones a retaguardia del ejército walister...» → «Me han informado que el Caballero Sagrado Lanselot ha tomado posiciones a retaguardia del ejército walister...».
+- **Capítulo 2, ruta Caótica — conversación entre Catiua y el protagonista cuando ella le muestra el aviso de recompensa:** «Mira esto. ¡El parecido es increíble! Por cierto, ahora vales hasta 30 000 goth.» → «Mira esto. ¡El parecido es increíble! Por cierto, ahora vales hasta 30,000 goth.».
+- **Capítulo 2, ruta Caótica — el protagonista habla con el combatiente galgastano derrotado que busca vengar a su hermano y decide dejarlo marchar:** «No lo haré. No eres mi enemigo.» → «No lo haré. No eres mi enemiga.».
+- **Capítulo 2, ruta Caótica — primer enfrentamiento entre el protagonista y el combatiente galgastano que busca vengar a su hermano por lo ocurrido en Balmamusa:** «No eres el primer cazarrecompensas que me toma por una presa fácil.» → «No eres la primera cazarrecompensas que me toma por una presa fácil.».
+- **Capítulo 2, ruta Caótica — conversación entre Canopus y un guerrero galgastano sobre la situación de Galgastan:** «Balmamusa dejó a Galgastan cojo. Solo le queda una pierna, y esa ya está en la tumba.» → «Balmamusa dejó a Galgastan coja. Solo le queda una pierna, y esa ya está en la tumba.».
+- **Capítulo 2, ruta Caótica — Arycelle se rinde ante el protagonista después del combate:** «Estoy demasiado agotado para continuar.» → «Estoy demasiado agotada para continuar.».
+- **Capítulo 2, ruta Caótica — Arycelle habla con el protagonista después de rendirse:** «Tus palabras suenan verdaderas, pero soy Caballero de Almorica.» → «Tus palabras suenan verdaderas, pero soy Caballera de Almorica.».
+- **Capítulo 2, ruta Caótica — conversación entre Catiua y Vyce cuando se reencuentran y ella pregunta por Lanselot:** «¿Y el Caballero Santo Lanselot? ¿Dónde está?» → «¿Y el Caballero Sagrado Lanselot? ¿Dónde está?».
+- **Capítulo 2, ruta Caótica — conversación entre Bayin, Folcurt, Catiua y el protagonista sobre el rescate de Cistina; el protagonista elige cómo responder a Bayin:** «Estamos dispuestos a prestarles apoyo.» → «Te ayudaremos.».
+- **Capítulo 2, ruta Caótica — variante posterior de la petición de Bayin al protagonista y Catiua para rescatar a Cistina:** «Te vamos a ayudar.» → «Te ayudaremos.».
+- **Capítulo 4 — encuentro de Catiua y el protagonista con el Caballero Sagrado, acompañado por su sirviente; Catiua pregunta si realmente es él:** «¿El... Caballero Santo?» → «¿El... Caballero Sagrado?».
+
 
 ### Warren Report
-- Se revisan títulos y textos informativos para hacerlos más claros y concisos.
-- Se unifica el uso de mayúsculas en títulos, nombres de facciones y denominaciones.
-- «Cazador de Cabezas Gannon» → «Cazacabezas Gannon».
-- Se ajusta la presentación de los nombres de facciones y categorías.
-- Algunos ejemplos:
-  - «Los oscuros sueños de Brantyn» → «Los Oscuros Sueños de Brantyn».
-  - «¿Alianza entre la Resistencia y los bakram?» → «¿La Resistencia y Bakram?».
-  - «¡Los galgastanos se unen a la Resistencia!» → «¡Galgastanos se unen a la Resistencia!».
-  - «El aprendiz de nigromante Muntzer» → «Aprendiz de nigromante Muntzer».
+- «El aprendiz de nigromante Muntzer» → «Aprendiz de nigromante Muntzer».
+- «El aprendiz de nigromante Moldova» → «Aprendiz de nigromante Moldova».
+- «El aprendiz de nigromante Cassandra» → «Aprendiz de nigromante Cassandra».
+- «El aprendiz de nigromante Reymos» → «Aprendiz de nigromante Reymos».
+- «La ayuda de un guerrero» → «La Ayuda de un Guerrero».
+- «Los oscuros sueños de Brantyn» → «Los Oscuros Sueños de Brantyn».
+- «Nace un héroe» → «Nace un Héroe».
+- «Identifican a los atacantes del desfile» → «Los atacantes del desfile».
+- «¿El Frente de Liberación es una amenaza?» → «¿El Frente, una amenaza?».
+- «¿Alianza entre la Resistencia y los bakram?» → «¿La Resistencia y Bakram?».
+- «¡Los galgastanos se unen a la Resistencia!» → «¡Galgastanos se unen a la Resistencia!».
+- «Una grieta entre los Caballeros Oscuros» → «Grieta entre los Caballeros Oscuros».
+- «Prepararse para entrar en combate» → «Prepararse para el combate».
 
 ### Textos narrativos
-- Se revisan algunas frases de la narración para mejorar su fluidez y adecuarlas al tono de la historia.
-
+- «La tragedia fue como una chispa que encendió la mecha entre los walister,» → «La tragedia fué la mecha que encendio la ira de los Walister,».
+- «A medida que Galgastán flaqueaba, más personas se unieron a la Resistencia walister,» → «Al flaquear los Galgastán, más se unieron a la Resistencia walister,».
+- «Tanto los combatientes de la Resistencia como los cazadores de recompensas» → «Los combatientes de la Resistencia y los cazarecompensas».
 ---
 
 *Las próximas versiones se añadirán al principio de este documento, conservando las notas anteriores como historial.*
