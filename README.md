@@ -23,7 +23,7 @@ Elegí **One Vision** porque conserva la base táctica de *Tactics Ogre*, pero c
 
 Por eso prefiero jugar con One Vision: me gusta que las armas y las clases tengan una identidad más definida, que haya más unidades capaces de aportar algo al equipo y que experimentar con distintas composiciones sea una opción válida. No se trata solo de ganar combates más difíciles, sino de tener más motivos para pensar cómo quiero construir mi ejército y cómo voy a utilizarlo.
 
-Para consultar los detalles del mod, sus clases, armas, armaduras, objetos, personajes, habilidades y demás contenido, visita la **[base de datos de One Vision]([https://ogre-db.github.io/one-vision/](https://bringerx13.github.io/one-vision-es/index.html))**. También puedes leer la **[descripción y los objetivos del mod en ModDB](https://www.moddb.com/mods/one-vision1)** y las **[notas de cambios de sus versiones](https://www.moddb.com/mods/one-vision1/downloads/one-vision1)**.
+Para consultar los detalles del mod, sus clases, armas, armaduras, objetos, personajes, habilidades y demás contenido, visita la **[base de datos de One Vision](https://bringerx13.github.io/one-vision-es/index.html)**. También puedes leer la **[descripción y los objetivos del mod en ModDB](https://www.moddb.com/mods/one-vision1)** y las **[notas de cambios de sus versiones](https://www.moddb.com/mods/one-vision1/downloads/one-vision1)**.
 
 ## Capturas del proyecto
 
