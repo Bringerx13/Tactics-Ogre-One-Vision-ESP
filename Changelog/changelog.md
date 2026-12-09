@@ -6,9 +6,7 @@
 ## v0.9.8
 
 ### Menús e interfaz
-- `   Actual/Máximo` → `Actual/Máximo`.
-- `Día ` → `Día`.
-- ` de ` → `de`.
+- «Armas Auxiliares» → «Armas Cortas».
 
 ### Recetas y guías
 - «Combate cuerpo a cuerpo I» → «Cuerpo a cuerpo I».
@@ -57,7 +55,6 @@
 - «Falsificación» → «Forja».
 
 ### Armas y habilidades
-- «Armas Auxiliares» → «Armas Cortas».
 - «Habilidad de arma que representa el dominio de los garrotes. La precision y el daño aumentan con el rango.» → «Habilidad de arma que representa el dominio de los bastones. La precision y el daño aumentan con el rango.»
 - «Habilidad que hace que el arma del usuario ATURDA a sus oponentes. Requiere 1 trozo de CERA DE RANA PERLADA.» → «Habilidad que hace que el arma del usuario ATURDA a sus oponentes. Requiere 1 trozo de CERA DE RANA PERLA.»
 
