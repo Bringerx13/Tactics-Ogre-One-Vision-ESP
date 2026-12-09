@@ -19,8 +19,37 @@
 ### Recetas
 - «Combate cuerpo a cuerpo I» → «Cuerpo a cuerpo I».
 - «Combate cuerpo a cuerpo II» → «Cuerpo a cuerpo II».
+- «Combate a distancia I» → «A distancia I».
+- «Combate a distancia II» → «A distancia II».
 - «Guía de Espadas a dos manos» → «Guía de Espadas 2M».
 - «Guía de Katanas a dos manos» → «Guía de Katanas 2M».
+- Se incorpora «Guía de armas de puño» para *Fist Enchiridion*.
+- Se incorpora «Guía de dagas» para *Dagger Enchiridion*.
+- Se incorpora «Guía de espadas» para *Sword Enchiridion*.
+- Se incorpora «Guía de hachas» para *Axe Enchiridion*.
+- Se incorpora «Guía de lanzas» para *Spear Enchiridion*.
+- Se incorpora «Guía de martillos» para *Hammer Enchiridion*.
+- Se incorpora «Guía de katanas» para *Katana Enchiridion*.
+- Se incorpora «Guía de herramientas mágicas» para *Magica Enchiridion*.
+- Se incorpora «Guía de látigos» para *Whip Enchiridion*.
+- Se incorpora «Guía de instrumentos» para *Instrument Enchiridion*.
+- Se incorpora «Guía de arcos» para *Bow Enchiridion*.
+- Se incorpora «Guía de ballestas» para *Crossbow Enchiridion*.
+- Se incorpora «Guía de fusiles» para *Fusil Enchiridion*.
+- Se incorpora «Guía de escudos» para *Shield Enchiridion*.
+- Se incorpora «Guía de cascos» para *Helm Enchiridion*.
+- Se incorpora «Guía de armaduras de torso» para *Body Armor Enchiridion*.
+- Se incorpora «Guía de guardabrazos» para *Armguard Enchiridion*.
+- Se incorpora «Guía de grebas» para *Legguard Enchiridion*.
+- Se incorpora «Guía de joyería» para *Jewelry Enchiridion*.
+- «Hachas, Lanzas y Martillos» → «Hachas, lanzas y martillos».
+- «Las Exóticas» → «Armas exóticas».
+- «Guía Mágica» → «Guía de herramientas mágicas».
+- «Caminos de lo Salvaje» → «Los caminos de lo salvaje».
+- «Instrumentos Musicales» → «Instrumentos musicales».
+- «Fabricación de armaduras» → «Armería».
+- «Fabricación de escudos» → «Escudería».
+- «Falsificación» → «Forja».
 
 ### Armas y artes de armas
 - «Lanzarrocas» → «Lanzar Roca».
