@@ -68,8 +68,9 @@
 - «Cazador» → «Cazacabezas».
 - «Cazadora» → «Cazacabezas».
 - «Permite que un personaje se convierta en CAZADOR DE CABEZAS.» → «Permite que un personaje se convierta en CAZACABEZAS».
-- «Cazador de Cabezas» → «Cazacabezas» en las denominaciones del personaje.
-- «Cazador de Cabezas Gannon» → «Cazacabezas Gannon».
+- «Cazador de Cabezas» → «Cazacabezas» en la denominación masculina del personaje.
+- «Cazador de Cabezas» → «Cazacabezas» en la denominación femenina del personaje.
+- «Cazador de Cabezas Gannon» → «Cazacabezas Gannon» en el nombre mostrado del personaje.
 
 ### Objetos y materiales
 - «Infusión de Polvo Estelar» → «Infusión Estelar».
@@ -84,6 +85,7 @@
 - **Capítulo 2, ruta Caótica — continuación de la conversación entre Vyce y Arycelle; Arycelle explica que aún no ha decidido a quién considera traidor:** «No elegiré ningún bando hasta que haya juzgado por mí mismo quiénes son los verdaderos traidores entre nosotros.» → «No elegiré ningún bando hasta que haya juzgado por mí misma quiénes son los verdaderos traidores entre nosotros.»
 
 ### Warren Report
+- «Cazador de Cabezas Gannon» → «Cazacabezas Gannon» en la entrada de Gannon.
 - `    Desconocido` → `Desconocido`.
 - `    Walister` → `Walister`.
 - `    Galgastan` → `Galgastan`.
