@@ -64,10 +64,10 @@
 ### Objetos y materiales
 - «Polvo de Escamas Feéricas» → «Polvo Escamas de Hadas».
 - «Glándula de Absorción mágica» → «Glándula Drenamagia».
-- «Black Lizard Powder» → «Polvo de Varano».
-- «Beaded Frogwax» → «Cera de Rana Perla».
-- «Inferior Ore» → «Mineral Inferior».
-- «Stardust Infusion» → «Infusión Estelar».
+- «Polvo de Lagarto Negro» → «Polvo de Varano».
+- «Cera de Rana Perlada» → «Cera de Rana Perla».
+- «Mineral de Baja Calidad» → «Mineral Inferior».
+- «Infusión de Polvo Estelar» → «Infusión Estelar».
 - Se ajustan otros nombres de objetos y materiales para mejorar su claridad y mantener una terminología coherente.
 
 ### Mensajes de combate
@@ -81,7 +81,7 @@
 - En una intervención dirigida a Catiua, «gustoso» pasa a «gustosa».
 - En el diálogo de Arycelle se corrigen las formas femeninas «muerta» y «por mí misma».
 - Se ajustan otras intervenciones con referencias femeninas, como «mi enemiga», «la primera cazarrecompensas», «agotada» y «Caballera».
-- Se revisan dos menciones a la recompensa de 30 000 goth en diálogos de la ruta Caótica.
+- Se unifica la escritura del importe de la recompensa a «30,000 goth» en dos diálogos de la ruta Caótica.
 - Se corrigen puntuación, mayúsculas y separación entre frases cuando es necesario para mejorar la lectura de los diálogos.
 
 ### Warren Report
