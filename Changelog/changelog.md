@@ -57,7 +57,7 @@
 - Se revisan avisos relacionados con el reclutamiento de personajes y otros mensajes del combate.
 
 ### Conversaciones y escenas
-- «Como te plazca» → «Como desee».
+- «Como te plazca» → «Como desee» en la conversación entre el duque Ronway y Lanselot, el Caballero Sagrado.
 - Se revisan diálogos de la historia principal y del contenido descargable para mejorar la naturalidad de las frases.
 - Se corrigen puntuación, mayúsculas y separación entre frases.
 - Se ajusta la colocación de los cambios de párrafo para que los diálogos se muestren correctamente.
