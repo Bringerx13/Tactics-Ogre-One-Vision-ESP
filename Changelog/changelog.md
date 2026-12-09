@@ -16,17 +16,11 @@
 - «INFORMACION DE MAESTRIA» se simplifica a «MAESTRIA».
 - Se ajusta el uso de «Portal» en los menús relacionados con el movimiento.
 
-### Recetas y guías
-- «Combate cuerpo a cuerpo I/II» → «Cuerpo a cuerpo I/II».
-- «Combate a distancia I/II» → «A distancia I/II».
+### Recetas
+- «Combate cuerpo a cuerpo I» → «Cuerpo a cuerpo I».
+- «Combate cuerpo a cuerpo II» → «Cuerpo a cuerpo II».
 - «Guía de Espadas a dos manos» → «Guía de Espadas 2M».
 - «Guía de Katanas a dos manos» → «Guía de Katanas 2M».
-- Se actualizan y uniforman los títulos de numerosas guías: Puños, Dagas, Espadas, Hachas, Lanzas, Martillos, Arcos, Ballestas, Fusiles, Látigos, Instrumentos, Escudos, Cascos, Torsos, Brazales, Grebas y Joyería.
-- Se ajustan otros títulos de disciplinas y manuales, como «Hachas, Lanzas y Martillos», «Las Exóticas», «Guía Mágica», «Caminos de lo Salvaje» e «Instrumentos Musicales».
-- Se acortan varios nombres para que encajen mejor en el espacio disponible.
-- «Fabricación de armaduras» → «Armería».
-- «Fabricación de escudos» → «Escudería».
-- «Falsificación» → «Forja».
 
 ### Armas y artes de armas
 - «Lanzarrocas» → «Lanzar Roca».
