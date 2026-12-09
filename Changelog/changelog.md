@@ -5,7 +5,7 @@
 
 ## v0.9.8
 
-### Menús e interfaz
+### Menús e interfaz - (Ya estaban incluidos en el parche v0.9.7 único. Se pone aquí para tener un registro inicial.)
 - «Lista de unidades» pasa a ser «Unidades».
 - «Cambiar nombre» se simplifica a «Nombre».
 - Se corrige «Cerrar» por «Despedir» en las opciones para retirar personajes del grupo.
@@ -36,7 +36,7 @@
 - Se revisan descripciones de hechizos, habilidades y efectos para precisar el daño, el área de efecto, los objetivos y los estados alterados.
 - Se corrigen términos y acentos como «PRECISIÓN», «ÁREA» y «VACÍO».
 
-### Clases y marcas de clase
+### Clases y marcas de clase . (Ya estaban incluidos en el parche v0.9.7 único. Se pone aquí para tener un registro inicial.)
 - «Espadachín Mágico» → «Hoja Mágica».
 - «Nacido del Dragón» → «Dracónida».
 - «Señor» → «Monarca».
