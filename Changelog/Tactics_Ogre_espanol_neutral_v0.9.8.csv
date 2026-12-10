@@ -1557,7 +1557,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1168,4,,,{span 02 7601 09 08}Mome
 battle/battle_data_release/battle_text.xlc,XLC,1169,4,,,{span 02 5401 06 08}Steal,25,{span 02 5401 06 08},Robar
 battle/battle_data_release/battle_text.xlc,XLC,1170,4,,,{span 02 a001 0d 08}Storm Brand,32,{span 02 a001 0d 08},Marca de Tormenta
 battle/battle_data_release/battle_text.xlc,XLC,1171,4,,,{span 02 a601 0d 08}Sneak Attack,32,{span 02 a601 0d 08},Ataque furtivo
-battle/battle_data_release/battle_text.xlc,XLC,1172,4,,,{span 02 5801 06 08}Check,25,{span 02 5801 06 08},Examinar
+battle/battle_data_release/battle_text.xlc,XLC,1172,4,,,{span 02 5801 06 08}Check,25,{span 02 5801 06 08},Frenar
 battle/battle_data_release/battle_text.xlc,XLC,1173,4,,,{span 02 9601 0c 08}Black Mucus,31,{span 02 9601 0c 08},Mucosidad negra
 battle/battle_data_release/battle_text.xlc,XLC,1174,4,,,{span 02 9601 0b 08}Dracul,30,{span 02 9601 0b 08},Dracul
 battle/battle_data_release/battle_text.xlc,XLC,1175,4,,,{span 02 bc01 0e 08}Empower Golem,33,{span 02 bc01 0e 08},Potenciar Golem
@@ -2273,7 +2273,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1892,4,,,{span 02 ce01 11 08}Whee
 battle/battle_data_release/battle_text.xlc,XLC,1893,4,,,{span 02 6001 08 08}Justice,27,{span 02 6001 08 08},Justicia
 battle/battle_data_release/battle_text.xlc,XLC,1894,4,,,{span 02 c601 0f 08}The Hanged Man,34,{span 02 c601 0f 08},El Colgado
 battle/battle_data_release/battle_text.xlc,XLC,1895,4,,,{span 02 5401 06 08}Death,25,{span 02 5401 06 08},Muerte
-battle/battle_data_release/battle_text.xlc,XLC,1896,4,,,{span 02 9801 0b 08}Temperance,30,{span 02 9801 0b 08},Temperance
+battle/battle_data_release/battle_text.xlc,XLC,1896,4,,,{span 02 9801 0b 08}Temperance,30,{span 02 9801 0b 08},Templanza
 battle/battle_data_release/battle_text.xlc,XLC,1897,4,,,{span 02 8201 0a 08}The Devil,29,{span 02 8201 0a 08},El Diablo
 battle/battle_data_release/battle_text.xlc,XLC,1898,4,,,{span 02 8a01 0a 08}The Tower,29,{span 02 8a01 0a 08},La Torre
 battle/battle_data_release/battle_text.xlc,XLC,1899,4,,,{span 02 7801 09 08}The Star,28,{span 02 7801 09 08},La Estrella
