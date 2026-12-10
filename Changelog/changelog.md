@@ -73,8 +73,10 @@
 - «Cazador de Cabezas» → «Cazacabezas» en la denominación femenina del personaje.
 - «Cazador de Cabezas Gannon» → «Cazacabezas Gannon» en el nombre mostrado del personaje.
 
-### Objetos y materiales
+### Equipamiento
 - «Brazales Bómadas» → «Brazales Nómadas».
+
+### Consumibles
 - «Infusión de Polvo Estelar» → «Infusión Estelar».
 - «Polvo de Lagarto Negro» → «Polvo de Varano».
 - «Cera de Rana Perlada» → «Cera de Rana Perla».
