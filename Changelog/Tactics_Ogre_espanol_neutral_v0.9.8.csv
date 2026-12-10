@@ -67,7 +67,7 @@ battle/battle_data_release/battle_notification_messages.xlc,XLC,10,0,,,{span 02 
 battle/battle_data_release/battle_notification_messages.xlc,XLC,11,0,,,{span 03 8041 0a 08 028130303031}Learned {FF 83 0101fff1f0}.,60,{FF 83 0101fff1f0} | {span 03 8041 0a 08 028130303031},Has aprendido {FF 83 0101fff1f0}.
 battle/battle_data_release/battle_notification_messages.xlc,XLC,12,0,,,{span 04 bc01 27 08}Incapacitated units cannot be revived!,58,{span 04 bc01 27 08},¡No se puede revivir a las unidades incapacitadas!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,13,0,,,{span 04 9a01 24 08}Incapacitated units can be revived!,55,{span 04 9a01 24 08},¡Se puede revivir a las unidades incapacitadas!
-battle/battle_data_release/battle_notification_messages.xlc,XLC,14,0,,,{span 03 8c41 0c 08 028d30303031}{FF 83 0101fff1f0} recruited!,62,{FF 83 0101fff1f0} | {span 03 8c41 0c 08 028d30303031},{FF 83 0101fff1f0}¡Se ha Unido!
+battle/battle_data_release/battle_notification_messages.xlc,XLC,14,0,,,{span 03 8c41 0c 08 028d30303031}{FF 83 0101fff1f0} recruited!,62,{FF 83 0101fff1f0} | {span 03 8c41 0c 08 028d30303031},{FF 83 0101fff1f0} ¡Se ha Unido!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,15,0,,,{span 02 e801 13 08}The weather turns!,38,{span 02 e801 13 08},¡El clima cambia!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,16,0,,,{span 02 c001 0f 08}Trap disarmed!,34,{span 02 c001 0f 08},¡Trampa desactivada!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,17,0,,,{span 02 c001 0f 08}Trap disarmed!,34,{span 02 c001 0f 08},¡Trampa desactivada!
@@ -900,7 +900,7 @@ battle/battle_data_release/battle_text.xlc,XLC,487,4,,,{span 02 ac01 0f 08}Allur
 battle/battle_data_release/battle_text.xlc,XLC,488,4,,,{span 02 ba01 0f 08}Leather Gloves,34,{span 02 ba01 0f 08},Guantes de Cuero
 battle/battle_data_release/battle_text.xlc,XLC,489,4,,,{span 02 dc01 12 08}Gauntlets,37,{span 02 dc01 12 08},Guanteletes
 battle/battle_data_release/battle_text.xlc,XLC,490,4,,,{span 02 c601 10 08}Rune Gloves,35,{span 02 c601 10 08},Guantes Rúnicos
-battle/battle_data_release/battle_text.xlc,XLC,491,4,,,{span 02 e801 13 08}Nomad Bracers,38,{span 02 e801 13 08},Brazales Bómadas
+battle/battle_data_release/battle_text.xlc,XLC,491,4,,,{span 02 e801 13 08}Nomad Bracers,38,{span 02 e801 13 08},Brazales Nómadas
 battle/battle_data_release/battle_text.xlc,XLC,492,4,,,{span 02 7c01 12 08}Baldur Gauntlets,37,{span 02 7c01 12 08},Guanteletes de Baldur
 battle/battle_data_release/battle_text.xlc,XLC,493,4,,,Ritual Gloves,18,,Guantes de Ritual
 battle/battle_data_release/battle_text.xlc,XLC,494,4,,,{span 02 ca01 11 08}Vagrant Sleeves,36,{span 02 ca01 11 08},Mangas de Vagabundo
@@ -1808,7 +1808,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1425,4,,,{span 02 8c01 0b 08}Dark
 battle/battle_data_release/battle_text.xlc,XLC,1426,4,,,{span 02 b601 0f 08}Draconic Magic,34,{span 02 b601 0f 08},Magia Dracónica
 battle/battle_data_release/battle_text.xlc,XLC,1427,4,,,{span 02 9601 0b 08}Necromancy,30,{span 02 9601 0b 08},Nigromancia
 battle/battle_data_release/battle_text.xlc,XLC,1428,4,,,{span 02 6c01 09 08}REMOVED,28,{span 02 6c01 09 08},REMOVIDO
-battle/battle_data_release/battle_text.xlc,XLC,1429,4,,,{span 02 9801 0b 08}Art of War,30,{span 02 9801 0b 08},Arte de Guerra
+battle/battle_data_release/battle_text.xlc,XLC,1429,4,,,{span 02 9801 0b 08}Art of War,30,{span 02 9801 0b 08},Arte Militar
 battle/battle_data_release/battle_text.xlc,XLC,1430,4,,,{span 02 5801 06 08}RMVD,25,{span 02 5801 06 08},RMVD
 battle/battle_data_release/battle_text.xlc,XLC,1431,4,,,{span 02 6001 08 08}nothing,27,{span 02 6001 08 08},nada
 battle/battle_data_release/battle_text.xlc,XLC,1432,4,,,{span 02 aa01 0e 08}Instill Air,33,{span 02 aa01 0e 08},Imbuir aire
@@ -4224,7 +4224,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1425,8,,,{span 04 e601 24 08}Adds
 battle/battle_data_release/battle_text.xlc,XLC,1426,8,,,{span 06 2401 28 08}Adds DRACONIC MAGIC to the ACT command.,59,{span 06 2401 28 08},Añade MAGIA DRACÓNICA al comando ACTUAR.
 battle/battle_data_release/battle_text.xlc,XLC,1427,8,,,{span 04 fa01 24 08}Adds NECROMANCY to the ACT command.,55,{span 04 fa01 24 08},Añade NIGROMANCIA al comando ACTUAR.
 battle/battle_data_release/battle_text.xlc,XLC,1428,8,,,{span 04 c601 22 08}Adds NINJUTSU to the ACT command.,53,{span 04 c601 22 08},Añade NINJUTSU al comando ACTUAR.
-battle/battle_data_release/battle_text.xlc,XLC,1429,8,,,{span 04 f001 24 08}Adds ART OF WAR to the ACT command.,55,{span 04 f001 24 08},Añade ARTE DE GUERRA al comando ACTUAR.
+battle/battle_data_release/battle_text.xlc,XLC,1429,8,,,{span 04 f001 24 08}Adds ART OF WAR to the ACT command.,55,{span 04 f001 24 08},Añade ARTE MILITAR al comando ACTUAR.
 battle/battle_data_release/battle_text.xlc,XLC,1430,8,,,{span 04 a601 1f 08}Adds SONGS to the ACT command.,50,{span 04 a601 1f 08},Añade CANCIONES al comando ACTUAR.
 battle/battle_data_release/battle_text.xlc,XLC,1432,8,,,{span 08 6002 05 08}Infuses weapon with AIR. Damage from AIR reduced by AUGMENT rank.,87,{span 08 6002 05 08},Imbuye el arma con AIRE. El daño de AIRE recibido se reduce según el rango de POTENCIAR.
 battle/battle_data_release/battle_text.xlc,XLC,1433,8,,,{span 08 a202 09 08}Infuses weapon with EARTH. Damage from EARTH reduced by AUGMENT rank.,91,{span 08 a202 09 08},Imbuye el arma con TIERRA. El daño de TIERRA recibido se reduce según el rango de POTENCIAR.
@@ -4408,7 +4408,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1638,8,,,"{span 08 b602 10 08}Inf
 battle/battle_data_release/battle_text.xlc,XLC,1639,8,,,{span 06 6201 30 08}Grants SPELLSTRIKE and SPELLCRAFT to the user.,67,{span 06 6201 30 08},Otorga GOLPE MÁGICO y ARTE MÁGICO al usuario.
 battle/battle_data_release/battle_text.xlc,XLC,1640,8,,,{span 0a 7602 2a 08}Redirects half of the damage taken by allies in the AREA to the user until next turn.,124,{span 0a 7602 2a 08},Redirige al usuario la mitad del daño que reciban los aliados en el ÁREA hasta el siguiente turno.
 battle/battle_data_release/battle_text.xlc,XLC,1641,8,,,{span 08 1602 03 08}Restores a small amount of HP and grants REFLECTION.,85,{span 08 1602 03 08},Restaura una pequeña cantidad de PS y otorga REFLEJO.
-battle/battle_data_release/battle_text.xlc,XLC,1642,8,,,"{span 0e 3603 0a 08}Grants NEGATE to the user, allowing them to completely avoid the next magical effect. Note that it includes ART OF WAR abilities.",155,{span 0e 3603 0a 08},"Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que también incluye las habilidades de ARTE DE GUERRA."
+battle/battle_data_release/battle_text.xlc,XLC,1642,8,,,"{span 0e 3603 0a 08}Grants NEGATE to the user, allowing them to completely avoid the next magical effect. Note that it includes ART OF WAR abilities.",155,{span 0e 3603 0a 08},"Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que también incluye las habilidades de ARTE MILITAR."
 battle/battle_data_release/battle_text.xlc,XLC,1643,8,,,{span 08 9e02 12 08}Causes ranged attacks with fusils to ignore obstacles and hit with 100% accuracy,100,{span 08 9e02 12 08},Hace que los ataques a distancia con fusiles ignoren los obstaculos y acierten con un 100 % de precision.
 battle/battle_data_release/battle_text.xlc,XLC,1644,8,,,{span 06 3001 2e 08}Consumes the enemy's MP to restore own HP/MP.,65,{span 06 3001 2e 08},Consume los PM del enemigo para restaurar sus propios PS/PM.
 battle/battle_data_release/battle_text.xlc,XLC,1645,8,,,{span 08 7c02 12 08}Increases the ATTACK damage dealt to GOLEM units by allies in the AREA.,100,{span 08 7c02 12 08},Aumenta el daño de ATAQUE que los aliados en el ÁREA infligen a las unidades GOLEM.
