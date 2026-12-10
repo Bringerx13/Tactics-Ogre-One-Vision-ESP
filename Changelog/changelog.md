@@ -6,6 +6,7 @@
 ## v0.9.8
 
 ### Menús e interfaz
+- Se añadió un espacio después del marcador de formato en el aviso de reclutamiento: «¡Se ha Unido!» → « ¡Se ha Unido!».
 - «Armas Auxiliares» → «Armas Cortas».
 
 ### Recetas y guías
@@ -59,6 +60,9 @@
 - «Habilidad que hace que el arma del usuario ATURDA a sus oponentes. Requiere 1 trozo de CERA DE RANA PERLADA.» → «Habilidad que hace que el arma del usuario ATURDA a sus oponentes. Requiere 1 trozo de CERA DE RANA PERLA.»
 
 ### Habilidades, hechizos y efectos
+- «Arte de Guerra» → «Arte Militar» en el nombre del conjunto de comandos.
+- «Añade ARTE DE GUERRA al comando ACTUAR.» → «Añade ARTE MILITAR al comando ACTUAR.»
+- «Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que también incluye las habilidades de ARTE DE GUERRA.» → «Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que también incluye las habilidades de ARTE MILITAR.»
 - «Elimina PESADO y INMÓVIL, y aumenta el alcance de movimiento del usuario.» → «Elimina PESADO e INMÓVIL y aumenta el alcance de movimiento del usuario.»
 
 ### Clases y marcas de clase
@@ -70,6 +74,7 @@
 - «Cazador de Cabezas Gannon» → «Cazacabezas Gannon» en el nombre mostrado del personaje.
 
 ### Objetos y materiales
+- «Brazales Bómadas» → «Brazales Nómadas».
 - «Infusión de Polvo Estelar» → «Infusión Estelar».
 - «Polvo de Lagarto Negro» → «Polvo de Varano».
 - «Cera de Rana Perlada» → «Cera de Rana Perla».
