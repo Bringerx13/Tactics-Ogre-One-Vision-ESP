@@ -57,7 +57,7 @@
 - «Falsificación» → «Forja».
 
 ### Armas
-- «Habilidad de arma que representa el dominio de los garrotes. La precision y el daño aumentan con el rango.» → «Habilidad de arma que representa el dominio de los bastones. La precision y el daño aumentan con el rango.».
+- «Habilidad de arma que representa el dominio de los garrotes. La precision y el daño aumentan con el rango.» → «Habilidad de arma que representa el dominio de los bastones. La precision y el daño aumentan con el rango.»
 
 ### Habilidades, hechizos y efectos
 - «Examinar» → «Frenar» en el nombre de la habilidad que inmoviliza a los enemigos de un área.
@@ -67,7 +67,7 @@
 - «Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que también incluye las habilidades de ARTE DE GUERRA.» → «Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que también incluye las habilidades de ARTE MILITAR.»
 - «Elimina PESADO y INMÓVIL, y aumenta el alcance de movimiento del usuario.» → «Elimina PESADO e INMÓVIL y aumenta el alcance de movimiento del usuario.»
 - «Contiene el arcano DETERMINACIÓN, un hechizo INDIRECTO que otorga REGENERACIÓN y RESILIENTE a UN SOLO OBJETIVO.» → «Contiene el arcano RESOLUCIÓN, un hechizo INDIRECTO que otorga REGENERACIÓN y RESILIENTE a UN SOLO OBJETIVO.»
-- «Contiene el arcano ALARIDO MORTAL, un hechizo de ILUSIÓN que provoca MIEDO en un ÁREA mediante visiones de una muerte inminente.» → «Contiene el arcano ECO MORTAL, un hechizo de ILUSIÓN que provoca MIEDO en un ÁREA mediante visiones de una muerte inminente.».
+- «Contiene el arcano ALARIDO MORTAL, un hechizo de ILUSIÓN que provoca MIEDO en un ÁREA mediante visiones de una muerte inminente.» → «Contiene el arcano ECO MORTAL, un hechizo de ILUSIÓN que provoca MIEDO en un ÁREA mediante visiones de una muerte inminente.»
 
 ### Clases y marcas de clase
 - «Cazador» → «Cazacabezas».
