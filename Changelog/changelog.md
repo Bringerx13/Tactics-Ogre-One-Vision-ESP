@@ -62,7 +62,7 @@
 - **Rollo de ninjutsu — Señuelo:** «Pergamino de Transposición» → «Rollo de Transposición». Enseña una técnica que permite anular por completo un efecto físico.
 - **Rollo de habilidades — Brida:** «Pergamino de Garrote» → «Rollo de Garrote». Enseña una habilidad que hace que el arma del usuario aplique SILENCIO a sus oponentes.
 - **Rollo de habilidades — Entumecer:** «Pergamino de Parálisis» → «Rollo de Parálisis». Enseña una habilidad que hace que el arma del usuario aplique ATURDIMIENTO.
-- **Tratado:** «Tratado de Determinación» → «Tratado de Resolución».
+- **Tratado:** «Tratado de Determinación» → «Tratado de Resolución». Este manual enseña la DANZA DE LA COSECHA, una danza de guerra que restaura los PS de los aliados en el área.
 
 ### Clases y reclutamiento
 - **Clase Cazacabezas, denominación masculina:** «Cazador» → «Cazacabezas».
@@ -132,7 +132,7 @@ Los siguientes cambios afectan a los títulos y encabezados de las secciones de 
 - «Falsificación» → «Forja».
 
 ### Conversaciones y escenas
-- **Capítulo 1 — audiencia en el castillo de Almorica, conversación entre el duque Ronway y Lanselot, el Caballero Sagrado:** «Como te plazca.» → «Como desee.». Se ajustó el tratamiento para que la respuesta mantenga el registro formal dirigido al duque.
+- **Capítulo 1 — audiencia en el castillo de Almorica, conversación entre el duque Ronway y Lancelot, el Caballero Sagrado:** «Como te plazca.» → «Como desee.». Se ajustó el tratamiento para que la respuesta mantenga el registro formal dirigido al duque.
 - **Capítulo 2, ruta Caótica — discusión sobre la masacre de Balmamusa, Vyce hablando con Catiua:** «¡Te habrías unido gustoso a la masacre!» → «¡Te habrías unido gustosa a la masacre!». Se corrigió la concordancia de género al dirigirse a Catiua.
 - **Capítulo 2, ruta Caótica — reencuentro de Vyce y Arycelle; Vyce creía que Arycelle había muerto:** «Y yo te creía muerto, Arycelle.» → «Y yo te creía muerta, Arycelle.». Se corrigió la concordancia con Arycelle.
 - **Capítulo 2, ruta Caótica — Arycelle explica que no ha elegido bando y juzgará quiénes son los traidores:** «No elegiré ningún bando hasta que haya juzgado por mí mismo quiénes son los verdaderos traidores entre nosotros.» → «No elegiré ningún bando hasta que haya juzgado por mí misma quiénes son los verdaderos traidores entre nosotros.». Se corrigió la concordancia en la intervención de Arycelle.
