@@ -34,7 +34,7 @@
 - **Bebida:** «Hidromiel del Rey Dinasta» → «Hidromiel Dinasta».
 - **Pócima:** «Pócima de Polvo de Cráneo» → «Pócima de Cráneo».
 - **Objeto mágico:** «Glándula Drenamagia» → «Glándula Drenadora».
-- **Carta/arcano del tarot:** «Temperance» → «Templanza». Se tradujo el nombre que permanecía en inglés.
+- **Carta/arcano del tarot:** «Nombre sin traducir» → «Templanza». Se tradujo el nombre de la carta, que hasta entonces permanecía en inglés.
 
 ### Materiales y componentes
 - **Material de fabricación:** «Fragmento de Ámbar» → «Fragmento Ámbar».
@@ -65,8 +65,8 @@
 - **Tratado:** «Tratado de Determinación» → «Tratado de Resolución».
 
 ### Clases y reclutamiento
-- **Clase Headhunter, denominación masculina:** «Cazador» → «Cazacabezas».
-- **Clase Headhunter, denominación femenina:** «Cazadora» → «Cazacabezas».
+- **Clase Cazacabezas, denominación masculina:** «Cazador» → «Cazacabezas».
+- **Clase Cazacabezas, denominación femenina:** «Cazadora» → «Cazacabezas».
 - **Requisito para cambiar a la clase:** «Permite que un personaje se convierta en CAZADOR DE CABEZAS.» → «Permite que un personaje se convierta en CAZACABEZAS». Se actualizó el nombre de la clase en la descripción de su marca o requisito de cambio.
 - **Nombre de personaje, variante masculina:** «Cazador de Cabezas» → «Cazacabezas».
 - **Nombre de personaje, variante femenina:** «Cazador de Cabezas» → «Cazacabezas».
