@@ -8,6 +8,7 @@
 ### Menús e interfaz
 - Se añadió un espacio después del marcador de formato en el aviso de reclutamiento: «¡Se ha Unido!» → « ¡Se ha Unido!».
 - «Armas Auxiliares» → «Armas Cortas».
+- «Cambiar estadísticas» → «Estadísticas».
 
 ### Recetas y guías
 - «Combate cuerpo a cuerpo I» → «Cuerpo a cuerpo I».
@@ -55,15 +56,18 @@
 - «Códice de la vida» → «Códice de la Vida».
 - «Falsificación» → «Forja».
 
-### Armas y habilidades
-- «Habilidad de arma que representa el dominio de los garrotes. La precision y el daño aumentan con el rango.» → «Habilidad de arma que representa el dominio de los bastones. La precision y el daño aumentan con el rango.»
-- «Habilidad que hace que el arma del usuario ATURDA a sus oponentes. Requiere 1 trozo de CERA DE RANA PERLADA.» → «Habilidad que hace que el arma del usuario ATURDA a sus oponentes. Requiere 1 trozo de CERA DE RANA PERLA.»
+### Armas
+- «Habilidad de arma que representa el dominio de los garrotes. La precision y el daño aumentan con el rango.» → «Habilidad de arma que representa el dominio de los bastones. La precision y el daño aumentan con el rango.».
 
 ### Habilidades, hechizos y efectos
-- «Arte de Guerra» → «Arte Militar» en el nombre del conjunto de comandos.
+- «Examinar» → «Frenar» en el nombre de la habilidad que inmoviliza a los enemigos de un área.
+- «Determinación» → «Resolución» en el nombre del hechizo.
+- «Habilidad que hace que el arma del usuario ATURDA a sus oponentes. Requiere 1 trozo de CERA DE RANA PERLADA.» → «Habilidad que hace que el arma del usuario ATURDA a sus oponentes. Requiere 1 trozo de CERA DE RANA PERLA.»
 - «Añade ARTE DE GUERRA al comando ACTUAR.» → «Añade ARTE MILITAR al comando ACTUAR.»
 - «Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que también incluye las habilidades de ARTE DE GUERRA.» → «Otorga NEGACION al usuario, lo que le permite evitar por completo el siguiente efecto magico. Ten en cuenta que también incluye las habilidades de ARTE MILITAR.»
 - «Elimina PESADO y INMÓVIL, y aumenta el alcance de movimiento del usuario.» → «Elimina PESADO e INMÓVIL y aumenta el alcance de movimiento del usuario.»
+- «Contiene el arcano DETERMINACIÓN, un hechizo INDIRECTO que otorga REGENERACIÓN y RESILIENTE a UN SOLO OBJETIVO.» → «Contiene el arcano RESOLUCIÓN, un hechizo INDIRECTO que otorga REGENERACIÓN y RESILIENTE a UN SOLO OBJETIVO.»
+- «Contiene el arcano ALARIDO MORTAL, un hechizo de ILUSIÓN que provoca MIEDO en un ÁREA mediante visiones de una muerte inminente.» → «Contiene el arcano ECO MORTAL, un hechizo de ILUSIÓN que provoca MIEDO en un ÁREA mediante visiones de una muerte inminente.».
 
 ### Clases y marcas de clase
 - «Cazador» → «Cazacabezas».
@@ -80,7 +84,36 @@
 - «Infusión de Polvo Estelar» → «Infusión Estelar».
 - «Polvo de Lagarto Negro» → «Polvo de Varano».
 - «Cera de Rana Perlada» → «Cera de Rana Perla».
+- «Pócima de Polvo de Cráneo» → «Pócima de Cráneo».
+- «Cataplasma de Jaarn» → «Remedio de Jaarn».
+- «Polvo Escamas de Hadas» → «Polvo de Hadas».
+- «Hamburguesa de Carne» → «Filete Ruso».
+- «Hidromiel del Rey Dinasta» → «Hidromiel Dinasta».
+- «Pergamino del dragón» → «Rollo del dragón».
+- «Pergamino de Dominación» → «Rollo de Dominio».
+- «Arcano Determinación» → «Arcano Resolución».
+- «Arcano Alarido Mortal» → «Arcano Eco Mortal».
+- «Pergamino Luz Arácnida» → «Rollo Luz Arácnida».
+- «Pergamino Espíritu Arácnido» → «Rollo Espíritu Arácnido».
+- «Pergamino Señor Arácnido» → «Rollo Señor Arácnido».
+- «Pergamino Luz Segadora» → «Rollo Luz Segadora».
+- «Pergamino Espíritu Segador» → «Rollo Espíritu Segador».
+- «Pergamino Señor Segador» → «Rollo Señor Segador».
+- «Pergamino Descarga» → «Rollo Descarga».
+- «Pergamino de Sombra» → «Rollo de Sombra».
+- «Pergamino del Mono» → «Rollo del Mono».
+- «Pergamino del Caminante» → «Rollo del Caminante».
+- «Pergamino de Transposición» → «Rollo de Transposición».
+- «Pergamino de Garrote» → «Rollo de Garrote».
+- «Pergamino de Parálisis» → «Rollo de Parálisis».
+- «Tratado de Determinación» → «Tratado de Resolución».
+- Se tradujo el nombre de la carta de tarot como «Templanza».
+
+### Miscelánea
+- «Fragmento de Ámbar» → «Fragmento Ámbar».
+- «Glándula Drenamagia» → «Glándula Drenadora».
 - «Mineral de Baja Calidad» → «Mineral Inferior».
+- «Extracto de belladona» → «Savia de belladona».
 
 ### Conversaciones y escenas
 - **Capítulo 1 — audiencia en el castillo de Almorica, conversación entre el duque Ronway y Lanselot, el Caballero Sagrado:** «Como te plazca.» → «Como desee.»
