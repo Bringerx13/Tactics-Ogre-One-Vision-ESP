@@ -19325,7 +19325,7 @@ Cancelando..."
 menu/menu_data/10.xlc,XLC,1,0,,,{span 02 9e41 0b 08}{icon 4} Unit List,38,{icon 4} | {span 02 9e41 0b 08},{icon 4} Unidades
 menu/menu_data/10.xlc,XLC,2,0,,,{span 02 ae41 0c 08}{icon 4} Class List,39,{icon 4} | {span 02 ae41 0c 08},{icon 4} Lista de clases
 menu/menu_data/10.xlc,XLC,3,0,,,{span 02 9241 06 08}{icon 12} Done,34,{icon 12} | {span 02 9241 06 08},{icon 12} Listo
-menu/menu_data/10.xlc,XLC,4,0,,,{span 02 f041 0e 08}{icon 1}+{icon 19} Cycle Stats,50,{icon 19} | {icon 1} | {span 02 f041 0e 08},{icon 1}+{icon 19} Cambiar estadísticas
+menu/menu_data/10.xlc,XLC,4,0,,,{span 02 f041 0e 08}{icon 1}+{icon 19} Cycle Stats,50,{icon 19} | {icon 1} | {span 02 f041 0e 08},{icon 1}+{icon 19} Estadísticas
 menu/menu_data/10.xlc,XLC,5,0,,,{span 02 2441 01 08}{icon 8},28,{icon 8} | {span 02 2441 01 08},{icon 8}
 menu/menu_data/10.xlc,XLC,6,0,,,{span 02 2441 01 08}{icon 7},28,{icon 7} | {span 02 2441 01 08},{icon 7}
 menu/menu_data/10.xlc,XLC,7,0,,,{span 02 2441 01 08}{icon 5},28,{icon 5} | {span 02 2441 01 08},{icon 5}
@@ -21325,8 +21325,8 @@ menu/menu_data/8.xlc,XLC,91,0,,,{span 02 aa01 0c 08}INGREDIENTS,31,{span 02 aa01
 menu/menu_data/8.xlc,XLC,92,0,,,{span 02 e801 13 08}   Current/Maximum,38,{span 02 e801 13 08},Actual/Máximo
 menu/menu_data/8.xlc,XLC,93,0,,,{span 02 4601 05 08}ITEM,24,{span 02 4601 05 08},OBJETO
 menu/menu_data/8.xlc,XLC,94,0,,,{span 02 7601 07 08}AMOUNT,26,{span 02 7601 07 08},CANTIDAD
-menu/menu_data/8.xlc,XLC,95,0,,,{span 02 4c01 05 08}Day,24,{span 02 4c01 05 08},Día
-menu/menu_data/8.xlc,XLC,96,0,,,{span 02 4001 05 08} of,24,{span 02 4001 05 08},de
+menu/menu_data/8.xlc,XLC,95,0,,,{span 02 4c01 05 08}Day,24,{span 02 4c01 05 08},Día 
+menu/menu_data/8.xlc,XLC,96,0,,,{span 02 4001 05 08} of,24,{span 02 4001 05 08}, de 
 menu/menu_data/8.xlc,XLC,97,0,,,{span 02 7a01 09 08}Godscale,28,{span 02 7a01 09 08},Deidraco
 menu/menu_data/8.xlc,XLC,98,0,,,{span 02 8601 0b 08}Earthscale,30,{span 02 8601 0b 08},Terradraco
 menu/menu_data/8.xlc,XLC,99,0,,,{span 02 8c01 0b 08}Waterscale,30,{span 02 8c01 0b 08},Hidrodraco
