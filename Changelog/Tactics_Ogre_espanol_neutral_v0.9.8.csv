@@ -1195,7 +1195,7 @@ battle/battle_data_release/battle_text.xlc,XLC,782,4,,,{span 02 6e01 09 08}Exorc
 battle/battle_data_release/battle_text.xlc,XLC,783,4,,,{span 02 8e01 0c 08}Exorcism II,31,{span 02 8e01 0c 08},Exorcismo II
 battle/battle_data_release/battle_text.xlc,XLC,784,4,,,{span 02 9001 0e 08}Halo,33,{span 02 9001 0e 08},Halo
 battle/battle_data_release/battle_text.xlc,XLC,785,4,,,{span 02 8401 0b 08}Halo II,30,{span 02 8401 0b 08},Halo II
-battle/battle_data_release/battle_text.xlc,XLC,786,4,,,{span 02 9201 0d 08}Resolve,32,{span 02 9201 0d 08},Determinación
+battle/battle_data_release/battle_text.xlc,XLC,786,4,,,{span 02 9201 0d 08}Resolve,32,{span 02 9201 0d 08},Resolución
 battle/battle_data_release/battle_text.xlc,XLC,787,4,,,{span 02 dc01 12 08}Haste,37,{span 02 dc01 12 08},Prisa
 battle/battle_data_release/battle_text.xlc,XLC,788,4,,,{span 02 5e01 07 08}Dispel,26,{span 02 5e01 07 08},Disipar
 battle/battle_data_release/battle_text.xlc,XLC,789,4,,,{span 02 6801 07 08}Mute,26,{span 02 6801 07 08},Silencio
@@ -2182,13 +2182,13 @@ battle/battle_data_release/battle_text.xlc,XLC,1799,4,,,{span 02 b401 0e 08}Holy
 battle/battle_data_release/battle_text.xlc,XLC,1800,4,,,{span 02 b401 0e 08}Jade Carving,33,{span 02 b401 0e 08},Talla de jade
 battle/battle_data_release/battle_text.xlc,XLC,1801,4,,,{span 02 b401 0e 08}Focus Crystal,33,{span 02 b401 0e 08},Cristal de enfoque
 battle/battle_data_release/battle_text.xlc,XLC,1802,4,,,{span 02 9401 0c 08}Aphrodisiac,31,{span 02 9401 0c 08},Afrodisíaco
-battle/battle_data_release/battle_text.xlc,XLC,1803,4,,,{span 02 b801 0f 08}Dragon Scroll,34,{span 02 b801 0f 08},Pergamino del dragón
+battle/battle_data_release/battle_text.xlc,XLC,1803,4,,,{span 02 b801 0f 08}Dragon Scroll,34,{span 02 b801 0f 08},Rollo del dragón
 battle/battle_data_release/battle_text.xlc,XLC,1804,4,,,{span 02 b801 0f 08}Arbiter Arcana,34,{span 02 b801 0f 08},Arcano del Árbitro
 battle/battle_data_release/battle_text.xlc,XLC,1805,4,,,{span 02 b001 0e 08}Death March,33,{span 02 b001 0e 08},Marcha de la Muerte
 battle/battle_data_release/battle_text.xlc,XLC,1806,4,,,{span 02 de01 13 08}Emmeth Arcana,38,{span 02 de01 13 08},Arcano Emmeth
 battle/battle_data_release/battle_text.xlc,XLC,1807,4,,,{span 02 fe01 16 08}Stratovarius,41,{span 02 fe01 16 08},Stratovarius
 battle/battle_data_release/battle_text.xlc,XLC,1808,4,,,{span 02 ce01 12 08}Miasma Arcana,37,{span 02 ce01 12 08},Arcano del Miasma
-battle/battle_data_release/battle_text.xlc,XLC,1809,4,,,{span 02 f201 15 08}Domination Scroll,40,{span 02 f201 15 08},Pergamino de Dominación
+battle/battle_data_release/battle_text.xlc,XLC,1809,4,,,{span 02 f201 15 08}Domination Scroll,40,{span 02 f201 15 08},Rollo de Dominio
 battle/battle_data_release/battle_text.xlc,XLC,1810,4,,,{span 02 e401 14 08}Stardust Infusion,39,{span 02 e401 14 08},Infusión Estelar
 battle/battle_data_release/battle_text.xlc,XLC,1811,4,,,{span 02 b201 0f 08}Ammonia Salts,34,{span 02 b201 0f 08},Sales de Amoníaco
 battle/battle_data_release/battle_text.xlc,XLC,1812,4,,,{span 02 aa01 0e 08}Zolia Draught,33,{span 02 aa01 0e 08},Brebaje de Zolia
@@ -2199,7 +2199,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1816,4,,,{span 02 b001 0d 08}Geru
 battle/battle_data_release/battle_text.xlc,XLC,1817,4,,,{span 02 9601 0c 08}Feyrn Bolus,31,{span 02 9601 0c 08},Píldora de Feyrn
 battle/battle_data_release/battle_text.xlc,XLC,1818,4,,,{span 02 ae01 0e 08}Maca Antidote,33,{span 02 ae01 0e 08},Antídoto de Maca
 battle/battle_data_release/battle_text.xlc,XLC,1819,4,,,{span 02 d201 11 08}Ambrosia,36,{span 02 d201 11 08},Ambrosía
-battle/battle_data_release/battle_text.xlc,XLC,1820,4,,,{span 02 be01 11 08}Jaarn's Poultice,36,{span 02 be01 11 08},Cataplasma de Jaarn
+battle/battle_data_release/battle_text.xlc,XLC,1820,4,,,{span 02 be01 11 08}Jaarn's Poultice,36,{span 02 be01 11 08},Remedio de Jaarn
 battle/battle_data_release/battle_text.xlc,XLC,1821,4,,,{span 02 ce01 12 08}Ishtar's Ambrosia,37,{span 02 ce01 12 08},Ambrosía de Ishtar
 battle/battle_data_release/battle_text.xlc,XLC,1822,4,,,{span 02 ca01 10 08}Ashmedai's Grog,35,{span 02 ca01 10 08},Grog de Ashmedai
 battle/battle_data_release/battle_text.xlc,XLC,1823,4,,,{span 02 b001 0f 08}Lifeline Gem,34,{span 02 b001 0f 08},Gema de Vida
@@ -2207,7 +2207,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1824,4,,,{span 02 be01 10 08}Salv
 battle/battle_data_release/battle_text.xlc,XLC,1825,4,,,{span 02 a001 0d 08}Areion Plume,32,{span 02 a001 0d 08},Pluma de Areion
 battle/battle_data_release/battle_text.xlc,XLC,1826,4,,,{span 02 a801 0e 08}Basin of Time,33,{span 02 a801 0e 08},Cuenco del Tiempo
 battle/battle_data_release/battle_text.xlc,XLC,1827,4,,,{span 04 1801 19 08}Spiritstone of the Stars,44,{span 04 1801 19 08},Espiripiedra Astral
-battle/battle_data_release/battle_text.xlc,XLC,1828,4,,,{span 02 e801 13 08}Faeriescale Powder,38,{span 02 e801 13 08},Polvo Escamas de Hadas
+battle/battle_data_release/battle_text.xlc,XLC,1828,4,,,{span 02 e801 13 08}Faeriescale Powder,38,{span 02 e801 13 08},Polvo de Hadas
 battle/battle_data_release/battle_text.xlc,XLC,1829,4,,,{span 02 dc01 13 08}Crystallized Flame,38,{span 02 dc01 13 08},Llama Cristalizada
 battle/battle_data_release/battle_text.xlc,XLC,1830,4,,,{span 02 b601 10 08}Mercurial Phial,35,{span 02 b601 10 08},Ampolla de Mercurio
 battle/battle_data_release/battle_text.xlc,XLC,1831,4,,,{span 02 ec01 14 08}Jewel of the Avatar,39,{span 02 ec01 14 08},Joya del Avatar
@@ -2217,22 +2217,22 @@ battle/battle_data_release/battle_text.xlc,XLC,1834,4,,,{span 02 ee01 14 08}Blac
 battle/battle_data_release/battle_text.xlc,XLC,1836,4,,,{span 02 aa01 0d 08}Dragon Steak,32,{span 02 aa01 0d 08},Filete de Dragón
 battle/battle_data_release/battle_text.xlc,XLC,1837,4,,,{span 02 be01 0f 08}Braised Skewer,34,{span 02 be01 0f 08},Brocheta Braseada
 battle/battle_data_release/battle_text.xlc,XLC,1838,4,,,{span 02 cc01 10 08}Steamed Mollusk,35,{span 02 cc01 10 08},Molusco al Vapor
-battle/battle_data_release/battle_text.xlc,XLC,1839,4,,,{span 02 a401 0d 08}Minced Patty,32,{span 02 a401 0d 08},Hamburguesa de Carne
+battle/battle_data_release/battle_text.xlc,XLC,1839,4,,,{span 02 a401 0d 08}Minced Patty,32,{span 02 a401 0d 08},Filete Ruso
 battle/battle_data_release/battle_text.xlc,XLC,1840,4,,,{span 02 8a01 09 08}Swain,28,{span 02 8a01 09 08},Swain
-battle/battle_data_release/battle_text.xlc,XLC,1841,4,,,{span 02 ae01 0e 08}Amber Shard,33,{span 02 ae01 0e 08},Fragmento de Ámbar
+battle/battle_data_release/battle_text.xlc,XLC,1841,4,,,{span 02 ae01 0e 08}Amber Shard,33,{span 02 ae01 0e 08},Fragmento Ámbar
 battle/battle_data_release/battle_text.xlc,XLC,1842,4,,,{span 02 b801 0f 08}Signet Ring,34,{span 02 b801 0f 08},Anillo con Sello
 battle/battle_data_release/battle_text.xlc,XLC,1843,4,,,{span 02 9601 0c 08}Saltflake,31,{span 02 9601 0c 08},Escama de Sal
 battle/battle_data_release/battle_text.xlc,XLC,1844,4,,,{span 02 d601 13 08}Saint's Fingerbone,38,{span 02 d601 13 08},Falange de Santo
 battle/battle_data_release/battle_text.xlc,XLC,1845,4,,,{span 04 0401 17 08}Brand of the Sacrifice,42,{span 04 0401 17 08},Marca del Sacrificio
-battle/battle_data_release/battle_text.xlc,XLC,1846,4,,,{span 02 ea01 13 08}Dynast-King's Mead,38,{span 02 ea01 13 08},Hidromiel del Rey Dinasta
+battle/battle_data_release/battle_text.xlc,XLC,1846,4,,,{span 02 ea01 13 08}Dynast-King's Mead,38,{span 02 ea01 13 08},Hidromiel Dinasta
 battle/battle_data_release/battle_text.xlc,XLC,1847,4,,,{span 02 8e01 0b 08}Echo Stone,30,{span 02 8e01 0b 08},Piedra de Eco
 battle/battle_data_release/battle_text.xlc,XLC,1848,4,,,{span 02 ac01 0e 08}Blackwing Leg,33,{span 02 ac01 0e 08},Pata de Ala Negra
 battle/battle_data_release/battle_text.xlc,XLC,1849,4,,,{span 02 aa01 0d 08}Rood Upright,32,{span 02 aa01 0d 08},Cruz Erguida
-battle/battle_data_release/battle_text.xlc,XLC,1850,4,,,{span 02 a401 0d 08}Haunt's Tome,32,{span 02 a401 0d 08},Tomo del Espectro
-battle/battle_data_release/battle_text.xlc,XLC,1851,4,,,{span 02 be01 0f 08}Darkscale Tome,34,{span 02 be01 0f 08},Tomo de Tenebrodraco
+battle/battle_data_release/battle_text.xlc,XLC,1850,4,,,{span 02 a401 0d 08}Haunt's Tome,32,{span 02 a401 0d 08},Tomo Espectro
+battle/battle_data_release/battle_text.xlc,XLC,1851,4,,,{span 02 be01 0f 08}Darkscale Tome,34,{span 02 be01 0f 08},Tomo Tenebrodraco
 battle/battle_data_release/battle_text.xlc,XLC,1852,4,,,{span 02 fc01 15 08}REMOVED,40,{span 02 fc01 15 08},REMOVIDO
-battle/battle_data_release/battle_text.xlc,XLC,1853,4,,,{span 02 d801 12 08}Skulldust Nostrum,37,{span 02 d801 12 08},Pócima de Polvo de Cráneo
-battle/battle_data_release/battle_text.xlc,XLC,1854,4,,,{span 02 c601 10 08}Magedrain Gland,35,{span 02 c601 10 08},Glándula Drenamagia
+battle/battle_data_release/battle_text.xlc,XLC,1853,4,,,{span 02 d801 12 08}Skulldust Nostrum,37,{span 02 d801 12 08},Pócima de Cráneo
+battle/battle_data_release/battle_text.xlc,XLC,1854,4,,,{span 02 c601 10 08}Magedrain Gland,35,{span 02 c601 10 08},Glándula Drenadora
 battle/battle_data_release/battle_text.xlc,XLC,1855,4,,,{span 02 8401 0b 08}Shiftstone,30,{span 02 8401 0b 08},Piedra de Traslado
 battle/battle_data_release/battle_text.xlc,XLC,1856,4,,,{span 02 e601 13 08}Horn of the Savage,38,{span 02 e601 13 08},Cuerno del Salvaje
 battle/battle_data_release/battle_text.xlc,XLC,1857,4,,,{span 02 8c01 0b 08}Coral Harp,30,{span 02 8c01 0b 08},Arpa de Coral
@@ -2432,7 +2432,7 @@ battle/battle_data_release/battle_text.xlc,XLC,2053,4,,,{span 02 e401 13 08}Exor
 battle/battle_data_release/battle_text.xlc,XLC,2054,4,,,{span 04 0201 16 08}Exorcism II Arcana,41,{span 04 0201 16 08},Arcano Exorcismo II
 battle/battle_data_release/battle_text.xlc,XLC,2055,4,,,{span 02 ec01 15 08}Halo Arcana,40,{span 02 ec01 15 08},Arcano Halo
 battle/battle_data_release/battle_text.xlc,XLC,2056,4,,,{span 02 f001 15 08}Halo II Arcana,40,{span 02 f001 15 08},Arcano Halo II
-battle/battle_data_release/battle_text.xlc,XLC,2057,4,,,{span 02 d401 12 08}Resolve Arcana,37,{span 02 d401 12 08},Arcano Determinación
+battle/battle_data_release/battle_text.xlc,XLC,2057,4,,,{span 02 d401 12 08}Resolve Arcana,37,{span 02 d401 12 08},Arcano Resolución
 battle/battle_data_release/battle_text.xlc,XLC,2058,4,,,{span 02 d201 12 08}Haste Arcana,37,{span 02 d201 12 08},Arcano Prisa
 battle/battle_data_release/battle_text.xlc,XLC,2059,4,,,{span 02 ec01 14 08}Dispel Arcana,39,{span 02 ec01 14 08},Arcano Disipar
 battle/battle_data_release/battle_text.xlc,XLC,2060,4,,,{span 02 c401 10 08}Mute Arcana,35,{span 02 c401 10 08},Arcano Silencio
@@ -2486,7 +2486,7 @@ battle/battle_data_release/battle_text.xlc,XLC,2107,4,,,{span 02 b601 0f 08}Stas
 battle/battle_data_release/battle_text.xlc,XLC,2108,4,,,{span 02 de01 12 08}Infesta Arcana,37,{span 02 de01 12 08},Arcano Infestación
 battle/battle_data_release/battle_text.xlc,XLC,2109,4,,,{span 02 ca01 11 08}Abyss Arcana,36,{span 02 ca01 11 08},Arcano Abismo
 battle/battle_data_release/battle_text.xlc,XLC,2110,4,,,{span 02 ca01 11 08}Wormhole Arcana,36,{span 02 ca01 11 08},Arcano Agujero de Gusano
-battle/battle_data_release/battle_text.xlc,XLC,2111,4,,,{span 02 e601 13 08}Deadscream Arcana,38,{span 02 e601 13 08},Arcano Alarido Mortal
+battle/battle_data_release/battle_text.xlc,XLC,2111,4,,,{span 02 e601 13 08}Deadscream Arcana,38,{span 02 e601 13 08},Arcano Eco Mortal
 battle/battle_data_release/battle_text.xlc,XLC,2112,4,,,{span 02 ce01 10 08}Abyss Arcana,35,{span 02 ce01 10 08},Arcano Abismo
 battle/battle_data_release/battle_text.xlc,XLC,2113,4,,,{span 02 d601 11 08}Vortex Arcana,36,{span 02 d601 11 08},Arcano Vórtice
 battle/battle_data_release/battle_text.xlc,XLC,2114,4,,,{span 02 f201 14 08}Vortex Cut Arcana,39,{span 02 f201 14 08},Arcano Corte de Vórtice
@@ -2532,29 +2532,29 @@ battle/battle_data_release/battle_text.xlc,XLC,2156,4,,,{span 02 f401 15 08}Putr
 battle/battle_data_release/battle_text.xlc,XLC,2157,4,,,{span 02 f601 16 08}Brainrot Arcana,41,{span 02 f601 16 08},Arcano Atrofia Mental
 battle/battle_data_release/battle_text.xlc,XLC,2159,4,,,{span 02 f201 14 08}Black Plume Arcana,39,{span 02 f201 14 08},Arcano Pluma negra
 battle/battle_data_release/battle_text.xlc,XLC,2160,4,,,{span 04 1e01 18 08}Styx Shift Arcana,43,{span 04 1e01 18 08},Arcano Salto Estigio
-battle/battle_data_release/battle_text.xlc,XLC,2161,4,,,{span 02 ec01 14 08}Arach Wisp Scroll,39,{span 02 ec01 14 08},Pergamino Luz Arácnida
-battle/battle_data_release/battle_text.xlc,XLC,2162,4,,,{span 04 0601 17 08}Arach Spirit Scroll,42,{span 04 0601 17 08},Pergamino Espíritu Arácnido
-battle/battle_data_release/battle_text.xlc,XLC,2163,4,,,{span 02 f001 15 08}Arach Lord Scroll,40,{span 02 f001 15 08},Pergamino Señor Arácnido
-battle/battle_data_release/battle_text.xlc,XLC,2164,4,,,{span 04 0a01 18 08}Scythe Wisp Scroll,43,{span 04 0a01 18 08},Pergamino Luz Segadora
-battle/battle_data_release/battle_text.xlc,XLC,2165,4,,,{span 02 f801 15 08}Scythe Spirit Scroll,40,{span 02 f801 15 08},Pergamino Espíritu Segador
-battle/battle_data_release/battle_text.xlc,XLC,2166,4,,,{span 04 1201 18 08}Scythe Lord Scroll,43,{span 04 1201 18 08},Pergamino Señor Segador
+battle/battle_data_release/battle_text.xlc,XLC,2161,4,,,{span 02 ec01 14 08}Arach Wisp Scroll,39,{span 02 ec01 14 08},Rollo Luz Arácnida
+battle/battle_data_release/battle_text.xlc,XLC,2162,4,,,{span 04 0601 17 08}Arach Spirit Scroll,42,{span 04 0601 17 08},Rollo Espíritu Arácnido
+battle/battle_data_release/battle_text.xlc,XLC,2163,4,,,{span 02 f001 15 08}Arach Lord Scroll,40,{span 02 f001 15 08},Rollo Señor Arácnido
+battle/battle_data_release/battle_text.xlc,XLC,2164,4,,,{span 04 0a01 18 08}Scythe Wisp Scroll,43,{span 04 0a01 18 08},Rollo Luz Segadora
+battle/battle_data_release/battle_text.xlc,XLC,2165,4,,,{span 02 f801 15 08}Scythe Spirit Scroll,40,{span 02 f801 15 08},Rollo Espíritu Segador
+battle/battle_data_release/battle_text.xlc,XLC,2166,4,,,{span 04 1201 18 08}Scythe Lord Scroll,43,{span 04 1201 18 08},Rollo Señor Segador
 battle/battle_data_release/battle_text.xlc,XLC,2167,4,,,{span 02 f001 13 08}Barren Soul Arcana,38,{span 02 f001 13 08},Arcano Alma Estéril
 battle/battle_data_release/battle_text.xlc,XLC,2168,4,,,{span 04 0a01 17 08}Core Collapse Arcana,42,{span 04 0a01 17 08},Arcano Colapso del Núcleo
 battle/battle_data_release/battle_text.xlc,XLC,2169,4,,,{span 02 f401 15 08}Acid Cloud Arcana,40,{span 02 f401 15 08},Arcano Nube Ácida
 battle/battle_data_release/battle_text.xlc,XLC,2170,4,,,{span 04 0e01 18 08}Grim Dawn Arcana,43,{span 04 0e01 18 08},Arcano Amanecer Sombrío
-battle/battle_data_release/battle_text.xlc,XLC,2171,4,,,{span 02 d601 13 08}Discharge Scroll,38,{span 02 d601 13 08},Pergamino Descarga
+battle/battle_data_release/battle_text.xlc,XLC,2171,4,,,{span 02 d601 13 08}Discharge Scroll,38,{span 02 d601 13 08},Rollo Descarga
 battle/battle_data_release/battle_text.xlc,XLC,2172,4,,,{span 02 ee01 16 08}Galaxy Stop Arcana,41,{span 02 ee01 16 08},Arcano Paro Galáctico
-battle/battle_data_release/battle_text.xlc,XLC,2173,4,,,{span 02 c801 11 08}Shadow Scroll,36,{span 02 c801 11 08},Pergamino de Sombra
+battle/battle_data_release/battle_text.xlc,XLC,2173,4,,,{span 02 c801 11 08}Shadow Scroll,36,{span 02 c801 11 08},Rollo de Sombra
 battle/battle_data_release/battle_text.xlc,XLC,2174,4,,,"{span 04 0801 16 08}Palace Guide, 3rd Ed.",41,{span 04 0801 16 08},"Guía del Palacio de los Muertos, 3.ª ed."
-battle/battle_data_release/battle_text.xlc,XLC,2175,4,,,{span 02 f401 15 08}Monkey Scroll,40,{span 02 f401 15 08},Pergamino del Mono
-battle/battle_data_release/battle_text.xlc,XLC,2176,4,,,{span 02 f401 16 08}Strider Scroll,41,{span 02 f401 16 08},Pergamino del Caminante
-battle/battle_data_release/battle_text.xlc,XLC,2177,4,,,{span 02 ec01 15 08}Bodyswap Scroll,40,{span 02 ec01 15 08},Pergamino de Transposición
-battle/battle_data_release/battle_text.xlc,XLC,2178,4,,,{span 02 de01 14 08}Garrotte Scroll,39,{span 02 de01 14 08},Pergamino de Garrote
-battle/battle_data_release/battle_text.xlc,XLC,2179,4,,,{span 02 d601 13 08}Paralysis Scroll,38,{span 02 d601 13 08},Pergamino de Parálisis
+battle/battle_data_release/battle_text.xlc,XLC,2175,4,,,{span 02 f401 15 08}Monkey Scroll,40,{span 02 f401 15 08},Rollo del Mono
+battle/battle_data_release/battle_text.xlc,XLC,2176,4,,,{span 02 f401 16 08}Strider Scroll,41,{span 02 f401 16 08},Rollo del Caminante
+battle/battle_data_release/battle_text.xlc,XLC,2177,4,,,{span 02 ec01 15 08}Bodyswap Scroll,40,{span 02 ec01 15 08},Rollo de Transposición
+battle/battle_data_release/battle_text.xlc,XLC,2178,4,,,{span 02 de01 14 08}Garrotte Scroll,39,{span 02 de01 14 08},Rollo de Garrote
+battle/battle_data_release/battle_text.xlc,XLC,2179,4,,,{span 02 d601 13 08}Paralysis Scroll,38,{span 02 d601 13 08},Rollo de Parálisis
 battle/battle_data_release/battle_text.xlc,XLC,2180,4,,,{span 02 ec01 15 08}REMOVED,40,{span 02 ec01 15 08},REMOVIDO
 battle/battle_data_release/battle_text.xlc,XLC,2181,4,,,{span 02 f401 14 08}Treatise on Courage,39,{span 02 f401 14 08},Tratado de Valentía
 battle/battle_data_release/battle_text.xlc,XLC,2182,4,,,{span 02 e001 13 08}Treatise on Grace,38,{span 02 e001 13 08},Tratado de Gracia
-battle/battle_data_release/battle_text.xlc,XLC,2183,4,,,{span 02 ee01 14 08}Treatise on Resolve,39,{span 02 ee01 14 08},Tratado de Determinación
+battle/battle_data_release/battle_text.xlc,XLC,2183,4,,,{span 02 ee01 14 08}Treatise on Resolve,39,{span 02 ee01 14 08},Tratado de Resolución
 battle/battle_data_release/battle_text.xlc,XLC,2184,4,,,{span 02 fe01 16 08}Treatise on Cleansing,41,{span 02 fe01 16 08},Tratado de Purificación
 battle/battle_data_release/battle_text.xlc,XLC,2185,4,,,{span 04 0601 18 08}Treatise on Stability,43,{span 04 0601 18 08},Tratado de Estabilidad
 battle/battle_data_release/battle_text.xlc,XLC,2186,4,,,{span 02 e401 13 08}Treatise on Excess,38,{span 02 e401 13 08},Tratado de Exceso
@@ -2668,7 +2668,7 @@ battle/battle_data_release/battle_text.xlc,XLC,2294,4,,,{span 02 3c01 04 08}Log,
 battle/battle_data_release/battle_text.xlc,XLC,2295,4,,,{span 02 c001 10 08}Bundle of Herbs,35,{span 02 c001 10 08},Manojo de hierbas
 battle/battle_data_release/battle_text.xlc,XLC,2296,4,,,{span 02 b601 0f 08}Herbal Extract,34,{span 02 b601 0f 08},Extracto de hierbas
 battle/battle_data_release/battle_text.xlc,XLC,2297,4,,,{span 02 8c01 0b 08}Nightshade,30,{span 02 8c01 0b 08},Belladona
-battle/battle_data_release/battle_text.xlc,XLC,2298,4,,,{span 02 e801 13 08}Nightshade Extract,38,{span 02 e801 13 08},Extracto de belladona
+battle/battle_data_release/battle_text.xlc,XLC,2298,4,,,{span 02 e801 13 08}Nightshade Extract,38,{span 02 e801 13 08},Savia de belladona
 battle/battle_data_release/battle_text.xlc,XLC,2299,4,,,{span 02 4c01 06 08}Fruit,25,{span 02 4c01 06 08},Fruta
 battle/battle_data_release/battle_text.xlc,XLC,2300,4,,,{span 02 5e01 08 08}Spirits,27,{span 02 5e01 08 08},Licores
 battle/battle_data_release/battle_text.xlc,XLC,2301,4,,,{span 02 ba01 0e 08}Hempen Thread,33,{span 02 ba01 0e 08},Hilo de cáñamo
@@ -4813,7 +4813,7 @@ battle/battle_data_release/battle_text.xlc,XLC,2053,8,,,"{span 0a d202 2a 08}Con
 battle/battle_data_release/battle_text.xlc,XLC,2054,8,,,"{span 0a f602 2e 08}Contains the arcana EXORCISM II, an INDIRECT spell that EXORCISES stilled undead in an AREA.",128,{span 0a f602 2e 08},"Contiene el arcano EXORCISMO II, un hechizo INDIRECTO que EXORCIZA a los no muertos inertes en un ÁREA."
 battle/battle_data_release/battle_text.xlc,XLC,2055,8,,,"{span 0e ac03 14 08}Contains the arcana HALO, a BURST spell that delivers a LIGHT element IMPACT to ENEMIES in the AREA. Inflicts DARK AVERSE.",165,{span 0e ac03 14 08},"Contiene el arcano HALO, un hechizo de ESTALLIDO que inflige un IMPACTO elemental de LUZ a los ENEMIGOS en el ÁREA. Aplica DEBILIDAD A LA OSCURIDAD."
 battle/battle_data_release/battle_text.xlc,XLC,2056,8,,,"{span 0e ac03 12 08}Contains the arcana HALO II, a BURST spell that delivers a LIGHT element IMPACT to ENEMIES in the AREA. Inflicts DARK AVERSE.",163,{span 0e ac03 12 08},"Contiene el arcano HALO II, un hechizo de ESTALLIDO que inflige un IMPACTO elemental de LUZ a los ENEMIGOS en el ÁREA. Aplica DEBILIDAD A LA OSCURIDAD."
-battle/battle_data_release/battle_text.xlc,XLC,2057,8,,,"{span 0c 5602 36 08}Contains the arcana RESOLVE, an INDIRECT spell that grants RENEWAL and RESILIENT to a SINGLE TARGET.",136,{span 0c 5602 36 08},"Contiene el arcano DETERMINACIÓN, un hechizo INDIRECTO que otorga REGENERACIÓN y RESILIENTE a UN SOLO OBJETIVO."
+battle/battle_data_release/battle_text.xlc,XLC,2057,8,,,"{span 0c 5602 36 08}Contains the arcana RESOLVE, an INDIRECT spell that grants RENEWAL and RESILIENT to a SINGLE TARGET.",136,{span 0c 5602 36 08},"Contiene el arcano RESOLUCIÓN, un hechizo INDIRECTO que otorga REGENERACIÓN y RESILIENTE a UN SOLO OBJETIVO."
 battle/battle_data_release/battle_text.xlc,XLC,2058,8,,,"{span 0e 8603 0b 08}Contains the arcana BRAVERY, an INDIRECT spell that grants FORTIFY to a SINGLE TARGET and charges its TP.",156,{span 0e 8603 0b 08},"Contiene el arcano VALENTÍA, un hechizo INDIRECTO que otorga FORTIFICADO a UN SOLO OBJETIVO y carga sus PT."
 battle/battle_data_release/battle_text.xlc,XLC,2059,8,,,"{span 0a 7e02 23 08}Contains the arcana GRACE, an INDIRECT spell that grants DODGE and RESIST AIR in an AREA.",117,{span 0a 7e02 23 08},"Contiene el arcano GRACIA, un hechizo INDIRECTO que otorga ESQUIVAR y RESISTENCIA AL AIRE en un ÁREA."
 battle/battle_data_release/battle_text.xlc,XLC,2060,8,,,"{span 0c 2402 2c 08}Contains the arcana MUTE, a GAZE spell that inflicts SILENCE on a SINGLE TARGET.",126,{span 0c 2402 2c 08},"Contiene el arcano SILENCIO, un hechizo de MIRADA que aplica SILENCIO a UN SOLO OBJETIVO."
@@ -4867,7 +4867,7 @@ battle/battle_data_release/battle_text.xlc,XLC,2107,8,,,"{span 0e 6203 09 08}Con
 battle/battle_data_release/battle_text.xlc,XLC,2108,8,,,"{span 0c f602 3f 08}Contains the arcana INFESTA, a FLANK spell that deals RAW DARK damage, absorbs it as TP, and inflicts FEAR.",145,{span 0c f602 3f 08},"Contiene el arcano INFESTACIÓN, un hechizo de FLANQUEO que inflige daño PURO de OSCURIDAD, lo absorbe como PT y aplica MIEDO."
 battle/battle_data_release/battle_text.xlc,XLC,2109,8,,,"{span 0c 8602 38 08}Contains the arcana ABYSS, an INDIRECT spell that DELAYS RT in an AREA and inflicts DAZE.",138,{span 0c 8602 38 08},"Contiene el arcano ABISMO, un hechizo INDIRECTO que retrasa la TE en un ÁREA y aplica DESORIENTADO."
 battle/battle_data_release/battle_text.xlc,XLC,2110,8,,,"{span 0e 1803 04 08}Contains the arcana WORMHOLE, an INDIRECT spell that deals damage in an AREA based on CURRENT HP and inflicts LEADEN.",149,{span 0e 1803 04 08},"Contiene el arcano AGUJERO DE GUSANO, un hechizo INDIRECTO que inflige daño en un ÁREA según los PS ACTUALES y aplica PESADO."
-battle/battle_data_release/battle_text.xlc,XLC,2111,8,,,"{span 0e 0202 3e 08}Contains the arcana DEADSCREAM, an ILLUSION spell that inflicts FEAR in an AREA by visions of imminent death.",144,{span 0e 0202 3e 08},"Contiene el arcano ALARIDO MORTAL, un hechizo de ILUSIÓN que provoca MIEDO en un ÁREA mediante visiones de una muerte inminente."
+battle/battle_data_release/battle_text.xlc,XLC,2111,8,,,"{span 0e 0202 3e 08}Contains the arcana DEADSCREAM, an ILLUSION spell that inflicts FEAR in an AREA by visions of imminent death.",144,{span 0e 0202 3e 08},"Contiene el arcano ECO MORTAL, un hechizo de ILUSIÓN que provoca MIEDO en un ÁREA mediante visiones de una muerte inminente."
 battle/battle_data_release/battle_text.xlc,XLC,2112,8,,,"{span 0e de03 15 08}Contains the arcana ABYSS, an INDIRECT spell that HOBBLES a SINGLE TARGET, lowers its TP reserves and delays its RT counter.",166,{span 0e de03 15 08},"Contiene el arcano ABISMO, un hechizo INDIRECTO que causa COJERA a UN SOLO OBJETIVO, reduce sus reservas de PT y retrasa su contador de TE."
 battle/battle_data_release/battle_text.xlc,XLC,2113,8,,,"{span 14 1604 0d 08}Contains the arcana VORTEX, an INDIRECT spell that delivers an AIR element ATTACK to a SINGLE TARGET based on CASTER stats. Inflicts EARTH AVERSE.",221,{span 14 1604 0d 08},"Contiene el arcano VÓRTICE, un hechizo INDIRECTO que lanza un ATAQUE elemental de AIRE contra UN SOLO OBJETIVO según las estadísticas del LANZADOR. Aplica DEBILIDAD A LA TIERRA."
 battle/battle_data_release/battle_text.xlc,XLC,2114,8,,,"{span 14 2a04 10 08}Contains the arcana VORTEX CUT, an INDIRECT spell that delivers an AIR element ATTACK in an AREA based on CASTER stats. Inflicts EARTH AVERSE.",224,{span 14 2a04 10 08},"Contiene el arcano CORTE DE VÓRTICE, un hechizo INDIRECTO que lanza un ATAQUE elemental de AIRE en un ÁREA según las estadísticas del LANZADOR. Aplica DEBILIDAD A LA TIERRA."
