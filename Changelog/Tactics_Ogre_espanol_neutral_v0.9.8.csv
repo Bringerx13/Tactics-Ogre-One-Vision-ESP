@@ -67,7 +67,7 @@ battle/battle_data_release/battle_notification_messages.xlc,XLC,10,0,,,{span 02 
 battle/battle_data_release/battle_notification_messages.xlc,XLC,11,0,,,{span 03 8041 0a 08 028130303031}Learned {FF 83 0101fff1f0}.,60,{FF 83 0101fff1f0} | {span 03 8041 0a 08 028130303031},Has aprendido {FF 83 0101fff1f0}.
 battle/battle_data_release/battle_notification_messages.xlc,XLC,12,0,,,{span 04 bc01 27 08}Incapacitated units cannot be revived!,58,{span 04 bc01 27 08},¡No se puede revivir a las unidades incapacitadas!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,13,0,,,{span 04 9a01 24 08}Incapacitated units can be revived!,55,{span 04 9a01 24 08},¡Se puede revivir a las unidades incapacitadas!
-battle/battle_data_release/battle_notification_messages.xlc,XLC,14,0,,,{span 03 8c41 0c 08 028d30303031}{FF 83 0101fff1f0} recruited!,62,{FF 83 0101fff1f0} | {span 03 8c41 0c 08 028d30303031},{FF 83 0101fff1f0} ¡Se ha Unido!
+battle/battle_data_release/battle_notification_messages.xlc,XLC,14,0,,,{span 03 8c41 0c 08 028d30303031}{FF 83 0101fff1f0} recruited!,62,{FF 83 0101fff1f0} | {span 03 8c41 0c 08 028d30303031},¡{FF 83 0101fff1f0} se ha Unido!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,15,0,,,{span 02 e801 13 08}The weather turns!,38,{span 02 e801 13 08},¡El clima cambia!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,16,0,,,{span 02 c001 0f 08}Trap disarmed!,34,{span 02 c001 0f 08},¡Trampa desactivada!
 battle/battle_data_release/battle_notification_messages.xlc,XLC,17,0,,,{span 02 c001 0f 08}Trap disarmed!,34,{span 02 c001 0f 08},¡Trampa desactivada!
@@ -1249,7 +1249,7 @@ battle/battle_data_release/battle_text.xlc,XLC,836,4,,,{span 02 7801 09 08}REMOV
 battle/battle_data_release/battle_text.xlc,XLC,837,4,,,{span 02 6601 08 08}Infesta,27,{span 02 6601 08 08},Infestación
 battle/battle_data_release/battle_text.xlc,XLC,838,4,,,{span 02 5601 07 08}Abyss,26,{span 02 5601 07 08},Abismo
 battle/battle_data_release/battle_text.xlc,XLC,839,4,,,{span 02 9a01 0d 08}Wormhole,32,{span 02 9a01 0d 08},Agujero de Gusano
-battle/battle_data_release/battle_text.xlc,XLC,840,4,,,{span 02 9201 0b 08}Deadscream,30,{span 02 9201 0b 08},Alarido Mortal
+battle/battle_data_release/battle_text.xlc,XLC,840,4,,,{span 02 9201 0b 08}Deadscream,30,{span 02 9201 0b 08},Eco Mortal
 battle/battle_data_release/battle_text.xlc,XLC,841,4,,,{span 02 b801 0f 08}REMOVED,34,{span 02 b801 0f 08},REMOVIDO
 battle/battle_data_release/battle_text.xlc,XLC,842,4,,,{span 02 7601 08 08}Vortex,27,{span 02 7601 08 08},Vórtice
 battle/battle_data_release/battle_text.xlc,XLC,843,4,,,{span 02 8e01 0b 08}Vortex Cut,30,{span 02 8e01 0b 08},Corte de Vórtice
@@ -1757,7 +1757,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1374,4,,,{span 02 6001 08 08}noth
 battle/battle_data_release/battle_text.xlc,XLC,1375,4,,,{span 02 5601 06 08}Whips,25,{span 02 5601 06 08},Látigos
 battle/battle_data_release/battle_text.xlc,XLC,1376,4,,,{span 02 8a01 0b 08}Spellbooks,30,{span 02 8a01 0b 08},Grimorios
 battle/battle_data_release/battle_text.xlc,XLC,1377,4,,,{span 02 9201 0c 08}Instruments,31,{span 02 9201 0c 08},Instrumentos
-battle/battle_data_release/battle_text.xlc,XLC,1378,4,,,{span 02 7a01 09 08}Sidearms,28,{span 02 7a01 09 08},Armas Cortas
+battle/battle_data_release/battle_text.xlc,XLC,1378,4,,,{span 02 7a01 09 08}Sidearms,28,{span 02 7a01 09 08},Armas Auxiliares
 battle/battle_data_release/battle_text.xlc,XLC,1379,4,,,{span 02 4e01 05 08}Bows,24,{span 02 4e01 05 08},Arcos
 battle/battle_data_release/battle_text.xlc,XLC,1380,4,,,{span 02 8c01 0a 08}Crossbows,29,{span 02 8c01 0a 08},Ballestas
 battle/battle_data_release/battle_text.xlc,XLC,1381,4,,,{span 02 5401 07 08}Fusils,26,{span 02 5401 07 08},Fusiles
@@ -1971,7 +1971,7 @@ battle/battle_data_release/battle_text.xlc,XLC,1588,4,,,{span 02 7601 09 08}Mome
 battle/battle_data_release/battle_text.xlc,XLC,1589,4,,,{span 02 5401 06 08}Steal,25,{span 02 5401 06 08},Robar
 battle/battle_data_release/battle_text.xlc,XLC,1590,4,,,{span 02 a001 0d 08}Storm Brand,32,{span 02 a001 0d 08},Marca de Tormenta
 battle/battle_data_release/battle_text.xlc,XLC,1591,4,,,{span 02 a601 0d 08}Sneak Attack,32,{span 02 a601 0d 08},Ataque Furtivo
-battle/battle_data_release/battle_text.xlc,XLC,1592,4,,,{span 02 5801 06 08}Check,25,{span 02 5801 06 08},Examinar
+battle/battle_data_release/battle_text.xlc,XLC,1592,4,,,{span 02 5801 06 08}Check,25,{span 02 5801 06 08},Frenar
 battle/battle_data_release/battle_text.xlc,XLC,1593,4,,,{span 02 9601 0c 08}Black Mucus,31,{span 02 9601 0c 08},Mucosidad negra
 battle/battle_data_release/battle_text.xlc,XLC,1594,4,,,{span 02 9601 0b 08}Fumerolle,30,{span 02 9601 0b 08},Fumarola
 battle/battle_data_release/battle_text.xlc,XLC,1595,4,,,{span 02 bc01 0e 08}Empower Golem,33,{span 02 bc01 0e 08},Potenciar golem
@@ -5157,8 +5157,8 @@ battle/battle_data_release/battle_text.xlc,XLC,2402,8,,,{span 02 d801 10 08}MAX 
 battle/battle_data_release/battle_text.xlc,XLC,2403,8,,,{span 02 da01 10 08}MAX MP reduced.,35,{span 02 da01 10 08},Los PM MÁX. se reducen.
 battle/battle_data_release/battle_text.xlc,XLC,2404,8,,,{span 04 3201 17 08}MAX HP and MP reduced.,42,{span 04 3201 17 08},Los PS y PM MÁX. se reducen.
 battle/battle_data_release/battle_text.xlc,XLC,2405,8,,,{span 04 8001 1c 08}ATTACK and DEFENSE reduced.,47,{span 04 8001 1c 08},El ATAQUE y la DEFENSA se reducen.
-battle/battle_data_release/battle_text.xlc,XLC,2406,8,,,{span 04 7001 1d 08}RT (Recovery Time) hastened.,48,{span 04 7001 1d 08},El TE (tiempo de recuperación) se acelera.
-battle/battle_data_release/battle_text.xlc,XLC,2407,8,,,{span 04 5a01 1b 08}RT (Recovery Time) slowed.,46,{span 04 5a01 1b 08},El TE (tiempo de recuperación) se ralentiza.
+battle/battle_data_release/battle_text.xlc,XLC,2406,8,,,{span 04 7001 1d 08}RT (Recovery Time) hastened.,48,{span 04 7001 1d 08},El TE (tiempo de espera) se acelera.
+battle/battle_data_release/battle_text.xlc,XLC,2407,8,,,{span 04 5a01 1b 08}RT (Recovery Time) slowed.,46,{span 04 5a01 1b 08},El TE (tiempo de espera) se ralentiza.
 battle/battle_data_release/battle_text.xlc,XLC,2408,8,,,{span 02 8801 09 08}NOT USED,28,{span 02 8801 09 08},SIN USAR
 battle/battle_data_release/battle_text.xlc,XLC,2409,8,,,{span 06 6401 35 08}Able to move without penalty over elevation changes.,72,{span 06 6401 35 08},Puede moverse por desniveles sin penalización.
 battle/battle_data_release/battle_text.xlc,XLC,2410,8,,,{span 04 1001 17 08}Able to walk on water.,42,{span 04 1001 17 08},Puede caminar sobre el agua.
@@ -5463,21 +5463,21 @@ battle/battle_data_release/battle_text.xlc,XLC,2733,8,,,{span 04 4801 1c 08}Cann
 battle/battle_data_release/battle_text.xlc,XLC,2734,8,,,{span 04 1e01 17 08}Cannot target shadows.,42,{span 04 1e01 17 08},No puedes seleccionar sombras como objetivo.
 battle/battle_data_release/battle_text.xlc,XLC,2735,8,,,{span 06 bc01 3f 08}No remaining charges. This item cannot be used in this battle.,82,{span 06 bc01 3f 08},No quedan cargas. No puedes usar este objeto en esta batalla.
 battle/battle_data_release/battle_text.xlc,XLC,2736,8,,,{span 04 1c01 19 08}No incapacitated allies.,44,{span 04 1c01 19 08},No hay aliados INCAPACITADOS.
-battle/battle_data_release/battle_text.xlc,XLC,2737,8,,,{span 06 4a01 35 08}This finishing move requires the Fist Weapons skill.,72,{span 06 4a01 35 08},Esta arte suprema requiere la habilidad de armas de puño.
-battle/battle_data_release/battle_text.xlc,XLC,2738,8,,,{span 06 4401 34 08}This finishing move requires the Shortswords skill.,71,{span 06 4401 34 08},Esta arte suprema requiere la habilidad de espadas cortas.
-battle/battle_data_release/battle_text.xlc,XLC,2739,8,,,{span 06 4a01 34 08}This finishing move requires the Swords (1H) skill.,71,{span 06 4a01 34 08},Esta arte suprema requiere la habilidad de espadas de una mano.
-battle/battle_data_release/battle_text.xlc,XLC,2740,8,,,{span 06 4a01 34 08}This finishing move requires the Swords (2H) skill.,71,{span 06 4a01 34 08},Esta arte suprema requiere la habilidad de espadas de dos manos.
-battle/battle_data_release/battle_text.xlc,XLC,2741,8,,,{span 04 ec01 2d 08}This finishing move requires the Axes skill.,64,{span 04 ec01 2d 08},Esta arte suprema requiere la habilidad de hachas.
-battle/battle_data_release/battle_text.xlc,XLC,2743,8,,,{span 06 0201 2f 08}This finishing move requires the Spears skill.,66,{span 06 0201 2f 08},Esta arte suprema requiere la habilidad de lanzas.
-battle/battle_data_release/battle_text.xlc,XLC,2744,8,,,{span 06 1801 30 08}This finishing move requires the Hammers skill.,67,{span 06 1801 30 08},Esta arte suprema requiere la habilidad de martillos.
-battle/battle_data_release/battle_text.xlc,XLC,2746,8,,,{span 06 4401 34 08}This finishing move requires the Katana (1H) skill.,71,{span 06 4401 34 08},Esta arte suprema requiere la habilidad de katanas de una mano.
-battle/battle_data_release/battle_text.xlc,XLC,2747,8,,,{span 06 4401 34 08}This finishing move requires the Katana (2H) skill.,71,{span 06 4401 34 08},Esta arte suprema requiere la habilidad de katanas de dos manos.
-battle/battle_data_release/battle_text.xlc,XLC,2748,8,,,{span 04 ea01 2e 08}This finishing move requires the Blunt skill.,65,{span 04 ea01 2e 08},Esta arte suprema requiere la habilidad de armas contundentes.
-battle/battle_data_release/battle_text.xlc,XLC,2750,8,,,{span 04 f601 2e 08}This finishing move requires the Whips skill.,65,{span 04 f601 2e 08},Esta arte suprema requiere la habilidad de látigos.
-battle/battle_data_release/battle_text.xlc,XLC,2751,8,,,{span 06 1c01 31 08}This finishing move requires the Sidearms skill.,68,{span 06 1c01 31 08},Esta arte suprema requiere la habilidad de armas cortas.
-battle/battle_data_release/battle_text.xlc,XLC,2752,8,,,{span 04 ee01 2d 08}This finishing move requires the Bows skill.,64,{span 04 ee01 2d 08},Esta arte suprema requiere la habilidad de arcos.
-battle/battle_data_release/battle_text.xlc,XLC,2753,8,,,{span 06 2e01 32 08}This finishing move requires the Crossbows skill.,69,{span 06 2e01 32 08},Esta arte suprema requiere la habilidad de ballestas.
-battle/battle_data_release/battle_text.xlc,XLC,2754,8,,,{span 04 f401 2f 08}This finishing move requires the Fusils skill.,66,{span 04 f401 2f 08},Esta arte suprema requiere la habilidad de fusiles.
+battle/battle_data_release/battle_text.xlc,XLC,2737,8,,,{span 06 4a01 35 08}This finishing move requires the Fist Weapons skill.,72,{span 06 4a01 35 08},Esta arte suprema requiere la habilidad de Armas de Puño.
+battle/battle_data_release/battle_text.xlc,XLC,2738,8,,,{span 06 4401 34 08}This finishing move requires the Shortswords skill.,71,{span 06 4401 34 08},Esta arte suprema requiere la habilidad de Espadas Cortas.
+battle/battle_data_release/battle_text.xlc,XLC,2739,8,,,{span 06 4a01 34 08}This finishing move requires the Swords (1H) skill.,71,{span 06 4a01 34 08},Esta arte suprema requiere la habilidad de Espadas de una Mano.
+battle/battle_data_release/battle_text.xlc,XLC,2740,8,,,{span 06 4a01 34 08}This finishing move requires the Swords (2H) skill.,71,{span 06 4a01 34 08},Esta arte suprema requiere la habilidad de Espadas de dos Manos.
+battle/battle_data_release/battle_text.xlc,XLC,2741,8,,,{span 04 ec01 2d 08}This finishing move requires the Axes skill.,64,{span 04 ec01 2d 08},Esta arte suprema requiere la habilidad de Hachas.
+battle/battle_data_release/battle_text.xlc,XLC,2743,8,,,{span 06 0201 2f 08}This finishing move requires the Spears skill.,66,{span 06 0201 2f 08},Esta arte suprema requiere la habilidad de Lanzas.
+battle/battle_data_release/battle_text.xlc,XLC,2744,8,,,{span 06 1801 30 08}This finishing move requires the Hammers skill.,67,{span 06 1801 30 08},Esta arte suprema requiere la habilidad de Martillos.
+battle/battle_data_release/battle_text.xlc,XLC,2746,8,,,{span 06 4401 34 08}This finishing move requires the Katana (1H) skill.,71,{span 06 4401 34 08},Esta arte suprema requiere la habilidad de Katanas de una Mano.
+battle/battle_data_release/battle_text.xlc,XLC,2747,8,,,{span 06 4401 34 08}This finishing move requires the Katana (2H) skill.,71,{span 06 4401 34 08},Esta arte suprema requiere la habilidad de Katanas de dos Manos.
+battle/battle_data_release/battle_text.xlc,XLC,2748,8,,,{span 04 ea01 2e 08}This finishing move requires the Blunt skill.,65,{span 04 ea01 2e 08},Esta arte suprema requiere la habilidad de Armas Contundentes.
+battle/battle_data_release/battle_text.xlc,XLC,2750,8,,,{span 04 f601 2e 08}This finishing move requires the Whips skill.,65,{span 04 f601 2e 08},Esta arte suprema requiere la habilidad de Látigos.
+battle/battle_data_release/battle_text.xlc,XLC,2751,8,,,{span 06 1c01 31 08}This finishing move requires the Sidearms skill.,68,{span 06 1c01 31 08},Esta arte suprema requiere la habilidad de Armas Auxiliares.
+battle/battle_data_release/battle_text.xlc,XLC,2752,8,,,{span 04 ee01 2d 08}This finishing move requires the Bows skill.,64,{span 04 ee01 2d 08},Esta arte suprema requiere la habilidad de Arcos.
+battle/battle_data_release/battle_text.xlc,XLC,2753,8,,,{span 06 2e01 32 08}This finishing move requires the Crossbows skill.,69,{span 06 2e01 32 08},Esta arte suprema requiere la habilidad de Ballestas.
+battle/battle_data_release/battle_text.xlc,XLC,2754,8,,,{span 04 f401 2f 08}This finishing move requires the Fusils skill.,66,{span 04 f401 2f 08},Esta arte suprema requiere la habilidad de Fusiles.
 battle/battle_data_release/battle_text.xlc,XLC,2755,8,,,{span 05 0641 17 08 040730303031}This unit cannot use {FF 83 0101fff1f0}.,73,{FF 83 0101fff1f0} | {span 05 0641 17 08 040730303031},Esta unidad no puede usar {FF 83 0101fff1f0}.
 battle/battle_data_release/battle_text.xlc,XLC,2756,8,,,{span 05 b441 27 08 04b530303031}Class level requirements for {FF 83 0101fff1f0} not met.,89,{FF 83 0101fff1f0} | {span 05 b441 27 08 04b530303031},No se cumplen los requisitos de nivel de clase para {FF 83 0101fff1f0}.
 battle/battle_data_release/battle_text.xlc,XLC,2757,8,,,{span 04 5001 1c 08}The unit has already moved.,47,{span 04 5001 1c 08},La unidad ya se movió.
@@ -6706,7 +6706,7 @@ battle/battle_data_release/random_character_names.xlc,XLC,673,0,,,{span 02 6801 
 battle/battle_data_release/random_character_names.xlc,XLC,674,0,,,{span 02 7e01 09 08}Concessa,28,{span 02 7e01 09 08},Concessa
 battle/battle_data_release/random_character_names.xlc,XLC,675,0,,,{span 02 6c01 08 08}Damaris,27,{span 02 6c01 08 08},Damaris
 battle/battle_data_release/random_character_names.xlc,XLC,676,0,,,{span 02 5e01 07 08}Denyse,26,{span 02 5e01 07 08},Denyse
-battle/battle_data_release/random_character_names.xlc,XLC,677,0,,,{span 02 9801 0b 08}Temperance,30,{span 02 9801 0b 08},Temperance
+battle/battle_data_release/random_character_names.xlc,XLC,677,0,,,{span 02 9801 0b 08}Temperance,30,{span 02 9801 0b 08},Templanza
 battle/battle_data_release/random_character_names.xlc,XLC,678,0,,,{span 02 6e01 09 08}Tristana,28,{span 02 6e01 09 08},Tristana
 battle/battle_data_release/random_character_names.xlc,XLC,679,0,,,{span 02 4a01 05 08}Tess,24,{span 02 4a01 05 08},Tess
 battle/battle_data_release/random_character_names.xlc,XLC,680,0,,,{span 02 5c01 07 08}Deloys,26,{span 02 5c01 07 08},Deloys
@@ -9685,7 +9685,7 @@ Unbend {w}your {w}bow!",49,{np} | {w} | {w} | {w} | {w},"{np}Soy yo, Cistina.
 ¡Baja el arco!"
 event/scene/chapter_2/chaos/C2a_ST_180/scene_2a_75.emes,EMES,4,,463,215,"{np}Cistina? {w}It {w}is {w}you!
 I'd {w}feared {w}the {w}worst.{pp}Chief's {w}been {w}worried, {w}too. {w}Well, {w}come {w}on {w}up.",132,{np} | {pp} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},"{np}¿Cistina? ¡Eres tú!
-Temía lo peor.{pp}El jefe también estaba preocupado. Vamos, sube."
+Temía lo peor.{pp}La jefa también estaba preocupada. Vamos, sube."
 event/scene/chapter_2/chaos/C2a_ST_180/scene_2a_75.emes,EMES,5,,464,11,{np}You {w}heard {w}the {w}man.,31,{np} | {w} | {w} | {w},{np}Ya lo escuchaste.
 event/scene/chapter_2/chaos/C2a_ST_180/scene_2a_76.emes,EMES,0,,465,214,{np}Who's {w}there!?,20,{np} | {w},{np}¡¿Quién anda ahí!?
 event/scene/chapter_2/chaos/C2a_ST_180/scene_2a_76.emes,EMES,1,,466,214,"{np}Answer {w}well, {w}else {w}it's {w}my {w}bow {w}you'll {w}quarrel {w}with!",78,{np} | {w} | {w} | {w} | {w} | {w} | {w} | {w} | {w},{np}¡Más vale que respondan bien o tendrán que vérselas con mi arco!
@@ -20701,7 +20701,7 @@ menu/menu_data/6.xlc,XLC,134,0,,,{span 02 ce01 11 08}Wheel of Fortune,36,{span 0
 menu/menu_data/6.xlc,XLC,135,0,,,{span 02 6001 08 08}Justice,27,{span 02 6001 08 08},Justicia
 menu/menu_data/6.xlc,XLC,136,0,,,{span 02 c601 0f 08}The Hanged Man,34,{span 02 c601 0f 08},El Colgado
 menu/menu_data/6.xlc,XLC,137,0,,,{span 02 5401 06 08}Death,25,{span 02 5401 06 08},Muerte
-menu/menu_data/6.xlc,XLC,138,0,,,{span 02 9801 0b 08}Temperance,30,{span 02 9801 0b 08},Temperance
+menu/menu_data/6.xlc,XLC,138,0,,,{span 02 9801 0b 08}Temperance,30,{span 02 9801 0b 08},Templanza
 menu/menu_data/6.xlc,XLC,139,0,,,{span 02 8201 0a 08}The Devil,29,{span 02 8201 0a 08},El Diablo
 menu/menu_data/6.xlc,XLC,140,0,,,{span 02 8a01 0a 08}The Tower,29,{span 02 8a01 0a 08},La Torre
 menu/menu_data/6.xlc,XLC,141,0,,,{span 02 7801 09 08}The Star,28,{span 02 7801 09 08},La Estrella
@@ -26960,7 +26960,7 @@ WarrenReport/WarrenReport/play_guide_basics_text.xlc,XLC,10,12,,,"{span 16 c04a 
   You can issue commands such as Move and Act on a unit's attack turn. To issue a command, select a unit and press the {icon 3} button. Main Menu commands such as Move and Act will be displayed on the screen.
 
 - Interrupt -
-  You cannot issue commands during the attack turns of units not under your control. Press the {icon 4} button if you wish to confirm the status of units at times such as this. This interrupts the current unit's attack turn and allows you to use commands.",655,{icon 3} | {icon 4} | {span 16 c04a 2f 38},"Cuando comienza una batalla, actúa primero la unidad con el menor TE (tiempo de recuperación). El TA (turno de ataque) indica el orden en que actúan las unidades.
+  You cannot issue commands during the attack turns of units not under your control. Press the {icon 4} button if you wish to confirm the status of units at times such as this. This interrupts the current unit's attack turn and allows you to use commands.",655,{icon 3} | {icon 4} | {span 16 c04a 2f 38},"Cuando comienza una batalla, actúa primero la unidad con el menor TE (tiempo de espera). El TA (turno de ataque) indica el orden en que actúan las unidades.
 
 - Turno de ataque -
   Puedes dar comandos como Mover y Actuar durante el turno de ataque de una unidad. Para dar un comando, selecciona una unidad y pulsa el botón {icon 3}. En la pantalla aparecerán los comandos del Menú principal, como Mover y Actuar.
