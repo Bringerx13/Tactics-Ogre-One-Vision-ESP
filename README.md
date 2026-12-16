@@ -49,7 +49,7 @@ En la sección *Assets* de la publicación, descarga el archivo `.zip` correspon
 
 Para aplicar la traducción solo necesitas:
 
-- Una copia propia de **Tactics Ogre: Let Us Cling Together para PSP**, edición **USA**, código **ULUS10565**, con el SHA-1 exacto indicado abajo.
+- Una copia propia de **Tactics Ogre: Let Us Cling Together para PSP** que corresponda a una de las **cuatro variantes compatibles** indicadas en la tabla de SHA-1 de esta guía.
 - El parche de la traducción, disponible en [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest).
 - **Parcheador XDelta (elige según tu dispositivo):**
   - **PC:** [Descargar Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
@@ -63,18 +63,23 @@ Para aplicar la traducción solo necesitas:
 
 ## Identificación de la ISO de origen (SHA-1)
 
-El parche está preparado para esta ISO USA concreta:
+La última versión del parche admite **cuatro variantes originales** de *Tactics Ogre: Let Us Cling Together*: las ediciones USA y Europa distribuidas en Redump, y las versiones USA y Europa de PSN. Cada una tiene su propio archivo `.xdelta` dentro del ZIP de la traducción.
 
-| Archivo | SHA-1 |
-|---|---|
-| ISO USA original de Tactics Ogre: Let Us Cling Together (ULUS10565) | `C215CB68B5D9163DC6A3CD4A75B7FC75E21BB2D3` |
+Antes de parchear, comprueba el SHA-1 de tu ISO y localiza la variante correspondiente en esta tabla:
 
-> **Importante:** el parche solo se puede aplicar a una ISO USA cuyo SHA-1 coincida exactamente con el indicado arriba. No lo apliques a una ISO de otra región, a una ISO modificada ni a una ISO que ya tenga One Vision instalado. Si el programa de parcheo indica que el archivo original no coincide, detente y comprueba el SHA-1.
+| Variante | Región / distribución | SHA-1 |
+|---|---|---|
+| USA Redump | Estados Unidos · edición de disco | `92C5F69400A12E150E8389751C5BFD3A844640AC` |
+| EUR Redump | Europa · edición de disco | `8FC32E524776D92BB7D5E3219A8AAD2DDEBEAFF9` |
+| EUR PSN | Europa · versión digital | `A534800107BDDB08ACA6C088528EA59CE050CEC5` |
+| USA PSN | Estados Unidos · versión digital | `3B91D540AE8FF1DE70136B58352895299DC8CAC7` |
+
+> **Importante:** los cuatro parches no son intercambiables. Utiliza únicamente el archivo `.xdelta` que corresponda al SHA-1 exacto de tu ISO. No basta con que el juego sea de la región USA o Europa: las versiones Redump y PSN también tienen hashes distintos. No apliques el parche a una ISO modificada ni a una imagen que ya tenga One Vision instalado. Si el SHA-1 no coincide con ninguno de los cuatro de la tabla, esa imagen no está contemplada por esta publicación.
 
 ## Aplicar la traducción en PC o Android
 
-1. Descarga el paquete de la traducción desde [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest). En *Assets*, descarga el archivo `.7z` de la versión que quieras instalar y extrae el parche `.xdelta`.
-2. Comprueba que tu ISO USA original tiene el SHA-1 `C215CB68B5D9163DC6A3CD4A75B7FC75E21BB2D3`. Puedes calcularlo en Windows PowerShell con este comando:
+1. Descarga el paquete de la traducción desde [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest). En *Assets*, descarga el ZIP de la última versión y extráelo. Dentro encontrarás cuatro archivos `.xdelta`; selecciona el que corresponda a tu ISO.
+2. Comprueba el SHA-1 de tu ISO original y confirma que coincide exactamente con una de las cuatro variantes de la tabla anterior. Puedes calcularlo en Windows PowerShell con este comando:
 
    ```powershell
    Get-FileHash -Path "RUTA\A\Tactics Ogre - Let Us Cling Together.iso" -Algorithm SHA1
@@ -82,25 +87,25 @@ El parche está preparado para esta ISO USA concreta:
 
 3. Abre **Delta Patcher**.
 4. Selecciona los archivos:
-   - **Original file:** tu ISO USA original, sin modificaciones.
-   - **XDelta patch:** el archivo `.xdelta` extraído del paquete.
+   - **Original file:** tu ISO original, sin modificaciones, cuyo SHA-1 has comprobado.
+   - **XDelta patch:** el archivo `.xdelta` correspondiente a esa misma variante (USA Redump, EUR Redump, EUR PSN o USA PSN).
    - **Output file:** el nombre y la ubicación de la ISO traducida, por ejemplo `Tactics_Ogre_One_Vision_ESP.iso`.
 5. Aplica el parche y espera a que termine el proceso.
 6. Abre la ISO resultante en PPSSPP.
 
-No necesitas instalar One Vision por separado ni realizar **Data Install**. El parche aplica el contenido del mod y la traducción directamente sobre la ISO USA indicada.
+No necesitas instalar One Vision por separado ni realizar **Data Install**. El parche aplica el contenido del mod y la traducción directamente sobre la ISO compatible que hayas seleccionado.
 
 
 ### Opción para Android
 
 También puedes aplicar el parche directamente desde un teléfono o tableta Android con [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher&hl=es_DO), de Boris Timofeev. La aplicación admite parches XDelta3 y permite generar una copia parcheada sin usar un ordenador.
 
-1. Descarga el paquete de la traducción desde [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest) y extrae el archivo `.xdelta` del `.7z`.
-2. Comprueba que la ISO USA original corresponde al SHA-1 `C215CB68B5D9163DC6A3CD4A75B7FC75E21BB2D3`.
+1. Descarga el ZIP de la traducción desde [GitHub Releases](https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest) y extráelo. Selecciona el archivo `.xdelta` que corresponda a tu variante.
+2. Comprueba que el SHA-1 de tu ISO original coincide exactamente con uno de los cuatro hashes de la tabla anterior. No utilices el parche de otra variante.
 3. Instala y abre **UniPatcher** desde Google Play.
 4. En UniPatcher, selecciona los archivos:
-   - **ROM file / Archivo ROM:** tu ISO USA original, sin modificaciones.
-   - **Patch file / Archivo de parche:** el archivo `.xdelta` que extrajiste del paquete.
+   - **ROM file / Archivo ROM:** tu ISO original, sin modificaciones, cuyo SHA-1 has verificado.
+   - **Patch file / Archivo de parche:** el archivo `.xdelta` correspondiente exactamente a esa ISO.
    - **Output file / Archivo de salida:** elige dónde guardar la ISO traducida y utiliza un nombre distinto, por ejemplo `Tactics_Ogre_One_Vision_ESP.iso`.
 5. Pulsa el botón rojo para iniciar el parcheado y espera a que la aplicación confirme que ha terminado.
 6. Abre la ISO resultante en PPSSPP.
