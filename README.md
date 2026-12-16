@@ -115,6 +115,8 @@ Conserva intacta la ISO original hasta comprobar que la nueva imagen funciona co
 
 ## HD UI Pack para PPSSPP (opcional)
 
+La compatibilidad con las cuatro variantes indicada en esta guía corresponde al **parche principal**. Las instrucciones de instalación de este pack HD siguen haciendo referencia a la carpeta de texturas `ULUS10565`; por tanto, no debes asumir que el pack o su `textures.ini` se adaptan automáticamente a las otras identificaciones regionales. Comprueba que la carpeta de texturas corresponda al ID de tu juego antes de instalarlo.
+
 Si quieres jugar con la interfaz en alta definición, puedes descargar el **Tactics Ogre LUCT HD UI v0.9.9**, creado por **Sirbagsalot**. Es un paquete independiente de esta traducción y debe descargarse por separado.
 
 - **[Descargar HD UI Pack v0.9.9 (versión estándar PNG)](https://www.mediafire.com/file/xl9q1t063v9m7g3/Tactics_Ogre_HD_UI_v0.9.9.rar/file)** — esta es la versión compatible con el `textures.ini` adaptado que ofrecemos aquí.
