@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "source_audit": {
+    "file": "Tactics_Ogre_espanol_neutral_desde_hash.csv",
+    "rows": 23435,
+    "translated_rows": 22121,
+    "scope": "Solo vocabulario que aparece o se necesita para las secciones y herramientas de la base de datos One Vision.",
+    "note": "El CSV completo se utiliza internamente como referencia de auditoría. No se publica ni se distribuye desde esta web."
+  },
+  "terms": [
+    {
+      "en": "HP",
+      "es": "PS",
+      "status": "ok",
+      "note": "Atributo de personaje y equipo. Se usa PS en la interfaz española."
+    },
+    {
+      "en": "MP",
+      "es": "PM",
+      "status": "ok",
+      "note": "Recurso mágico mostrado en fichas, equipo y calculadora. Se usa PM."
+    },
+    {
+      "en": "TP",
+      "es": "PT",
+      "status": "review",
+      "variants": [
+        "TP"
+      ],
+      "note": "Recurso de combate. Se fija PT para la interfaz española, aunque el CSV conserva TP en algunas descripciones; debe normalizarse solo en las entradas que correspondan."
+    },
+    {
+      "en": "RT",
+      "es": "TE",
+      "status": "review",
+      "variants": [
+        "RT"
+      ],
+      "note": "Contador de tiempo y coste de RT. Se fija TE en la interfaz; el CSV ya usa TE en varias traducciones, pero aún conserva RT en otras."
+    },
+    {
+      "en": "Art of War",
+      "es": "Arte de Guerra",
+      "status": "ok",
+      "note": "Nombre de un conjunto de comandos/habilidades. Se mantiene sin artículo, según el glosario del proyecto."
+    },
+    {
+      "en": "Parry",
+      "es": "Parada",
+      "status": "ok",
+      "note": "Nombre de una habilidad defensiva; el CSV coincide en battle_text y menu_data."
+    },
+    {
+      "en": "Spellstrike",
+      "es": "Golpe mágico",
+      "status": "ok",
+      "note": "Nombre de una mecánica/efecto de combate; se conserva la forma aprobada en el CSV."
+    },
+    {
+      "en": "Knockback",
+      "es": "Empuje",
+      "status": "ok",
+      "variants": [
+        "empujar (verbo, según la frase)"
+      ],
+      "note": "Efecto de desplazamiento forzado, no estado alterado. Como nombre de la mecánica se usa «Empuje»; el verbo «empujar» solo se emplea cuando la frase describe la acción."
+    },
+    {
+      "en": "Stop (estado alterado)",
+      "es": "Paro",
+      "status": "ok",
+      "note": "En la base original aparece dentro de la lista de estados alterados: detiene el contador TE de la unidad. Por eso se traduce como nombre de estado «Paro», no como una orden de menú."
+    },
+    {
+      "en": "Shackle (estado alterado)",
+      "es": "Atado",
+      "status": "ok",
+      "note": "Estado alterado que impide realizar acciones salvo habilidades activas. Se adopta «Atado», coherente con «Shackled» en el CSV."
+    },
+    {
+      "en": "Incapacitated",
+      "es": "Incapacitado",
+      "status": "ok",
+      "note": "Estado de unidad incapacitada; coincide con battle_text y menu_data."
+    },
+    {
+      "en": "Deceased",
+      "es": "Fallecido",
+      "status": "ok",
+      "note": "Estado de unidad que ha perdido sus tres corazones; coincide con battle_text."
+    },
+    {
+      "en": "Stilled",
+      "es": "Inerte",
+      "status": "ok",
+      "note": "Estado de los no muertos que pueden revivir; coincide con battle_text."
+    },
+    {
+      "en": "Near Death",
+      "es": "Al borde de la muerte",
+      "status": "ok",
+      "note": "Estado de salud crítica; coincide con battle_text y menu_data."
+    },
+    {
+      "en": "Charm",
+      "es": "Encanto",
+      "status": "ok",
+      "note": "Estado alterado que hace que la unidad actúe como parte del equipo enemigo; coincide con battle_text."
+    },
+    {
+      "en": "Curse",
+      "es": "Maldición",
+      "status": "ok",
+      "note": "Estado alterado; coincide con battle_text."
+    },
+    {
+      "en": "Paranoia",
+      "es": "Paranoia",
+      "status": "ok",
+      "note": "Estado alterado; se mantiene el término del CSV."
+    },
+    {
+      "en": "Spendthrift",
+      "es": "Derrochador",
+      "status": "ok",
+      "note": "Estado alterado que impide controlar a la unidad y consume GOTH por turno; coincide con battle_text y menu_data."
+    },
+    {
+      "en": "Slow",
+      "es": "Lento",
+      "status": "ok",
+      "note": "Estado que ralentiza el contador TE; coincide con menu_data."
+    },
+    {
+      "en": "Nimble",
+      "es": "Ágil",
+      "status": "ok",
+      "note": "Efecto de movimiento que ignora diferencias de altura; coincide con battle_text."
+    },
+    {
+      "en": "Waterwalk",
+      "es": "Caminar sobre agua",
+      "status": "ok",
+      "note": "Efecto de movimiento sobre agua; coincide con battle_text."
+    },
+    {
+      "en": "Warp",
+      "es": "Teletransporte",
+      "status": "ok",
+      "note": "Efecto de movimiento que ignora diferencias de altura y obstáculos físicos; coincide con battle_text."
+    },
+    {
+      "en": "Levitate",
+      "es": "Levitación",
+      "status": "ok",
+      "note": "Efecto de movimiento; coincide con battle_text."
+    },
+    {
+      "en": "Fly",
+      "es": "Vuelo",
+      "status": "ok",
+      "variants": [
+        "Vuela (forma verbal en el CSV)"
+      ],
+      "note": "En la lista de estados de la web se muestra como nombre de efecto; se elige «Vuelo» en lugar de la forma verbal «Vuela» del CSV."
+    },
+    {
+      "en": "Renewal",
+      "es": "Regeneración",
+      "status": "ok",
+      "note": "Efecto que restaura PS periódicamente; coincide con battle_text."
+    },
+    {
+      "en": "Pain Aura",
+      "es": "Aura de dolor",
+      "status": "ok",
+      "note": "Efecto defensivo que refleja parte del daño; coincide con battle_text."
+    },
+    {
+      "en": "Nullify",
+      "es": "Anulación",
+      "status": "ok",
+      "note": "Efecto que ignora un efecto que no sea un hechizo; coincide con battle_text."
+    },
+    {
+      "en": "Negate",
+      "es": "Negación",
+      "status": "ok",
+      "note": "Efecto que ignora un efecto de hechizo; coincide con battle_text."
+    },
+    {
+      "en": "Battering Ram",
+      "es": "Ariete",
+      "status": "ok",
+      "note": "Efecto que permite atravesar Aura de Muralla al moverse; coincide con battle_text."
+    },
+    {
+      "en": "Strengthen",
+      "es": "Fortalecido",
+      "status": "ok",
+      "variants": [
+        "Fortalecer (nombre de habilidad en el CSV)"
+      ],
+      "note": "En la lista de estados se nombra el efecto recibido, por eso se usa el participio «Fortalecido»; el CSV usa «Fortalecer» como nombre de habilidad."
+    },
+    {
+      "en": "Weaken",
+      "es": "Debilitado",
+      "status": "ok",
+      "variants": [
+        "Debilitar (nombre de habilidad en el CSV)"
+      ],
+      "note": "En la lista de estados se nombra el efecto recibido, por eso se usa «Debilitado»; el CSV usa «Debilitar» como nombre de habilidad."
+    }
+  ]
+}
