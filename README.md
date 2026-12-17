@@ -74,7 +74,7 @@ Antes de parchear, comprueba el SHA-1 de tu ISO y localiza la variante correspon
 | EUR PSN | Europa · versión digital | `A534800107BDDB08ACA6C088528EA59CE050CEC5` |
 | USA PSN | Estados Unidos · versión digital | `3B91D540AE8FF1DE70136B58352895299DC8CAC7` |
 
-> **Importante:** los cuatro parches no son intercambiables. Utiliza únicamente el archivo `.xdelta` que corresponda al SHA-1 exacto de tu ISO. No basta con que el juego sea de la región USA o Europa: las versiones Redump y PSN también tienen hashes distintos. No apliques el parche a una ISO modificada ni a una imagen que ya tenga One Vision instalado. Si el SHA-1 no coincide con ninguno de los cuatro de la tabla, esa imagen no está contemplada por esta publicación.
+> **Importante:** los cuatro parches no son intercambiables. Utiliza únicamente el archivo `.xdelta` que corresponda al SHA-1 exacto de tu ISO. No basta con que el juego sea de la región USA o Europa: las versiones Redump y PSN también tienen hashes distintos. No apliques el parche a una ISO modificada ni a una imagen que ya tenga One Vision instalado. Si el SHA-1 no coincide con ninguno de los cuatro de la tabla, esa ISO no está soportada por esta traducción.
 
 ## Aplicar la traducción en PC o Android
 
